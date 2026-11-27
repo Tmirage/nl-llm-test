@@ -141,8 +141,7 @@ in the data, and a good answer says so instead of inventing it.
 It uses the same prompt, the same code checks and the same judge as the writing tasks of the main
 set, and every model did it once. *Broken rules* counts answers that did what the task forbids,
 such as naming a cause the data does not give. The tasks were written by Claude Fable 5.2 on
-27 November 2026 and have **not yet been reviewed by a human**; treat this table as a first
-measurement. Run it yourself with `--set data1`.
+27 November 2026 and approved by a human the same day. Run it yourself with `--set data1`.
 
 ## What the test measures
 
