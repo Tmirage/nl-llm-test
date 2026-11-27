@@ -9,7 +9,7 @@ optionally have the writing tasks judged. The outcome and the check are kept apa
 
     python taaltoets.py check
     python taaltoets.py run <model> <file.json> [--provider NAME] [--rounds N]
-                                                [--temperature T] [--name NAME]
+                                                [--temperature T] [--name NAME] [--set SET]
     python taaltoets.py score <file.json> [...]
     python taaltoets.py judge <file.json>
     python taaltoets.py verify
@@ -69,6 +69,7 @@ DEFAULT_URL = "http://localhost:1234/v1"
 STOP_AFTER = 5
 #: the measures that come from the judge; without judgements `score` leaves them out
 JUDGED = {
+    "writing_errors_per_100",
     "language_errors_per_100",
     "unnatural_per_text",
     "invented_per_text",
@@ -83,7 +84,8 @@ MEASURES = (
     ("facts_pct", "required facts present (%)"),
     ("too_long_pct", "too long (%)"),
     ("form_errors", "errors against u/je"),
-    ("language_errors_per_100", "language errors per 100 words"),
+    ("writing_errors_per_100", "writing errors per 100 words"),
+    ("language_errors_per_100", "  of which language errors"),
     ("unnatural_per_text", "unnatural sentences per text"),
     ("invented_per_text", "invented per text"),
     ("forbidden_per_text", "forbidden per text"),
@@ -167,6 +169,8 @@ def differs(data: dict[str, Any], args: argparse.Namespace) -> str | None:
     info = data.get("run") or {}
     if info.get("model") != args.model:
         return f"it is a run of {info.get('model')}, not of {args.model}. Use another file name."
+    if args.task_set and args.task_set != info.get("task_set"):
+        return f"it was started with task set {info.get('task_set')}, not {args.task_set}."
     for key in ("provider", "rounds", "temperature"):
         given = getattr(args, key)
         if isinstance(given, Temperature):
@@ -201,8 +205,11 @@ async def anthropic_problem() -> str | None:
 
 async def run(args: argparse.Namespace) -> int:
     path = Path(args.file)
-    set_ = tasks.load()
-    if not set_.usable:
+    existing = read(path) if path.is_file() else None
+    # a run file keeps its own task set; a new one takes --set (default: the main set)
+    name = existing["run"]["task_set"] if existing else args.task_set or tasks.VERSION
+    set_ = tasks.load(name)
+    if not set_.usable or not (set_.error_texts or set_.writing_tasks):
         print(tasks.report(set_))
         return 1
     if path.is_file():
@@ -490,6 +497,12 @@ def main(argv: list[str]) -> int:
     )
     r.add_argument("--name", default=None, help="readable model name")
     r.add_argument("--extra", default=None, help="extra fields for the request, as JSON")
+    r.add_argument(
+        "--set",
+        dest="task_set",
+        default=None,
+        help=f"task set: {tasks.VERSION} (default) or an extra set: {', '.join(tasks.EXTRA_SETS)}",
+    )
     j = sub.add_parser(
         "judge", help="optional: have Claude judge the writing answers (needs ANTHROPIC_API_KEY)"
     )
@@ -505,9 +518,9 @@ def main(argv: list[str]) -> int:
     m.add_argument("--name", default=None, help="readable model name")
     args = p.parse_args(argv)
     if args.command == "check":
-        set_ = tasks.load()
-        print(tasks.report(set_))
-        return 0 if set_.usable else 1
+        sets = [tasks.load(name) for name in (tasks.VERSION, *tasks.EXTRA_SETS)]
+        print("\n\n".join(tasks.report(set_) for set_ in sets))
+        return 0 if all(set_.usable for set_ in sets) else 1
     if args.command == "run":
         return asyncio.run(run(args))
     if args.command == "judge":

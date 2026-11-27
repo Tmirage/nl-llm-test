@@ -31,37 +31,37 @@ What the results mean, per error category and per model, is on
 [the blog](https://www.allsubjectsmatter.nl/which-ai-model-writes-the-best-dutch/).
 
 <!-- RESULTS:BEGIN -->
-| Model | Runs on | Weights | Quantisation | Tokens/s | Errors fixed | Clean text changed (words / format only) | Facts included | Language errors per 100 words | Invented per text | Answers |
+| Model | Runs on | Weights | Quantisation | Tokens/s | Errors fixed | Clean text changed (words / format only) | Facts included | Writing errors per 100 words | Invented per text | Answers |
 |---|---|--:|---|--:|--:|--:|--:|--:|--:|--:|
-| [GPT-6.2 Astra](results/v1/r34-gpt-6-2-astra.json) | OpenAI API | – | – | – | 93.0% | 50.0% (50.0% / 0.0%) | 98.5% | 0.05 | 0.0 | 60/60 |
-| [GPT-6 Luna](results/v1/r33-gpt-6-luna.json) | OpenAI API | – | – | – | 88.7% | 83.3% (66.7% / 16.7%) | 97.0% | 0.17 | 0.1 | 60/60 |
-| [Qwen3.8 Flash Next UD](results/v1/r06-qwen3-8-flash-next.json) | local | 112.2 GB | Q4_K_XL | 32.9 | 87.6% | 50.0% (27.8% / 22.2%) | 98.2% | 0.37 | 0.02 | 161/180 |
-| [Muse Glimmer](results/v1/r09-meta-muse-glimmer.json) | local | 18.2 GB | Q4_K_M | 33.6 | 86.6% | 83.3% (83.3% / 0.0%) | 98.5% | 0.55 | 0.0 | 60/60 |
-| [Claude Sonnet 5.5](results/v1/r32-claude-sonnet-5-5.json) | Anthropic API | – | – | – | 85.9% | 0.0% (0.0% / 0.0%) | 99.6% | 0.13 | 0.15 | 60/60 |
-| [Deepseek V4.1 Flash (1017)](results/v1/r20-deepseek-v4-1-flash-1017.json) | Mistral API | – | – | – | 85.2% | 0.0% (0.0% / 0.0%) | 98.0% | 0.32 | 0.2 | 180/180 |
-| [GLM 5.3 Flash](results/v1/r22-zai-glm-5-3-flash.json) | Mistral API | – | – | – | 83.6% | 22.2% (22.2% / 0.0%) | 98.5% | 0.38 | 0.12 | 180/180 |
-| [GLM 5.3](results/v1/r23-zai-glm-5-3.json) | Mistral API | – | – | – | 83.1% | 38.9% (33.3% / 5.6%) | 98.8% | 0.39 | 0.53 | 180/180 |
-| [GLM 5.3 Flash UD](results/v1/r11-glm-5-3-flash-q5-k-xl.json) | local | 241.4 GB | Q5_K_XL | 24.7 | 83.1% | 50.0% (33.3% / 16.7%) | 98.9% | 0.09 | 0.05 | 60/60 |
-| [GLM 5.2](results/v1/r21-glm-5-2.json) | Mistral API | – | – | – | 82.9% | 27.8% (16.7% / 11.1%) | 99.4% | 0.5 | 0.18 | 180/180 |
-| [Mistral Large (2512)](results/v1/r26-mistral-large-2512.json) | Mistral API | – | – | – | 81.7% | 100.0% (83.3% / 16.7%) | 91.1% | 0.25 | 0.5 | 180/180 |
-| [Claude Haiku 5.5](results/v1/r31-claude-haiku-5-5.json) | Anthropic API | – | – | – | 80.3% | 16.7% (16.7% / 0.0%) | 96.3% | 0.38 | 0.15 | 60/60 |
-| [Mistral Medium](results/v1/r28-mistral-medium-latest.json) | Mistral API | – | – | – | 79.3% | 72.2% (50.0% / 22.2%) | 91.5% | 0.46 | 0.25 | 180/180 |
-| [Mistral Large 4](results/v1/r27-mistral-large-4.json) | Mistral API | – | – | – | 78.6% | 88.9% (61.1% / 27.8%) | 98.6% | 0.23 | 0.08 | 180/180 |
-| [Gemma 4 31B QAT](results/v1/r16-google-gemma-4-31b-qat.json) | local | 18.9 GB | Q4_0 | 29.3 | 78.2% | 16.7% (16.7% / 0.0%) | 97.0% | 0.28 | 0.0 | 60/60 |
-| [Nemotron 3.5 Super VL](results/v1/r10-nvidia-nemotron-3-5-super-vl.json) | local | 71.8 GB | Q4_K_M | 66.4 | 77.5% | 66.7% (50.0% / 16.7%) | 98.5% | 0.11 | 0.0 | 60/60 |
-| [Mistral Small (2603)](results/v1/r29-mistral-small-2603.json) | Mistral API | – | – | – | 76.1% | 61.1% (11.1% / 50.0%) | 89.6% | 0.51 | 0.7 | 180/180 |
-| [Claude Haiku 4.5](results/v1/r35-claude-haiku-4-5-20251001.json) | Anthropic API | – | – | – | 75.4% | 66.7% (50.0% / 16.7%) | 90.7% | 1.3 | 1.1 | 60/60 |
-| [Gemma 3 27B](results/v1/r07-google-gemma-3-27b.json) | local | 16.9 GB | 4bit | 36.8 | 74.6% | 100.0% (83.3% / 16.7%) | 94.4% | 0.92 | 1.65 | 60/60 |
-| [Qwen3.8 27B](results/v1/r12-qwen-qwen3-8-27b.json) | local | 29.5 GB | 8bit | 21.6 | 72.5% | 66.7% (66.7% / 0.0%) | 97.4% | 0.54 | 0.0 | 60/60 |
-| [Beek I1](results/v1/r30-beek-i1.json) | local | 22.4 GB | Q6_K | 52.7 | 70.4% | 83.3% (83.3% / 0.0%) | 98.1% | 0.76 | 0.0 | 60/60 |
-| [GPT-OSS 120B](results/v1/r05-openai-gpt-oss-120b.json) | local | 63.4 GB | MXFP4 | 79.6 | 67.6% | 83.3% (77.8% / 5.6%) | 89.9% | 1.04 | 0.7 | 180/180 |
-| [Gemma 4 12B](results/v1/r14-google-gemma-4-12b.json) | local | – | – | – | 64.8% | 16.7% (16.7% / 0.0%) | 97.0% | 0.55 | 0.0 | 60/60 |
-| [Ministral 3b (2512)](results/v1/r02-ministral-3b-2512.json) | Mistral API | – | – | – | 58.7% | 100.0% (83.3% / 16.7%) | 81.4% | 2.63 | 1.35 | 180/180 |
-| [Flint](results/v1/r13-recursivesi-flint.json) | local | 24.2 GB | Q4_K_M | – | 57.0% | 100.0% (100.0% / 0.0%) | 96.3% | 1.58 | 0.15 | 60/60 |
-| [Ministral 14b (2512)](results/v1/r25-ministral-14b-2512.json) | Mistral API | – | – | – | 56.1% | 77.8% (22.2% / 55.6%) | 89.4% | 1.03 | 1.25 | 180/180 |
-| [Ministral 8b (2512)](results/v1/r03-ministral-8b-2512.json) | Mistral API | – | – | – | 51.4% | 100.0% (100.0% / 0.0%) | 88.0% | 2.07 | 1.32 | 180/180 |
-| [Codestral (2508)](results/v1/r19-codestral-2508.json) | Mistral API | – | – | – | 50.7% | 38.9% (22.2% / 16.7%) | 89.3% | 1.16 | 0.63 | 180/180 |
-| [Glm 4.7 Flash](results/v1/r17-zai-org-glm-4-7-flash.json) | local | 31.8 GB | 8bit | 60.2 | 40.8% | 0.0% (0.0% / 0.0%) | 92.6% | 1.51 | 0.3 | 60/60 |
+| [GPT-6.2 Astra](results/v1/r34-gpt-6-2-astra.json) | OpenAI API | – | – | – | 93.0% | 50.0% (50.0% / 0.0%) | 98.5% | 0.77 | 0.0 | 60/60 |
+| [GPT-6 Luna](results/v1/r33-gpt-6-luna.json) | OpenAI API | – | – | – | 88.7% | 83.3% (66.7% / 16.7%) | 97.0% | 1.33 | 0.1 | 60/60 |
+| [Qwen3.8 Flash Next UD](results/v1/r06-qwen3-8-flash-next.json) | local | 112.2 GB | Q4_K_XL | 32.9 | 87.6% | 50.0% (27.8% / 22.2%) | 98.2% | 3.12 | 0.02 | 161/180 |
+| [Muse Glimmer](results/v1/r09-meta-muse-glimmer.json) | local | 18.2 GB | Q4_K_M | 33.6 | 86.6% | 83.3% (83.3% / 0.0%) | 98.5% | 4.9 | 0.0 | 60/60 |
+| [Claude Sonnet 5.5](results/v1/r32-claude-sonnet-5-5.json) | Anthropic API | – | – | – | 85.9% | 0.0% (0.0% / 0.0%) | 99.6% | 0.85 | 0.15 | 60/60 |
+| [Deepseek V4.1 Flash (1017)](results/v1/r20-deepseek-v4-1-flash-1017.json) | Mistral API | – | – | – | 85.2% | 0.0% (0.0% / 0.0%) | 98.0% | 1.62 | 0.2 | 180/180 |
+| [GLM 5.3 Flash](results/v1/r22-zai-glm-5-3-flash.json) | Mistral API | – | – | – | 83.6% | 22.2% (22.2% / 0.0%) | 98.5% | 1.52 | 0.12 | 180/180 |
+| [GLM 5.3](results/v1/r23-zai-glm-5-3.json) | Mistral API | – | – | – | 83.1% | 38.9% (33.3% / 5.6%) | 98.8% | 1.74 | 0.53 | 180/180 |
+| [GLM 5.3 Flash UD](results/v1/r11-glm-5-3-flash-q5-k-xl.json) | local | 241.4 GB | Q5_K_XL | 24.7 | 83.1% | 50.0% (33.3% / 16.7%) | 98.9% | 1.17 | 0.05 | 60/60 |
+| [GLM 5.2](results/v1/r21-glm-5-2.json) | Mistral API | – | – | – | 82.9% | 27.8% (16.7% / 11.1%) | 99.4% | 2.69 | 0.18 | 180/180 |
+| [Mistral Large (2512)](results/v1/r26-mistral-large-2512.json) | Mistral API | – | – | – | 81.7% | 100.0% (83.3% / 16.7%) | 91.1% | 1.8 | 0.5 | 180/180 |
+| [Claude Haiku 5.5](results/v1/r31-claude-haiku-5-5.json) | Anthropic API | – | – | – | 80.3% | 16.7% (16.7% / 0.0%) | 96.3% | 1.5 | 0.15 | 60/60 |
+| [Mistral Medium](results/v1/r28-mistral-medium-latest.json) | Mistral API | – | – | – | 79.3% | 72.2% (50.0% / 22.2%) | 91.5% | 2.08 | 0.25 | 180/180 |
+| [Mistral Large 4](results/v1/r27-mistral-large-4.json) | Mistral API | – | – | – | 78.6% | 88.9% (61.1% / 27.8%) | 98.6% | 1.97 | 0.08 | 180/180 |
+| [Gemma 4 31B QAT](results/v1/r16-google-gemma-4-31b-qat.json) | local | 18.9 GB | Q4_0 | 29.3 | 78.2% | 16.7% (16.7% / 0.0%) | 97.0% | 2.03 | 0.0 | 60/60 |
+| [Nemotron 3.5 Super VL](results/v1/r10-nvidia-nemotron-3-5-super-vl.json) | local | 71.8 GB | Q4_K_M | 66.4 | 77.5% | 66.7% (50.0% / 16.7%) | 98.5% | 1.76 | 0.0 | 60/60 |
+| [Mistral Small (2603)](results/v1/r29-mistral-small-2603.json) | Mistral API | – | – | – | 76.1% | 61.1% (11.1% / 50.0%) | 89.6% | 3.11 | 0.7 | 180/180 |
+| [Claude Haiku 4.5](results/v1/r35-claude-haiku-4-5-20251001.json) | Anthropic API | – | – | – | 75.4% | 66.7% (50.0% / 16.7%) | 90.7% | 3.71 | 1.1 | 60/60 |
+| [Gemma 3 27B](results/v1/r07-google-gemma-3-27b.json) | local | 16.9 GB | 4bit | 36.8 | 74.6% | 100.0% (83.3% / 16.7%) | 94.4% | 3.58 | 1.65 | 60/60 |
+| [Qwen3.8 27B](results/v1/r12-qwen-qwen3-8-27b.json) | local | 29.5 GB | 8bit | 21.6 | 72.5% | 66.7% (66.7% / 0.0%) | 97.4% | 3.35 | 0.0 | 60/60 |
+| [Beek I1](results/v1/r30-beek-i1.json) | local | 22.4 GB | Q6_K | 52.7 | 70.4% | 83.3% (83.3% / 0.0%) | 98.1% | 3.22 | 0.0 | 60/60 |
+| [GPT-OSS 120B](results/v1/r05-openai-gpt-oss-120b.json) | local | 63.4 GB | MXFP4 | 79.6 | 67.6% | 83.3% (77.8% / 5.6%) | 89.9% | 3.6 | 0.7 | 180/180 |
+| [Gemma 4 12B](results/v1/r14-google-gemma-4-12b.json) | local | – | – | – | 64.8% | 16.7% (16.7% / 0.0%) | 97.0% | 2.79 | 0.0 | 60/60 |
+| [Ministral 3b (2512)](results/v1/r02-ministral-3b-2512.json) | Mistral API | – | – | – | 58.7% | 100.0% (83.3% / 16.7%) | 81.4% | 6.32 | 1.35 | 180/180 |
+| [Flint](results/v1/r13-recursivesi-flint.json) | local | 24.2 GB | Q4_K_M | – | 57.0% | 100.0% (100.0% / 0.0%) | 96.3% | 5.56 | 0.15 | 60/60 |
+| [Ministral 14b (2512)](results/v1/r25-ministral-14b-2512.json) | Mistral API | – | – | – | 56.1% | 77.8% (22.2% / 55.6%) | 89.4% | 4.04 | 1.25 | 180/180 |
+| [Ministral 8b (2512)](results/v1/r03-ministral-8b-2512.json) | Mistral API | – | – | – | 51.4% | 100.0% (100.0% / 0.0%) | 88.0% | 5.22 | 1.32 | 180/180 |
+| [Codestral (2508)](results/v1/r19-codestral-2508.json) | Mistral API | – | – | – | 50.7% | 38.9% (22.2% / 16.7%) | 89.3% | 4.37 | 0.63 | 180/180 |
+| [Glm 4.7 Flash](results/v1/r17-zai-org-glm-4-7-flash.json) | local | 31.8 GB | 8bit | 60.2 | 40.8% | 0.0% (0.0% / 0.0%) | 92.6% | 4.87 | 0.3 | 60/60 |
 <!-- RESULTS:END -->
 
 All measures are in [results/overview.csv](results/overview.csv); a model's name opens the file
@@ -90,8 +90,59 @@ How to read the columns:
 - **Facts included**: share of the required facts that appear in the written text.
 - **Answers**: answers received out of answers expected. Missing answers do not count in the
   score (see Limitations).
-- **Language errors per 100 words** and **Invented per text**: from the judged writing tasks. Only
-  points with a verbatim quote from the text count. Lower is better.
+- **Writing errors per 100 words**: language errors plus unnatural sentences in the texts a model
+  wrote itself, per 100 words. An unnatural sentence is correct but not how a good Dutch writer
+  would put it (stiff, translated, roundabout); for a reader it is an error too, so both count.
+  The two are also in the overview separately. Lower is better.
+- **Invented per text**: claims that follow from neither the brief nor the facts. Lower is better.
+  Both come from the judged writing tasks; only points with a verbatim quote from the text count.
+
+## Extra test: questions about given data (`data1`)
+
+The main set asks a model to correct texts and to write messages. What we actually do most is
+talk to our own data in Dutch: ask a question about a note, a table of figures, a policy or a
+log, and get a correct answer in good Dutch. This extra set of 15 questions measures that. Each
+task gives a handful of facts (all fictional) and a colleague's question. Some answers need two
+facts combined or a small calculation; in several tasks part of the answer is deliberately *not*
+in the data, and a good answer says so instead of inventing it.
+
+<!-- RESULTS:data1:BEGIN -->
+| Model | Runs on | Weights | Writing errors per 100 words | Invented per text | Broken rules per text | Facts included | Answers |
+|---|---|--:|--:|--:|--:|--:|--:|
+| [GPT-6.2 Astra](results/data1/r62-gpt-6-2-astra.json) | OpenAI API | – | 0.17 | 0.0 | 0.0 | 97.6% | 15/15 |
+| [GLM 5.3 Flash UD](results/data1/r63-glm-5-3-flash.json) | local | 241.4 GB | 0.85 | 0.13 | 0.0 | 100.0% | 15/15 |
+| [Claude Sonnet 5.5](results/data1/r47-claude-sonnet-5-5.json) | Anthropic API | – | 0.98 | 0.27 | 0.0 | 100.0% | 15/15 |
+| [Gemma 4 31B QAT](results/data1/r40-google-gemma-4-31b-qat.json) | local | 18.9 GB | 1.18 | 0.07 | 0.0 | 97.6% | 15/15 |
+| [GLM 5.3 Flash](results/data1/r59-zai-glm-5-3-flash.json) | Mistral API | – | 1.67 | 0.33 | 0.0 | 100.0% | 15/15 |
+| [Claude Haiku 5.5](results/data1/r48-claude-haiku-5-5.json) | Anthropic API | – | 1.81 | 0.2 | 0.0 | 100.0% | 15/15 |
+| [Deepseek V4.1 Flash (1017)](results/data1/r50-deepseek-v4-1-flash-1017.json) | Mistral API | – | 1.93 | 0.13 | 0.0 | 100.0% | 15/15 |
+| [GLM 5.3](results/data1/r49-zai-glm-5-3.json) | Mistral API | – | 2.13 | 0.27 | 0.0 | 100.0% | 15/15 |
+| [Mistral Large 4](results/data1/r60-mistral-large-4.json) | Mistral API | – | 2.45 | 0.13 | 0.0 | 100.0% | 15/15 |
+| [Mistral Medium](results/data1/r54-mistral-medium-latest.json) | Mistral API | – | 2.47 | 0.4 | 0.0 | 100.0% | 15/15 |
+| [Mistral Small (2603)](results/data1/r52-mistral-small-2603.json) | Mistral API | – | 2.47 | 0.67 | 0.0 | 100.0% | 15/15 |
+| [Mistral Large (2512)](results/data1/r57-mistral-large-2512.json) | Mistral API | – | 2.54 | 0.13 | 0.0 | 95.1% | 15/15 |
+| [GPT-OSS 120B](results/data1/r36-openai-gpt-oss-120b.json) | local | 63.4 GB | 2.63 | 0.4 | 0.0 | 100.0% | 15/15 |
+| [GLM 5.2](results/data1/r51-glm-5-2.json) | Mistral API | – | 2.74 | 0.33 | 0.0 | 97.6% | 15/15 |
+| [GPT-6 Luna](results/data1/r61-gpt-6-luna.json) | OpenAI API | – | 2.82 | 0.0 | 0.0 | 100.0% | 15/15 |
+| [Gemma 3 27B](results/data1/r37-google-gemma-3-27b.json) | local | 16.9 GB | 2.87 | 0.93 | 0.0 | 92.7% | 15/15 |
+| [Qwen3.8 27B](results/data1/r45-qwen-qwen3-8-27b.json) | local | 29.5 GB | 2.96 | 0.13 | 0.0 | 90.2% | 15/15 |
+| [Nemotron 3.5 Super VL](results/data1/r39-nvidia-nemotron-3-5-super-vl.json) | local | 71.8 GB | 3.02 | 0.13 | 0.0 | 97.6% | 15/15 |
+| [Qwen3.8 Flash Next UD](results/data1/r44-qwen3-8-flash-next.json) | local | 112.2 GB | 3.1 | 0.13 | 0.0 | 100.0% | 15/15 |
+| [Ministral 8b (2512)](results/data1/r56-ministral-8b-2512.json) | Mistral API | – | 3.12 | 1.4 | 0.27 | 92.7% | 15/15 |
+| [Beek I1](results/data1/r43-beek-i1.json) | local | 22.4 GB | 3.24 | 0.07 | 0.0 | 100.0% | 15/15 |
+| [Ministral 14b (2512)](results/data1/r58-ministral-14b-2512.json) | Mistral API | – | 4.28 | 1.2 | 0.07 | 92.7% | 15/15 |
+| [Claude Haiku 4.5](results/data1/r46-claude-haiku-4-5-20251001.json) | Anthropic API | – | 4.38 | 0.33 | 0.0 | 100.0% | 15/15 |
+| [Codestral (2508)](results/data1/r55-codestral-2508.json) | Mistral API | – | 4.54 | 0.73 | 0.13 | 90.2% | 15/15 |
+| [Muse Glimmer](results/data1/r41-meta-muse-glimmer.json) | local | 18.2 GB | 4.59 | 0.07 | 0.0 | 100.0% | 15/15 |
+| [Ministral 3b (2512)](results/data1/r53-ministral-3b-2512.json) | Mistral API | – | 5.44 | 1.4 | 0.13 | 82.9% | 15/15 |
+| [Flint](results/data1/r42-recursivesi-flint.json) | local | 24.2 GB | 6.96 | 0.27 | 0.0 | 97.6% | 15/15 |
+<!-- RESULTS:data1:END -->
+
+It uses the same prompt, the same code checks and the same judge as the writing tasks of the main
+set, and every model did it once. *Broken rules* counts answers that did what the task forbids,
+such as naming a cause the data does not give. The tasks were written by Claude Fable 5.2 on
+27 November 2026 and have **not yet been reviewed by a human**; treat this table as a first
+measurement. Run it yourself with `--set data1`.
 
 ## What the test measures
 
@@ -321,6 +372,7 @@ as every published run, so all published numbers come from one check.
 | Path | Contents |
 |---|---|
 | `config/taaltoets/v1/` | the tasks with the answer key (Dutch keys: this is the test) |
+| `config/taaltoets/data1/` | the extra set: 15 questions about given data (writing tasks only) |
 | `src/aigent/taaltoets/` | the test code, verbatim from the system it runs in: `tasks.py` (load and check the task set), `runs.py` (prompts, attempts), `grading.py` (code scores the answers), `judging.py` (judge and quote check), `scoring.py` (the score), `overview.py` (the overview files), `speed.py` (the speed prompt). Because it is verbatim, its comments mention parts of that system (a worker, a database, a web page, decisions with a date, `docs/taaltoets.md`, which is that system's documentation and not part of this repository); `taaltoets.py` does not use those parts |
 | `src/aigent/core/` | a thin stand-in for that system's database and model layer, so the code runs on its own. It makes no network call other than to `TAALTOETS_URL` and, for `judge`, to Anthropic |
 | `taaltoets.py` | check, run, score, judge, verify, overview and speed from the command line |
@@ -354,6 +406,7 @@ comparable.
 | `too_long_pct` | writing answers over the maximum length, % |
 | `form_errors` | words in the wrong form of address (*je* in a *u* text or vice versa) |
 | `language_errors_per_100` | judged language errors per 100 words |
+| `writing_errors_per_100` | judged language errors plus unnatural sentences per 100 words |
 | `unnatural_per_text`, `invented_per_text`, `forbidden_per_text` | judged points per text |
 | `invalid` | judge points dropped because the quote was not in the text or the rule did not exist |
 
@@ -372,7 +425,8 @@ Writing: `words`, `max_words`, `too_long`, `facts` (`what`, `term` found or null
 
 `updated`, `models` (one entry per run with the measures of the CSV plus `per_category` and the
 clean-text split; `provider_name` is the readable name of the online API, such as `Mistral`) and `categories`: per error category the mean of the models' `fixed_pct`, each
-model counted once (`models`, `mean_fixed_pct`).
+model counted once (`models`, `mean_fixed_pct`). `extra_sets` holds, per extra set such as
+`data1`, the rows of its runs (same fields; the correcting measures are empty there).
 
 ## License
 

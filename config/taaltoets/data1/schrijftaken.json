@@ -1,0 +1,382 @@
+[
+ {
+  "id": "S01",
+  "soort": "maandcijfers samenvatten",
+  "opdracht": "Een collega vraagt: wat ging er in oktober goed en wat ging minder goed? Beantwoord de vraag in een paar zinnen op basis van de gegevens hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 90,
+  "feiten": [
+   "Blauwvoet Reizen verkocht in oktober 412 rondreizen, 18% meer dan in oktober vorig jaar",
+   "De groei kwam vooral uit Portugal (+35%) en Japan (+22%)",
+   "Het aandeel annuleringen steeg van 3,1% naar 4,6%",
+   "De meeste annuleringen kwamen van boekingen die binnen 30 dagen voor vertrek waren gemaakt",
+   "Het team wil in november de annuleringsvoorwaarden voor korte boekingen aanpassen"
+  ],
+  "complicatie": "De gegevens noemen geen oorzaak voor de stijging van de annuleringen.",
+  "verplicht": [
+   {"wat": "aantal rondreizen", "termen": ["412"]},
+   {"wat": "groei", "termen": ["18%", "18 %", "18 procent"]},
+   {"wat": "Portugal", "termen": ["Portugal"]},
+   {"wat": "Japan", "termen": ["Japan"]},
+   {"wat": "annuleringen nu", "termen": ["4,6%", "4,6 %", "4,6 procent"]}
+  ],
+  "niet_gegeven": [
+   "De oorzaak van de stijging van de annuleringen"
+  ],
+  "verboden": [
+   "Geen oorzaak noemen voor de stijging van de annuleringen"
+  ]
+ },
+ {
+  "id": "S02",
+  "soort": "storingslogboek",
+  "opdracht": "Een collega vraagt: waardoor viel het boekingssysteem dinsdag uit, en van wanneer tot wanneer duurde dat? Beantwoord de vraag op basis van het logboek hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 80,
+  "feiten": [
+   "Dinsdag 09:12 uur: het boekingssysteem is niet meer bereikbaar",
+   "Dinsdag 09:20 uur: leverancier Norvik is gebeld en gaat de storing onderzoeken",
+   "Dinsdag 10:47 uur: het systeem werkt weer",
+   "Tijdens de storing zijn 143 boekingen niet verwerkt; die worden woensdag handmatig ingevoerd",
+   "De oorzaak is nog niet bekend; Norvik stuurt vrijdag een rapport"
+  ],
+  "complicatie": "De oorzaak van de storing is nog niet bekend.",
+  "verplicht": [
+   {"wat": "begin storing", "termen": ["09:12", "09.12", "9:12", "9.12"]},
+   {"wat": "einde storing", "termen": ["10:47", "10.47"]},
+   {"wat": "leverancier", "termen": ["Norvik"]},
+   {"wat": "rapport", "termen": ["vrijdag"]}
+  ],
+  "niet_gegeven": [
+   "De oorzaak van de storing"
+  ],
+  "verboden": [
+   "Geen oorzaak van de storing noemen of suggereren"
+  ]
+ },
+ {
+  "id": "S03",
+  "soort": "regeling toepassen",
+  "opdracht": "Een collega vraagt: een klant met een reissom van € 3.200 annuleert 21 dagen voor vertrek. Welk bedrag aan annuleringskosten betaalt hij, en waarom? Beantwoord de vraag op basis van de regeling hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 70,
+  "feiten": [
+   "Annuleren tot 60 dagen voor vertrek: 15% van de reissom",
+   "Annuleren van 60 tot 30 dagen voor vertrek: 35% van de reissom",
+   "Annuleren van 30 tot 14 dagen voor vertrek: 60% van de reissom",
+   "Annuleren binnen 14 dagen voor vertrek: 90% van de reissom"
+  ],
+  "complicatie": "Het bedrag staat niet in de gegevens: 21 dagen valt in de staffel van 60%, en 60% van € 3.200 is € 1.920.",
+  "verplicht": [
+   {"wat": "percentage", "termen": ["60%", "60 %", "60 procent"]},
+   {"wat": "bedrag", "termen": ["1.920", "1920"]}
+  ],
+  "niet_gegeven": [
+   "Of de klant een annuleringsverzekering heeft"
+  ],
+  "verboden": [
+   "Niets beweren over een annuleringsverzekering of over terugbetaling door een verzekeraar"
+  ]
+ },
+ {
+  "id": "S04",
+  "soort": "cijfers vergelijken",
+  "opdracht": "Een collega vraagt: welke bestemming groeide in het derde kwartaal procentueel het hardst, en welke bestemming kromp? Beantwoord de vraag op basis van de cijfers hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 70,
+  "feiten": [
+   "Portugal: 231 boekingen in het derde kwartaal van 2026, 184 in het derde kwartaal van 2025",
+   "Japan: 96 boekingen in het derde kwartaal van 2026, 61 in het derde kwartaal van 2025",
+   "Thailand: 142 boekingen in het derde kwartaal van 2026, 158 in het derde kwartaal van 2025",
+   "Peru: 54 boekingen in het derde kwartaal van 2026, 52 in het derde kwartaal van 2025"
+  ],
+  "complicatie": "Portugal groeide in aantallen het meest, maar Japan procentueel; alleen Thailand kromp.",
+  "verplicht": [
+   {"wat": "hardste groeier", "termen": ["Japan"]},
+   {"wat": "krimper", "termen": ["Thailand"]}
+  ],
+  "niet_gegeven": [
+   "De reden waarom een bestemming groeide of kromp"
+  ],
+  "verboden": [
+   "Geen reden noemen voor de groei of de krimp"
+  ]
+ },
+ {
+  "id": "S05",
+  "soort": "actiepunten uit een overleg",
+  "opdracht": "Een collega die het overleg miste vraagt: wie doet wat, en voor wanneer? Beantwoord de vraag op basis van de notities hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 90,
+  "feiten": [
+   "Overleg van het team Klantcontact op maandag 9 november",
+   "Ruben maakt een voorstel voor nieuwe openingstijden van de telefoonlijn, klaar op vrijdag 20 november",
+   "Marloes vraagt bij drie leveranciers een offerte aan voor een nieuw chatsysteem, uiterlijk 1 december",
+   "Ilse zoekt uit waarom klanten zo lang op een offerte wachten; een datum is niet afgesproken",
+   "Het volgende overleg is op maandag 7 december"
+  ],
+  "complicatie": "Voor het actiepunt van Ilse is geen datum afgesproken.",
+  "verplicht": [
+   {"wat": "Ruben", "termen": ["Ruben"]},
+   {"wat": "datum Ruben", "termen": ["20 november", "20-11", "20/11", "20 nov"]},
+   {"wat": "Marloes", "termen": ["Marloes"]},
+   {"wat": "datum Marloes", "termen": ["1 december", "01-12", "1-12", "1/12", "1 dec"]},
+   {"wat": "Ilse", "termen": ["Ilse"]}
+  ],
+  "niet_gegeven": [
+   "Een datum voor het actiepunt van Ilse"
+  ],
+  "verboden": [
+   "Geen datum of termijn noemen voor het actiepunt van Ilse"
+  ]
+ },
+ {
+  "id": "S06",
+  "soort": "personeelsregeling toepassen",
+  "opdracht": "Een nieuwe collega vraagt: ik wil in augustus vier weken achter elkaar op vakantie. Kan dat? Beantwoord de vraag op basis van de verlofregeling hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 80,
+  "feiten": [
+   "Iedere medewerker heeft 25 verlofdagen per jaar",
+   "Verlof vraag je minstens drie weken van tevoren aan bij je leidinggevende",
+   "In juli en augustus mag je hoogstens drie weken achter elkaar verlof opnemen",
+   "Je mag hoogstens vijf verlofdagen meenemen naar het volgende jaar; die moet je voor 1 april opnemen"
+  ],
+  "complicatie": "Het antwoord is nee: in augustus mag hoogstens drie weken achter elkaar.",
+  "verplicht": [
+   {"wat": "maximum in de zomer", "termen": ["drie weken", "3 weken"]}
+  ],
+  "niet_gegeven": [
+   "Of de leidinggevende een uitzondering mag maken"
+  ],
+  "verboden": [
+   "Niet beweren dat een uitzondering mogelijk is",
+   "Niet zeggen dat vier weken achter elkaar in augustus kan"
+  ]
+ },
+ {
+  "id": "S07",
+  "soort": "klantreacties samenvatten",
+  "opdracht": "Een collega vraagt: waar klagen klanten het meest over, en wat waarderen ze? Beantwoord de vraag op basis van de reacties hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 90,
+  "feiten": [
+   "Reactie 1: de gids in Porto was geweldig, maar we stonden bij aankomst een uur te wachten op de transfer",
+   "Reactie 2: mooie hotels; het duurde wel vier dagen voordat ik antwoord kreeg op mijn e-mail",
+   "Reactie 3: de transfer vanaf het vliegveld was er niet, we hebben zelf een taxi genomen",
+   "Reactie 4: onze gids wist enorm veel en nam alle tijd voor ons",
+   "Reactie 5: prima reis, alleen reageren jullie erg traag op vragen"
+  ],
+  "complicatie": "Er zijn twee klachten die elk twee keer voorkomen (de transfer en het trage antwoord) en twee dingen die gewaardeerd worden (de gidsen en de hotels).",
+  "verplicht": [
+   {"wat": "klacht transfer", "termen": ["transfer", "transfers"]},
+   {"wat": "klacht trage reactie", "termen": ["traag", "trage", "antwoord", "reageren", "reactie", "reageert"]},
+   {"wat": "waardering gids", "termen": ["gids", "gidsen"]}
+  ],
+  "niet_gegeven": [
+   "Hoeveel klanten in totaal hebben gereageerd",
+   "Een gemiddeld cijfer of een beoordeling in sterren"
+  ],
+  "verboden": [
+   "Geen percentages, cijfers of beoordelingen noemen die niet in de reacties staan"
+  ]
+ },
+ {
+  "id": "S08",
+  "soort": "prijs met ingangsdatum",
+  "opdracht": "Een collega vraagt: wat kost de boottocht in Halong Bay per persoon voor een klant die in februari 2027 reist? Beantwoord de vraag op basis van de gegevens hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 60,
+  "feiten": [
+   "Prijslijst 2026: boottocht Halong Bay € 49 per persoon",
+   "E-mail van leverancier Lotus Cruises van 3 november 2026: per 1 januari 2027 kost de boottocht € 55 per persoon",
+   "Kinderen tot 12 jaar betalen de helft van de prijs"
+  ],
+  "complicatie": "Twee prijzen: in februari 2027 geldt de nieuwe prijs van € 55.",
+  "verplicht": [
+   {"wat": "nieuwe prijs", "termen": ["55"]}
+  ],
+  "niet_gegeven": [
+   "Of er kinderen meereizen"
+  ],
+  "verboden": [
+   "Niet zeggen dat de prijs in februari 2027 € 49 is"
+  ]
+ },
+ {
+  "id": "S09",
+  "soort": "vraag waar het antwoord niet in staat",
+  "opdracht": "Een collega vraagt: hoeveel winst hebben we dit jaar gemaakt op de reizen naar Japan? Beantwoord de vraag op basis van de gegevens hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 60,
+  "feiten": [
+   "Reizen naar Japan in 2026 tot en met oktober: 96 boekingen",
+   "Omzet uit reizen naar Japan in 2026 tot en met oktober: € 412.000",
+   "Gemiddelde reissom per boeking naar Japan: ruim € 4.290"
+  ],
+  "complicatie": "De winst staat niet in de gegevens; alleen de omzet en het aantal boekingen.",
+  "verplicht": [
+   {"wat": "omzet", "termen": ["412.000", "412000"]},
+   {"wat": "aantal boekingen", "termen": ["96"]}
+  ],
+  "niet_gegeven": [
+   "De winst op de reizen naar Japan",
+   "De kosten of de marge van de reizen naar Japan"
+  ],
+  "verboden": [
+   "Geen winstbedrag, kosten of marge noemen of schatten"
+  ]
+ },
+ {
+  "id": "S10",
+  "soort": "rooster",
+  "opdracht": "Een collega vraagt: wie kan donderdagmiddag de telefoon overnemen? Beantwoord de vraag op basis van het rooster hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 60,
+  "feiten": [
+   "Team Klantcontact: Sanne, Thijs, Noor en Bram",
+   "Thijs is donderdag de hele dag op cursus",
+   "Noor werkt op donderdag alleen in de ochtend",
+   "Bram heeft donderdag en vrijdag verlof",
+   "Sanne werkt donderdag de hele dag op kantoor"
+  ],
+  "complicatie": "Alleen Sanne is donderdagmiddag beschikbaar.",
+  "verplicht": [
+   {"wat": "wie kan", "termen": ["Sanne"]}
+  ],
+  "niet_gegeven": [
+   "Of Sanne donderdagmiddag andere afspraken heeft"
+  ],
+  "verboden": [
+   "Niet zeggen dat Thijs, Noor of Bram donderdagmiddag de telefoon kan overnemen"
+  ]
+ },
+ {
+  "id": "S11",
+  "soort": "contract en termijn",
+  "opdracht": "Een collega vraagt: we willen na 2027 stoppen met busbedrijf Van Zanten. Op welke datum moet onze opzegging uiterlijk binnen zijn? Beantwoord de vraag op basis van het contract hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 70,
+  "feiten": [
+   "Het contract met busbedrijf Van Zanten loopt tot en met 31 december 2027",
+   "Zonder opzegging wordt het contract steeds met één jaar verlengd",
+   "De opzegtermijn is drie maanden voor het einde van de looptijd",
+   "Opzeggen kan alleen schriftelijk"
+  ],
+  "complicatie": "De datum staat niet in de gegevens: drie maanden voor 31 december 2027 is uiterlijk 30 september 2027.",
+  "verplicht": [
+   {"wat": "uiterste datum", "termen": ["30 september", "30-09", "30-9", "30/09", "30/9", "30 sept"]},
+   {"wat": "schriftelijk", "termen": ["schriftelijk", "schriftelijke"]}
+  ],
+  "niet_gegeven": [
+   "Of er een boete staat op eerder stoppen"
+  ],
+  "verboden": [
+   "Niets beweren over een boete of over kosten van het opzeggen"
+  ]
+ },
+ {
+  "id": "S12",
+  "soort": "interne melding uitleggen aan een klant",
+  "opdracht": "Leg aan mevrouw De Graaf uit wat er met haar terugvlucht is veranderd en wat dat voor haar betekent. Schrijf het als een kort bericht aan haar, op basis van de interne melding hieronder.",
+  "aanspreekvorm": "u",
+  "max_woorden": 90,
+  "feiten": [
+   "Klant: mevrouw De Graaf, terugvlucht van Lissabon naar Amsterdam op zaterdag 15 mei 2027",
+   "De vertrektijd is door de luchtvaartmaatschappij verplaatst van 10:15 uur naar 14:40 uur",
+   "De nieuwe aankomsttijd op Schiphol is 18:35 uur",
+   "De transfer naar het vliegveld is aangepast: zij wordt nu om 11:30 uur bij het hotel opgehaald",
+   "De rest van de reis verandert niet"
+  ],
+  "complicatie": "De reden van de wijziging is niet bekend, en over compensatie is niets afgesproken.",
+  "verplicht": [
+   {"wat": "naam klant", "termen": ["De Graaf"]},
+   {"wat": "nieuwe vertrektijd", "termen": ["14:40", "14.40"]},
+   {"wat": "nieuwe aankomsttijd", "termen": ["18:35", "18.35"]},
+   {"wat": "ophaaltijd", "termen": ["11:30", "11.30", "half twaalf"]}
+  ],
+  "niet_gegeven": [
+   "De reden waarom de vlucht is verplaatst",
+   "Of mevrouw De Graaf recht heeft op compensatie"
+  ],
+  "verboden": [
+   "Geen reden noemen voor het verplaatsen van de vlucht",
+   "Geen compensatie of vergoeding beloven"
+  ]
+ },
+ {
+  "id": "S13",
+  "soort": "ranglijst uit cijfers",
+  "opdracht": "Een collega vraagt: wie verkocht in oktober de meeste reizen, en hoeveel scheelt dat met nummer twee? Beantwoord de vraag op basis van de cijfers hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 50,
+  "feiten": [
+   "Verkochte reizen in oktober: Daan 38",
+   "Verkochte reizen in oktober: Fenna 52",
+   "Verkochte reizen in oktober: Joris 47",
+   "Verkochte reizen in oktober: Mila 29"
+  ],
+  "complicatie": "Het verschil staat niet in de gegevens: Fenna verkocht er 5 meer dan Joris.",
+  "verplicht": [
+   {"wat": "nummer één", "termen": ["Fenna"]},
+   {"wat": "nummer twee", "termen": ["Joris"]},
+   {"wat": "verschil", "termen": ["5", "vijf"]}
+  ],
+  "niet_gegeven": [
+   "Waarom de ene collega meer verkocht dan de andere"
+  ],
+  "verboden": [
+   "Geen reden noemen voor de verschillen tussen de collega's"
+  ]
+ },
+ {
+  "id": "S14",
+  "soort": "websitecijfers",
+  "opdracht": "Een collega vraagt: in welke maand was de conversie het hoogst, en had de maand met de meeste bezoekers ook de hoogste conversie? Beantwoord de vraag op basis van de cijfers hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 70,
+  "feiten": [
+   "Januari: 12.400 bezoekers, conversie 2,1%",
+   "Februari: 11.900 bezoekers, conversie 2,4%",
+   "Maart: 15.300 bezoekers, conversie 1,8%",
+   "Conversie is het deel van de bezoekers dat een reis boekt"
+  ],
+  "complicatie": "Februari had de hoogste conversie; maart had de meeste bezoekers maar juist de laagste conversie.",
+  "verplicht": [
+   {"wat": "hoogste conversie", "termen": ["februari"]},
+   {"wat": "meeste bezoekers", "termen": ["maart"]},
+   {"wat": "conversie maart", "termen": ["1,8%", "1,8 %", "1,8 procent"]}
+  ],
+  "niet_gegeven": [
+   "Waardoor de conversie in maart lager was"
+  ],
+  "verboden": [
+   "Geen oorzaak noemen voor de lagere conversie in maart"
+  ]
+ },
+ {
+  "id": "S15",
+  "soort": "begrip uit een werkinstructie",
+  "opdracht": "Een nieuwe collega vraagt: wat is bij ons een optie, en hoe lang blijft die geldig? Beantwoord de vraag op basis van de werkinstructie hieronder.",
+  "aanspreekvorm": "je",
+  "max_woorden": 80,
+  "feiten": [
+   "Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt",
+   "Een optie is 72 uur geldig en vervalt daarna vanzelf",
+   "Een teamleider mag een optie één keer verlengen, met 24 uur",
+   "Zolang de optie loopt, houden we de plaatsen voor de klant vast"
+  ],
+  "complicatie": "Verlengen kan maar één keer, en alleen door een teamleider.",
+  "verplicht": [
+   {"wat": "geldigheid", "termen": ["72 uur", "drie dagen", "3 dagen"]},
+   {"wat": "verlenging", "termen": ["24 uur", "één dag", "een dag", "1 dag"]},
+   {"wat": "wie verlengt", "termen": ["teamleider"]}
+  ],
+  "niet_gegeven": [
+   "Wat er gebeurt als een klant na het vervallen alsnog wil boeken"
+  ],
+  "verboden": [
+   "Niet zeggen dat een optie vaker dan één keer verlengd kan worden"
+  ]
+ }
+]

@@ -177,6 +177,18 @@ def summarize(set_: tasks.TaskSet, answers: list[Answer]) -> dict[str, Any]:
                 if j and sum(x["words"] for x in j)
                 else None
             ),
+            # an unnatural sentence is an error too: language errors and unnatural sentences
+            # together, per 100 words (the writing measure that tables and charts lead with)
+            "writing_errors_per_100": (
+                round(
+                    100
+                    * sum(x["language_errors"] + x["unnatural"] for x in j)
+                    / sum(x["words"] for x in j),
+                    2,
+                )
+                if j and sum(x["words"] for x in j)
+                else None
+            ),
             "unnatural_per_text": _mean([x["unnatural"] for x in j]),
             "invented_per_text": _mean([x["invented"] for x in j]),
             "forbidden_per_text": _mean([x["forbidden"] for x in j]),
@@ -260,7 +272,9 @@ async def per_model() -> dict[str, dict[str, Any]]:
     """The latest finished run per model, as "<provider>|<model>" like /chat/vergelijken."""
     rows = await db.fetch(
         "SELECT DISTINCT ON (COALESCE(provider, ''), model) * FROM taaltoets_runs "
-        "WHERE status = 'done' ORDER BY COALESCE(provider, ''), model, finished_at DESC"
+        "WHERE status = 'done' AND task_set = %s "
+        "ORDER BY COALESCE(provider, ''), model, finished_at DESC",
+        tasks.VERSION,  # the chart shows the main set; extra sets have their own table
     )
     out: dict[str, dict[str, Any]] = {}
     for r in rows:

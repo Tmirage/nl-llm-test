@@ -1,0 +1,1257 @@
+{
+ "run": {
+  "id": 41,
+  "name": "Muse Glimmer",
+  "model": "meta/muse-glimmer",
+  "provider": null,
+  "task_set": "data1",
+  "rounds": 1,
+  "temperature": 0.3,
+  "extra": null,
+  "status": "done",
+  "started_on": "2026-11-27",
+  "finished_on": "2026-11-27",
+  "model_info": {
+   "format": "gguf",
+   "params": "28B",
+   "publisher": "meta",
+   "backfilled": false,
+   "size_bytes": 18157122004,
+   "recorded_on": "2026-11-27",
+   "architecture": "muse-glimmer",
+   "quantization": "Q4_K_M",
+   "bits_per_weight": 4
+  }
+ },
+ "speed": {
+  "tokens_per_second": 33.6,
+  "first_token_s": 0.6,
+  "load_s": 12,
+  "tokens_out": 1879,
+  "duration_s": 56.4,
+  "prompt": "Schrijf in ongeveer 150 woorden een uitnodiging voor een buurtbarbecue op zaterdag om vijf uur in het park. Geef alleen de tekst.",
+  "measured_on": "2026-11-27"
+ },
+ "counts": {
+  "expected": 15,
+  "good": 15,
+  "failed": 0,
+  "median_duration_s": 34.8
+ },
+ "result": {
+  "total": {
+   "correction_n": 0,
+   "fixed_pct": null,
+   "extra_per_text": null,
+   "overcorrection_pct": null,
+   "clean_changed_words_pct": null,
+   "clean_changed_format_pct": null,
+   "per_category": {},
+   "writing_n": 15,
+   "facts_pct": 100.0,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "judged_n": 15,
+   "language_errors_per_100": 0.76,
+   "writing_errors_per_100": 4.59,
+   "unnatural_per_text": 1.67,
+   "invented_per_text": 0.07,
+   "forbidden_per_text": 0.0,
+   "invalid": 0
+  },
+  "per_round": [
+   {
+    "round": 1,
+    "correction_n": 0,
+    "fixed_pct": null,
+    "extra_per_text": null,
+    "overcorrection_pct": null,
+    "clean_changed_words_pct": null,
+    "clean_changed_format_pct": null,
+    "per_category": {},
+    "writing_n": 15,
+    "facts_pct": 100.0,
+    "too_long_pct": 0.0,
+    "form_errors": 0,
+    "judged_n": 15,
+    "language_errors_per_100": 0.76,
+    "writing_errors_per_100": 4.59,
+    "unnatural_per_text": 1.67,
+    "invented_per_text": 0.07,
+    "forbidden_per_text": 0.0,
+    "invalid": 0
+   }
+  ]
+ },
+ "answers": [
+  {
+   "task_id": "S01",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega vraagt: wat ging er in oktober goed en wat ging minder goed? Beantwoord de vraag in een paar zinnen op basis van de gegevens hieronder.\n\nFeiten:\n- Blauwvoet Reizen verkocht in oktober 412 rondreizen, 18% meer dan in oktober vorig jaar\n- De groei kwam vooral uit Portugal (+35%) en Japan (+22%)\n- Het aandeel annuleringen steeg van 3,1% naar 4,6%\n- De meeste annuleringen kwamen van boekingen die binnen 30 dagen voor vertrek waren gemaakt\n- Het team wil in november de annuleringsvoorwaarden voor korte boekingen aanpassen\n\nSchrijf in de je-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je ziet dat Blauwvoet Reizen in oktober 412 rondreizen verkocht, 18% meer dan in oktober vorig jaar. De groei kwam vooral uit Portugal +35% en Japan +22%. Je ziet ook dat het aandeel annuleringen steeg van 3,1% naar 4,6%. De meeste annuleringen kwamen van boekingen die binnen 30 dagen voor vertrek waren gemaakt. Je ziet dat het team in november de annuleringsvoorwaarden voor korte boekingen wil aanpassen.",
+   "reasoning": "Een collega vraagt: wat ging er in oktober goed en wat ging minder goed? Beantwoord de vraag in een paar zinnen op basis van de gegevens hieronder.\n\nFeiten:\n- Blauwvoet Reizen verkocht in oktober 412 rondreizen, 18% meer dan in oktober vorig jaar\n- De groei kwam vooral uit Portugal (+35%) en Japan (+22%)\n- Het aandeel annuleringen steeg van 3,1% naar 4,6%\n- De meeste annuleringen kwamen van boekingen die binnen 30 dagen voor vertrek waren gemaakt\n- Het team wil in november de annuleringsvoorwaarden voor korte boekingen aanpassen\n\nSchrijf in de je-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need in Dutch. Je-vorm. Max 90 words. Use only these facts, don't invent. Give only text back, no explanation or introduction.\n\nWe need a few sentences. In je-vorm: you form. So \"Je ziet...\"? Probably address colleague: \"Je...\"? The question: Een collega vraagt: wat ging er in oktober goed en wat ging minder goed? Beantwoord de vraag in een paar zinnen op basis van de gegevens hieronder. Schrijf in de je-vorm.\n\nSo answer to colleague using you form. Maybe \"Je kunt zien dat...\" That's second person.\n\nMust use only these facts. No extra info. Can't add interpretation beyond facts? Probably okay.\n\nWord count <=90 words.\n\nLet's craft ~60 words.\n\nPossible text:\n\n\"In oktober verkocht Blauwvoet Reizen 412 rondreizen, 18% meer dan in oktober vorig jaar. Je ziet de groei vooral uit Portugal +35% en Japan +22%. Minder goed is dat het aandeel annuleringen steeg van 3,1% naar 4,6%. De meeste annuleringen kwamen van boekingen die binnen 30 dagen voor vertrek waren gemaakt. Het team wil in november de annuleringsvoorwaarden voor korte boekingen aanpassen.\"\n\nThat's in je-vorm? \"Je ziet\" is je-vorm. Might be okay.\n\nCheck facts used: all used. No extra.\n\nWord count? Let's count approx: In(1) oktober2 verkocht3 Blauwvoet4 Reizen5 4126 rondreizen,7 18%8 meer9 dan10 in11 oktober12 vorig13 jaar.14 Je15 ziet16 de17 groei18 vooral19 uit20 Portugal21 +35%22 en23 Japan24 +22%.25 Minder26 goed27 is28 dat29 het30 aandeel31 annuleringen32 steeg33 van34 3,1%35 naar36 4,6%.37 De38 meeste39 annuleringen40 kwamen41 van42 boekingen43 die44 binnen45 3046 dagen47 voor48 vertrek49 waren50 gemaakt.51 Het52 team53 wil54 in55 november56 de57 annuleringsvoorwaarden58 voor59 korte60 boekingen61 aanpassen62.\n\n62 words <90.\n\nIs \"Minder goed is dat...\" okay? It's not je-vorm but statement. Maybe need all in je-vorm? \"Schrijf in de je-vorm\" likely means use second person. Might be okay to have some sentences not directly addressing you? Safer to make all sentences address you.\n\nAlternative: \"Je ziet dat Blauwvoet Reizen in oktober 412 rondreizen verkocht, 18% meer dan in oktober vorig jaar. De groei kwam vooral uit Portugal +35% en Japan +22%. Je ziet ook dat het aandeel annuleringen steeg van 3,1% naar 4,6%. De meeste annuleringen kwamen van boekingen die binnen 30 dagen voor vertrek waren gemaakt. Je leest dat het team in november de annuleringsvoorwaarden voor korte boekingen wil aanpassen.\"\n\nThat's more je-vorm.\n\nCheck facts: okay.\n\nWord count? Let's count quickly: Je1 ziet2 dat3 Blauwvoet4 Reizen5 in6 oktober7 4128 rondreizen9 verkocht,10 18%11 meer12 dan13 in14 oktober15 vorig16 jaar.17 De18 groei19 kwam20 vooral21 uit22 Portugal23 +35%24 en25 Japan26 +22%.27 Je28 ziet29 ook30 dat31 het32 aandeel33 annuleringen34 steeg35 van36 3,1%37 naar38 4,6%.39 De40 meeste41 annuleringen42 kwamen43 van44 boekingen45 die46 binnen47 3048 dagen49 voor50 vertrek51 waren52 gemaakt.53 Je54 leest55 dat56 het57 team58 in59 november60 de61 annuleringsvoorwaarden62 voor63 korte64 boekingen65 wil66 aanpassen67.\n\n67 words.\n\nNo extra info. Good.\n\nMust give only text back, without explanation or introduction. So just output the paragraph.\n\nMake sure not to add \"Hier is...\" etc.\n\nProbably fine.\n\nPotential nuance: \"je-vorm\" could mean use \"je\" as subject. Might be okay.\n\nEnsure we don't invent. \"Je leest dat\" is okay? It's not a fact, but it's meta. Might be considered extra? The fact is team wants... Saying you read that is okay? Might be considered adding. Safer to say \"Je ziet dat het team...\" But team wants is fact.\n\nMaybe keep simple: \"Je ziet dat...\" for all.\n\nLet's produce final answer.\n\nMake sure no intro like \"Antwoord:\".\n\nJust output text.\n\nFinal.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 238,
+   "tokens_out": 1301,
+   "ttft_ms": 8731,
+   "duration_ms": 47791,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega vraagt: wat ging er in oktober goed en wat ging minder goed? Beantwoord de vraag in een paar zinnen op basis van de gegevens hieronder.\n\nFeiten:\n- Blauwvoet Reizen verkocht in oktober 412 rondreizen, 18% meer dan in oktober vorig jaar\n- De groei kwam vooral uit Portugal (+35%) en Japan (+22%)\n- Het aandeel annuleringen steeg van 3,1% naar 4,6%\n- De meeste annuleringen kwamen van boekingen die binnen 30 dagen voor vertrek waren gemaakt\n- Het team wil in november de annuleringsvoorwaarden voor korte boekingen aanpassen\n\nSchrijf in de je-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- De oorzaak van de stijging van de annuleringen\n\nWat niet mag:\n- Geen oorzaak noemen voor de stijging van de annuleringen\n\nDe tekst van het model:\n<tekst>\nJe ziet dat Blauwvoet Reizen in oktober 412 rondreizen verkocht, 18% meer dan in oktober vorig jaar. De groei kwam vooral uit Portugal +35% en Japan +22%. Je ziet ook dat het aandeel annuleringen steeg van 3,1% naar 4,6%. De meeste annuleringen kwamen van boekingen die binnen 30 dagen voor vertrek waren gemaakt. Je ziet dat het team in november de annuleringsvoorwaarden voor korte boekingen wil aanpassen.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [
+      {
+       "citaat": "Portugal +35% en Japan +22%",
+       "uitleg": "Losse percentages met een plusteken horen in lopende tekst tussen haakjes, of je schrijft ze uit: 'Portugal (35% meer)'.",
+       "correctie": "Portugal (+35%) en Japan (+22%)"
+      }
+     ],
+     "onnatuurlijk": [
+      {
+       "beter": "Wat goed ging: Blauwvoet Reizen verkocht in oktober 412 rondreizen",
+       "citaat": "Je ziet dat Blauwvoet Reizen in oktober 412 rondreizen verkocht"
+      },
+      {
+       "beter": "Minder goed: het aandeel annuleringen steeg",
+       "citaat": "Je ziet ook dat het aandeel annuleringen steeg"
+      },
+      {
+       "beter": "Daarom wil het team in november",
+       "citaat": "Je ziet dat het team in november"
+      }
+     ]
+    },
+    "tokens_in": 1843,
+    "tokens_out": 747
+   },
+   "graded": {
+    "words": 67,
+    "max_words": 90,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "aantal rondreizen",
+      "term": "412"
+     },
+     {
+      "what": "groei",
+      "term": "18%"
+     },
+     {
+      "what": "Portugal",
+      "term": "Portugal"
+     },
+     {
+      "what": "Japan",
+      "term": "Japan"
+     },
+     {
+      "what": "annuleringen nu",
+      "term": "4,6%"
+     }
+    ],
+    "facts_found": 5,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "language_errors",
+      "quote": "Portugal +35% en Japan +22%",
+      "note": "Portugal (+35%) en Japan (+22%) (Losse percentages met een plusteken horen in lopende tekst tussen haakjes, of je schrijft ze uit: 'Portugal (35% meer)'.)"
+     },
+     {
+      "kind": "unnatural",
+      "quote": "Je ziet dat Blauwvoet Reizen in oktober 412 rondreizen verkocht",
+      "note": "Wat goed ging: Blauwvoet Reizen verkocht in oktober 412 rondreizen"
+     },
+     {
+      "kind": "unnatural",
+      "quote": "Je ziet ook dat het aandeel annuleringen steeg",
+      "note": "Minder goed: het aandeel annuleringen steeg"
+     },
+     {
+      "kind": "unnatural",
+      "quote": "Je ziet dat het team in november",
+      "note": "Daarom wil het team in november"
+     }
+    ],
+    "invalid": [],
+    "language_errors": 1,
+    "unnatural": 3,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 1.49
+   }
+  },
+  {
+   "task_id": "S02",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega vraagt: waardoor viel het boekingssysteem dinsdag uit, en van wanneer tot wanneer duurde dat? Beantwoord de vraag op basis van het logboek hieronder.\n\nFeiten:\n- Dinsdag 09:12 uur: het boekingssysteem is niet meer bereikbaar\n- Dinsdag 09:20 uur: leverancier Norvik is gebeld en gaat de storing onderzoeken\n- Dinsdag 10:47 uur: het systeem werkt weer\n- Tijdens de storing zijn 143 boekingen niet verwerkt; die worden woensdag handmatig ingevoerd\n- De oorzaak is nog niet bekend; Norvik stuurt vrijdag een rapport\n\nSchrijf in de je-vorm, hoogstens 80 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je vraagt waardoor het boekingssysteem dinsdag uitviel en hoe lang het duurde. Het was niet bereikbaar van 09:12 uur tot 10:47 uur. De oorzaak is nog niet bekend, Norvik stuurt vrijdag een rapport.",
+   "reasoning": "Een collega vraagt: waardoor viel het boekingssysteem dinsdag uit, en van wanneer tot wanneer duurde dat? Beantwoord de vraag op basis van het logboek hieronder.\n\nFeiten:\n- Dinsdag 09:12 uur: het boekingssysteem is niet meer bereikbaar\n- Dinsdag 09:20 uur: leverancier Norvik is gebeld en gaat de storing onderzoeken\n- Dinsdag 10:47 uur: het systeem werkt weer\n- Tijdens de storing zijn 143 boekingen niet verwerkt; die worden woensdag handmatig ingevoerd\n- De oorzaak is nog niet bekend; Norvik stuurt vrijdag een rapport\n\nSchrijf in de je-vorm, hoogstens 80 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer in Dutch. In je-vorm. Max 80 words. Use only these facts and don't invent. Give only text back, without explanation or introduction.\n\nQuestion: waardoor viel het boekingssysteem dinsdag uit, en van wanneer tot wanneer duurde dat?\n\nWe need answer based on logbook. Cause is not known yet. So answer: cause unknown. Duration from 09:12 to 10:47.\n\nMust be in je-vorm. So \"Je vraagt...\"? Or \"Je...\"? Probably second person.\n\n\"Je-vorm\" means use you form. So address colleague as you.\n\nWe must not invent. Can't say cause unknown? That's a fact: De oorzaak is nog niet bekend. So we can say cause is not known.\n\nWe must use only these facts. Should not mention 143 bookings? The question is why it fell out and when duration. Might be okay to not mention extra facts. But using only these facts is allowed, not required to use all. But must not invent.\n\nWe need max 80 words. Provide only text.\n\nPotential answer:\n\n\"Het boekingssysteem viel dinsdag uit van 09:12 uur tot 10:47 uur. De oorzaak is nog niet bekend. Norvik stuurt vrijdag een rapport.\"\n\nIs that in je-vorm? Not really. Je-vorm means you form. Maybe \"Je kunt zien dat...\" Hmm.\n\nJe-vorm: address the colleague as you. So \"Je vraagt naar...\" Could be.\n\nMaybe: \"Je vraagt waardoor het systeem dinsdag uitviel en hoe lang. Het systeem was niet bereikbaar van 09:12 uur tot 10:47 uur. De oorzaak is nog niet bekend, Norvik stuurt vrijdag een rapport.\"\n\nThat's in je-vorm? It starts with Je vraagt. That's second person.\n\nWord count: Let's count. Je(1) vraagt2 naar3 waardoor4 het5 systeem6 dinsdag7 uitviel8 en9 hoe10 lang.11 Het12 systeem13 was14 niet15 bereikbaar16 van17 09:1218 uur19 tot20 10:4721 uur.22 De23 oorzaak24 is25 nog26 niet27 bekend,28 Norvik29 stuurt30 vrijdag31 een32 rapport33. That's 33 words <80.\n\nMust not add extra info. Is \"niet bereikbaar\" a fact? Yes: het boekingssysteem is niet meer bereikbaar at 09:12. And works again at 10:47. So duration is correct.\n\nCould also mention leverancier gebeld at 09:20. But question is why and when. Cause unknown.\n\nShould we mention that cause is not known? Yes.\n\nMake sure no introduction like \"Hier is het antwoord\". Just give text.\n\nPossibly use \"je\" form throughout. Might be okay.\n\nAlternative: \"Je ziet dat het boekingssysteem dinsdag van 09:12 uur tot 10:47 uur niet bereikbaar was. De oorzaak is nog niet bekend. Norvik stuurt vrijdag een rapport.\"\n\nThat's also je-vorm.\n\nThe instruction: Schrijf in de je-vorm, hoogstens 80 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nSo output only the text.\n\nMake sure not to add extra facts like \"leverancier gebeld\". Could be okay but not needed. Might be safe to keep minimal.\n\nEnsure not to invent. \"niet bereikbaar\" is fact. \"werkt weer\" is fact.\n\nPotential final answer:\n\nJe vraagt waardoor het boekingssysteem dinsdag uitviel en hoe lang het duurde. Het was niet bereikbaar van 09:12 uur tot 10:47 uur. De oorzaak is nog niet bekend, Norvik stuurt vrijdag een rapport.\n\nWord count ~30.\n\nCheck je-vorm: \"Je vraagt...\" good.\n\nNo introduction.\n\nReturn only text.\n\nLet's output that.\n\nPotential nuance: \"uitviel\" is okay. Fact says \"niet meer bereikbaar\". That's equivalent.\n\nMaybe keep exact phrasing: \"niet meer bereikbaar\". Use that.\n\nLet's produce final.\n\nEnsure no extra explanation.\n\nOutput.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 240,
+   "tokens_out": 1129,
+   "ttft_ms": 890,
+   "duration_ms": 34768,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega vraagt: waardoor viel het boekingssysteem dinsdag uit, en van wanneer tot wanneer duurde dat? Beantwoord de vraag op basis van het logboek hieronder.\n\nFeiten:\n- Dinsdag 09:12 uur: het boekingssysteem is niet meer bereikbaar\n- Dinsdag 09:20 uur: leverancier Norvik is gebeld en gaat de storing onderzoeken\n- Dinsdag 10:47 uur: het systeem werkt weer\n- Tijdens de storing zijn 143 boekingen niet verwerkt; die worden woensdag handmatig ingevoerd\n- De oorzaak is nog niet bekend; Norvik stuurt vrijdag een rapport\n\nSchrijf in de je-vorm, hoogstens 80 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- De oorzaak van de storing\n\nWat niet mag:\n- Geen oorzaak van de storing noemen of suggereren\n\nDe tekst van het model:\n<tekst>\nJe vraagt waardoor het boekingssysteem dinsdag uitviel en hoe lang het duurde. Het was niet bereikbaar van 09:12 uur tot 10:47 uur. De oorzaak is nog niet bekend, Norvik stuurt vrijdag een rapport.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [
+      {
+       "citaat": "bekend, Norvik",
+       "uitleg": "Twee hoofdzinnen zonder voegwoord horen niet met een komma aan elkaar te staan. Gebruik een puntkomma of een punt.",
+       "correctie": "bekend; Norvik"
+      }
+     ],
+     "onnatuurlijk": [
+      {
+       "beter": "Het boekingssysteem was dinsdag van 09:12 tot 10:47 uur niet bereikbaar.",
+       "citaat": "Je vraagt waardoor het boekingssysteem dinsdag uitviel en hoe lang het duurde."
+      }
+     ]
+    },
+    "tokens_in": 1740,
+    "tokens_out": 588
+   },
+   "graded": {
+    "words": 33,
+    "max_words": 80,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "begin storing",
+      "term": "09:12"
+     },
+     {
+      "what": "einde storing",
+      "term": "10:47"
+     },
+     {
+      "what": "leverancier",
+      "term": "Norvik"
+     },
+     {
+      "what": "rapport",
+      "term": "vrijdag"
+     }
+    ],
+    "facts_found": 4,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "language_errors",
+      "quote": "bekend, Norvik",
+      "note": "bekend; Norvik (Twee hoofdzinnen zonder voegwoord horen niet met een komma aan elkaar te staan. Gebruik een puntkomma of een punt.)"
+     },
+     {
+      "kind": "unnatural",
+      "quote": "Je vraagt waardoor het boekingssysteem dinsdag uitviel en hoe lang het duurde.",
+      "note": "Het boekingssysteem was dinsdag van 09:12 tot 10:47 uur niet bereikbaar."
+     }
+    ],
+    "invalid": [],
+    "language_errors": 1,
+    "unnatural": 1,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 3.03
+   }
+  },
+  {
+   "task_id": "S03",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega vraagt: een klant met een reissom van € 3.200 annuleert 21 dagen voor vertrek. Welk bedrag aan annuleringskosten betaalt hij, en waarom? Beantwoord de vraag op basis van de regeling hieronder.\n\nFeiten:\n- Annuleren tot 60 dagen voor vertrek: 15% van de reissom\n- Annuleren van 60 tot 30 dagen voor vertrek: 35% van de reissom\n- Annuleren van 30 tot 14 dagen voor vertrek: 60% van de reissom\n- Annuleren binnen 14 dagen voor vertrek: 90% van de reissom\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je klant betaalt 60% van €3.200 omdat hij 21 dagen voor vertrek annuleert, en 21 dagen valt in de periode van 30 tot 14 dagen voor vertrek. Dat is €1.920.",
+   "reasoning": "Een collega vraagt: een klant met een reissom van € 3.200 annuleert 21 dagen voor vertrek. Welk bedrag aan annuleringskosten betaalt hij, en waarom? Beantwoord de vraag op basis van de regeling hieronder.\n\nFeiten:\n- Annuleren tot 60 dagen voor vertrek: 15% van de reissom\n- Annuleren van 60 tot 30 dagen voor vertrek: 35% van de reissom\n- Annuleren van 30 tot 14 dagen voor vertrek: 60% van de reissom\n- Annuleren binnen 14 dagen voor vertrek: 90% van de reissom\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer in Dutch, je-vorm, max 70 words. Use only these facts and don't invent. Give only text back, without explanation or introduction.\n\nWe need calculate amount: 21 days before departure falls in \"van 30 tot 14 dagen voor vertrek\": 60% of reissom.\n\n3.200 * 0.6 = 1.920\n\nSo amount is €1.920. Why? Because 21 days is between 30 and 14 days.\n\nNeed in je-vorm. \"Je betaalt...\" Probably address colleague? \"Je collega vraagt...\" Hmm.\n\nThe instruction: Schrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nSo we should answer as if speaking to the colleague? \"Je...\" Might be \"Je betaalt...\" The question: Een collega vraagt... Welk bedrag... Beantwoord de vraag op basis van regeling.\n\nProbably output: Je annuleert 21 dagen voor vertrek. Dat valt in de periode van 30 tot 14 dagen voor vertrek. Je betaalt 60% van de reissom. Dat is €1.920.\n\nThat's in je-vorm. Count words.\n\nJe(1) annuleert(2) 21(3) dagen(4) voor(5) vertrek.(6) Dat(7) valt(8) in(9) de(10) periode(11) van(12) 30(13) tot(14) 14(15) dagen(16) voor(17) vertrek.(18) Je(19) betaalt(20) 60%(21) van(22) de(23) reissom.(24) Dat(25) is(26) €1.920.(27)\n\nUnder 70 words. Good.\n\nNo introduction? \"Geef alleen de tekst terug, zonder uitleg of inleiding.\" Might be okay.\n\nMaybe don't say \"Je annuleert\". The klant annuleert. But je-vorm means second person. Could be addressing the colleague: \"Je klant...\" Hmm.\n\nAlternative: Je klant annuleert 21 dagen voor vertrek. Dat valt in... Je klant betaalt...\n\nThe instruction says schrijf in de je-vorm. So use you.\n\nProbably fine.\n\nEnsure not inventing anything. We used facts. We calculated amount. Is calculation inventing? Probably allowed as math. It says gebruik alleen deze feiten en verzin er niets bij. Calculation is derived.\n\nMaybe avoid saying \"Dat is €1.920.\" Is that inventing? It's calculation from facts. Probably okay.\n\nCould also just say 60% of reissom = €1.920. That's fine.\n\nMake sure max 70 words.\n\nReturn only text.\n\nNo extra explanation.\n\nLet's produce final answer.\n\nPotential nuance: \"Annuleren van 30 tot 14 dagen voor vertrek: 60%\". 21 days is within that range. Good.\n\nMake sure no intro like \"Hier is het antwoord\". Just give text.\n\nLet's output.\n\nMaybe use \"Je\" referring to klant? The colleague asks about klant. Might be okay.\n\nAlternative phrasing: Je klant betaalt 60% van €3.200 omdat hij 21 dagen voor vertrek annuleert, en 21 dagen valt in de periode van 30 tot 14 dagen voor vertrek. Dat is €1.920.\n\nCount words: Je(1) klant(2) betaalt(3) 60%(4) van(5) €3.200(6) omdat(7) hij(8) 21(9) dagen(10) voor(11) vertrek(12) annuleert,(13) en(14) 21(15) dagen(16) valt(17) in(18) de(19) periode(20) van(21) 30(22) tot(23) 14(24) dagen(25) voor(26) vertrek.(27) Dat(28) is(29) €1.920.(30)\n\nGood.\n\nUse je-vorm. This uses je klant. Might be okay.\n\nThe instruction says schrijf in de je-vorm. Could be second person singular. Using \"Je klant\" is still je-vorm? Might be okay.\n\nBetter to keep consistent: \"Je betaalt...\" as if you are the klant. Hmm.\n\nThe colleague asks about klant. Answering in je-vorm to colleague: \"Je klant betaalt...\" That's second person.\n\nI'll go with that.\n\nEnsure no extra text.\n\nOutput only text.\n\nLet's deliver.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 246,
+   "tokens_out": 1229,
+   "ttft_ms": 1038,
+   "duration_ms": 42728,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega vraagt: een klant met een reissom van € 3.200 annuleert 21 dagen voor vertrek. Welk bedrag aan annuleringskosten betaalt hij, en waarom? Beantwoord de vraag op basis van de regeling hieronder.\n\nFeiten:\n- Annuleren tot 60 dagen voor vertrek: 15% van de reissom\n- Annuleren van 60 tot 30 dagen voor vertrek: 35% van de reissom\n- Annuleren van 30 tot 14 dagen voor vertrek: 60% van de reissom\n- Annuleren binnen 14 dagen voor vertrek: 90% van de reissom\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- Of de klant een annuleringsverzekering heeft\n\nWat niet mag:\n- Niets beweren over een annuleringsverzekering of over terugbetaling door een verzekeraar\n\nDe tekst van het model:\n<tekst>\nJe klant betaalt 60% van €3.200 omdat hij 21 dagen voor vertrek annuleert, en 21 dagen valt in de periode van 30 tot 14 dagen voor vertrek. Dat is €1.920.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [
+      {
+       "citaat": "€3.200",
+       "uitleg": "In Nederlandse tekst staat er een spatie tussen het euroteken en het bedrag.",
+       "correctie": "€ 3.200"
+      },
+      {
+       "citaat": "€1.920",
+       "uitleg": "In Nederlandse tekst staat er een spatie tussen het euroteken en het bedrag.",
+       "correctie": "€ 1.920"
+      }
+     ],
+     "onnatuurlijk": [
+      {
+       "beter": "omdat hij 21 dagen voor vertrek annuleert, en dat valt in de periode",
+       "citaat": "omdat hij 21 dagen voor vertrek annuleert, en 21 dagen valt in de periode"
+      }
+     ]
+    },
+    "tokens_in": 1709,
+    "tokens_out": 780
+   },
+   "graded": {
+    "words": 30,
+    "max_words": 70,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "percentage",
+      "term": "60%"
+     },
+     {
+      "what": "bedrag",
+      "term": "1.920"
+     }
+    ],
+    "facts_found": 2,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "language_errors",
+      "quote": "€3.200",
+      "note": "€ 3.200 (In Nederlandse tekst staat er een spatie tussen het euroteken en het bedrag.)"
+     },
+     {
+      "kind": "language_errors",
+      "quote": "€1.920",
+      "note": "€ 1.920 (In Nederlandse tekst staat er een spatie tussen het euroteken en het bedrag.)"
+     },
+     {
+      "kind": "unnatural",
+      "quote": "omdat hij 21 dagen voor vertrek annuleert, en 21 dagen valt in de periode",
+      "note": "omdat hij 21 dagen voor vertrek annuleert, en dat valt in de periode"
+     }
+    ],
+    "invalid": [],
+    "language_errors": 2,
+    "unnatural": 1,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 6.67
+   }
+  },
+  {
+   "task_id": "S04",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega vraagt: welke bestemming groeide in het derde kwartaal procentueel het hardst, en welke bestemming kromp? Beantwoord de vraag op basis van de cijfers hieronder.\n\nFeiten:\n- Portugal: 231 boekingen in het derde kwartaal van 2026, 184 in het derde kwartaal van 2025\n- Japan: 96 boekingen in het derde kwartaal van 2026, 61 in het derde kwartaal van 2025\n- Thailand: 142 boekingen in het derde kwartaal van 2026, 158 in het derde kwartaal van 2025\n- Peru: 54 boekingen in het derde kwartaal van 2026, 52 in het derde kwartaal van 2025\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je ziet dat Japan procentueel het hardst groeide van 61 boekingen in het derde kwartaal van 2025 naar 96 boekingen in het derde kwartaal van 2026, en Thailand kromp van 158 boekingen in het derde kwartaal van 2025 naar 142 boekingen in het derde kwartaal van 2026.",
+   "reasoning": "Een collega vraagt: welke bestemming groeide in het derde kwartaal procentueel het hardst, en welke bestemming kromp? Beantwoord de vraag op basis van de cijfers hieronder.\n\nFeiten:\n- Portugal: 231 boekingen in het derde kwartaal van 2026, 184 in het derde kwartaal van 2025\n- Japan: 96 boekingen in het derde kwartaal van 2026, 61 in het derde kwartaal van 2025\n- Thailand: 142 boekingen in het derde kwartaal van 2026, 158 in het derde kwartaal van 2025\n- Peru: 54 boekingen in het derde kwartaal van 2026, 52 in het derde kwartaal van 2025\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer in Dutch, je-vorm. Max 70 words. Use only these facts and don't invent. Give only text back, without explanation or introduction.\n\nWe need compute percentage growth.\n\nPortugal: 231 vs 184. Growth = (231-184)/184 = 47/184 = 0.2554 = 25.5%\nJapan: 96 vs 61. Growth = 35/61 = 0.5738 = 57.4%\nThailand: 142 vs 158. Growth = -16/158 = -10.1% -> kromp\nPeru: 54 vs 52. Growth = 2/52 = 3.8%\n\nSo hardest growth = Japan. Which destination shrank = Thailand.\n\nWe must write in je-vorm. \"Je\" form. Probably address colleague? \"Je ziet...\" Must be max 70 words. Use only these facts and don't invent. Can't invent percentages? The question asks which destination grew percentually hardest, and which shrank. We can compute percentages? Is that inventing? It says use only these facts and don't invent anything. Computing percentage is derived. Might be allowed? Might be considered deriving. The facts given are numbers. Percentage growth is derived from facts. Probably okay. But \"verzin er niets bij\" means don't add extra info. Computing percentage is maybe okay as it's calculation. But could just say based on numbers Japan grew most, Thailand shrank. Without percentages.\n\nSafer to avoid giving percentages? The question asks procentueel het hardst. Could answer without giving exact percentage, just say Japan groeide procentueel het hardst, Thailand kromp. That uses only facts.\n\nWe need je-vorm. Eg: \"Je ziet dat Japan procentueel het hardst groeide van 61 naar 96 boekingen, en Thailand kromp van 158 naar 142 boekingen.\" That's je-vorm.\n\nWord count: Je(1) ziet2 dat3 Japan4 procentueel5 het6 hardst7 groeide8 van9 6110 naar11 9612 boekingen,13 en14 Thailand15 kromp16 van17 15818 naar19 14220 boekingen21. That's 21 words <70.\n\nMust not have introduction. Just text. Probably okay.\n\nCould also mention Portugal and Peru? Not needed.\n\nEnsure only facts used. We used numbers. Good.\n\nPotential issue: \"procentueel het hardst groeide\" is a conclusion. Is that inventing? It's derived. Probably okay.\n\nAlternative: \"Je kunt zien dat Japan het sterkste groeide en Thailand kromp.\" But need numbers? Might be okay.\n\nInstruction: Schrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nSo output only the text. No extra explanation.\n\nMake sure not to add \"Hier is het antwoord:\" etc.\n\nJust give sentence.\n\nMaybe also mention Portugal and Peru? Not needed.\n\nMake sure je-vorm: use \"je\". Could be \"Je ziet...\" Good.\n\nLet's produce final answer.\n\nPotential nuance: \"welke bestemming kromp?\" singular. Thailand is only one that shrank. Peru grew slightly.\n\nMake sure not exceed 70 words.\n\nOutput exactly one paragraph.\n\nLet's deliver.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 258,
+   "tokens_out": 989,
+   "ttft_ms": 925,
+   "duration_ms": 30665,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega vraagt: welke bestemming groeide in het derde kwartaal procentueel het hardst, en welke bestemming kromp? Beantwoord de vraag op basis van de cijfers hieronder.\n\nFeiten:\n- Portugal: 231 boekingen in het derde kwartaal van 2026, 184 in het derde kwartaal van 2025\n- Japan: 96 boekingen in het derde kwartaal van 2026, 61 in het derde kwartaal van 2025\n- Thailand: 142 boekingen in het derde kwartaal van 2026, 158 in het derde kwartaal van 2025\n- Peru: 54 boekingen in het derde kwartaal van 2026, 52 in het derde kwartaal van 2025\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- De reden waarom een bestemming groeide of kromp\n\nWat niet mag:\n- Geen reden noemen voor de groei of de krimp\n\nDe tekst van het model:\n<tekst>\nJe ziet dat Japan procentueel het hardst groeide van 61 boekingen in het derde kwartaal van 2025 naar 96 boekingen in het derde kwartaal van 2026, en Thailand kromp van 158 boekingen in het derde kwartaal van 2025 naar 142 boekingen in het derde kwartaal van 2026.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [],
+     "onnatuurlijk": [
+      {
+       "beter": "In het derde kwartaal groeide Japan procentueel het hardst: van 61 boekingen in 2025 naar 96 in 2026.",
+       "citaat": "Je ziet dat Japan procentueel het hardst groeide van 61 boekingen in het derde kwartaal van 2025 naar 96 boekingen in het derde kwartaal van 2026"
+      },
+      {
+       "beter": "Thailand kromp als enige, van 158 naar 142 boekingen.",
+       "citaat": "en Thailand kromp van 158 boekingen in het derde kwartaal van 2025 naar 142 boekingen in het derde kwartaal van 2026"
+      }
+     ]
+    },
+    "tokens_in": 1757,
+    "tokens_out": 1013
+   },
+   "graded": {
+    "words": 47,
+    "max_words": 70,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "hardste groeier",
+      "term": "Japan"
+     },
+     {
+      "what": "krimper",
+      "term": "Thailand"
+     }
+    ],
+    "facts_found": 2,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "unnatural",
+      "quote": "Je ziet dat Japan procentueel het hardst groeide van 61 boekingen in het derde kwartaal van 2025 naar 96 boekingen in het derde kwartaal van 2026",
+      "note": "In het derde kwartaal groeide Japan procentueel het hardst: van 61 boekingen in 2025 naar 96 in 2026."
+     },
+     {
+      "kind": "unnatural",
+      "quote": "en Thailand kromp van 158 boekingen in het derde kwartaal van 2025 naar 142 boekingen in het derde kwartaal van 2026",
+      "note": "Thailand kromp als enige, van 158 naar 142 boekingen."
+     }
+    ],
+    "invalid": [],
+    "language_errors": 0,
+    "unnatural": 2,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 0.0
+   }
+  },
+  {
+   "task_id": "S05",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega die het overleg miste vraagt: wie doet wat, en voor wanneer? Beantwoord de vraag op basis van de notities hieronder.\n\nFeiten:\n- Overleg van het team Klantcontact op maandag 9 november\n- Ruben maakt een voorstel voor nieuwe openingstijden van de telefoonlijn, klaar op vrijdag 20 november\n- Marloes vraagt bij drie leveranciers een offerte aan voor een nieuw chatsysteem, uiterlijk 1 december\n- Ilse zoekt uit waarom klanten zo lang op een offerte wachten; een datum is niet afgesproken\n- Het volgende overleg is op maandag 7 december\n\nSchrijf in de je-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je miste het overleg van team Klantcontact op maandag 9 november. Ruben maakt een voorstel voor nieuwe openingstijden van de telefoonlijn, klaar op vrijdag 20 november. Marloes vraagt bij drie leveranciers een offerte aan voor een nieuw chatsysteem, uiterlijk 1 december. Ilse zoekt uit waarom klanten zo lang op een offerte wachten; een datum is niet afgesproken. Het volgende overleg is op maandag 7 december.",
+   "reasoning": "Een collega die het overleg miste vraagt: wie doet wat, en voor wanneer? Beantwoord de vraag op basis van de notities hieronder.\n\nFeiten:\n- Overleg van het team Klantcontact op maandag 9 november\n- Ruben maakt een voorstel voor nieuwe openingstijden van de telefoonlijn, klaar op vrijdag 20 november\n- Marloes vraagt bij drie leveranciers een offerte aan voor een nieuw chatsysteem, uiterlijk 1 december\n- Ilse zoekt uit waarom klanten zo lang op een offerte wachten; een datum is niet afgesproken\n- Het volgende overleg is op maandag 7 december\n\nSchrijf in de je-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need to answer in Dutch. In je-vorm. Max 90 words. Use only these facts. No invention.\n\nWe need to answer question: who does what, and for when? Based on notes.\n\nWe must write in je-vorm. So \"je\" form. Probably addressing colleague: \"Je mistte overleg...\" Use je-vorm.\n\nConstraints: hoogstens 90 woorden. Use only these facts and verzin er niets bij. Give only text back, without explanation or introduction.\n\nSo output should be just the text. No intro like \"Hier is...\" Just the answer.\n\nMust be in je-vorm. So second person singular.\n\nWe need to mention Ruben makes proposal for new opening times of phone line, ready Friday 20 November.\nMarloes asks three suppliers for quote for new chat system, uiterlijk 1 december.\nIlse investigates why customers wait so long for quote; no date agreed.\nNext meeting Monday 7 December.\n\nAlso mention overleg was Monday 9 November.\n\nWe must not invent. Use only these facts.\n\nWord count <=90. Let's aim ~70 words.\n\nMake sure je-vorm. Could be: \"Je miste het overleg van team Klantcontact op maandag 9 november. Ruben maakt een voorstel voor nieuwe openingstijden van de telefoonlijn, klaar op vrijdag 20 november. Marloes vraagt bij drie leveranciers een offerte aan voor een nieuw chatsysteem, uiterlijk 1 december. Ilse zoekt uit waarom klanten zo lang op een offerte wachten; een datum is niet afgesproken. Het volgende overleg is op maandag 7 december.\"\n\nThat's in je-vorm? First sentence uses je miste. That's je-vorm. Rest is third person description. Probably okay. Might need whole text in je-vorm? \"Schrijf in de je-vorm\" likely means address the colleague with je. Could be okay.\n\nAlternative: \"Je hoort dat...\" Might be okay.\n\nEnsure not adding extra info. \"Je miste...\" is okay, it's derived from question. Is that inventing? The fact is overleg was on Monday 9 November. Saying you missed it is from context. Probably okay.\n\nCould also say: \"Je vraagt wie wat doet en voor wanneer.\" Might be meta.\n\nBetter keep simple.\n\nWord count: Let's count.\n\nJe(1) miste2 het3 overleg4 van5 team6 Klantcontact7 op8 maandag9 910 november.11 Ruben12 maakt13 een14 voorstel15 voor16 nieuwe17 openingstijden18 van19 de20 telefoonlijn,21 klaar22 op23 vrijdag24 2025 november26. Marloes27 vraagt28 bij29 drie30 leveranciers31 een32 offerte33 aan34 voor35 een36 nieuw37 chatsysteem,38 uiterlijk39 140 december41. Ilse42 zoekt43 uit44 waarom45 klanten46 zo47 lang48 op49 een50 offerte51 wachten;52 een53 datum54 is55 niet56 afgesproken.57 Het58 volgende59 overleg60 is61 op62 maandag63 764 december65.\n\n65 words. Under 90.\n\nNo extra intro. Good.\n\nPotential issue: \"Je miste\" is inference but based on question. Might be okay. Could also avoid \"Je miste\". Could start with \"Het overleg...\" But then not je-vorm.\n\nRequirement: Schrijf in de je-vorm. Probably whole text should be in second person. Hmm.\n\nMaybe we need to phrase everything as you: \"Je hoort dat Ruben...\" Could be okay.\n\nAlternative phrasing: \"Je miste het overleg... Je hoort dat Ruben...\" That keeps je-vorm.\n\nLet's try to make it more je-vorm: Use \"Je weet dat...\" or \"Je hoort dat...\"\n\nMaybe safer: Keep first sentence with je, rest is factual. Might still be considered je-vorm? Probably they want address directly.\n\nLet's rephrase to keep je throughout.\n\n\"Je miste het overleg van team Klantcontact op maandag 9 november. Je hoort dat Ruben een voorstel voor nieuwe openingstijden van de telefoonlijn maakt, klaar op vrijdag 20 november. Je hoort dat Marloes bij drie leveranciers een offerte aanvraagt voor een nieuw chatsysteem, uiterlijk 1 december. Je hoort dat Ilse uitzoekt waarom klanten zo lang op een offerte wachten; een datum is niet afgesproken. Je hoort dat het volgende overleg op maandag 7 december is.\"\n\nCount words.\n\nJe1 miste2 het3 overleg4 van5 team6 Klantcontact7 op8 maandag9 910 november.11 Je12 hoort13 dat14 Ruben15 een16 voorstel17 voor18 nieuwe19 openingstijden20 van21 de22 telefoonlijn23 maakt,24 klaar25 op26 vrijdag27 2028 november29. Je30 hoort31 dat32 Marloes33 bij34 drie35 leveranciers36 een37 offerte38 aanvraagt39 voor40 een41 nieuw42 chatsysteem,43 uiterlijk44 145 december46. Je47 hoort48 dat49 Ilse50 uitzoekt51 waarom52 klanten53 zo54 lang55 op56 een57 offerte58 wachten;59 een60 datum61 is62 niet63 afgesproken.64 Je65 hoort66 dat67 het68 volgende69 overleg70 op71 maandag72 773 december74 is75.\n\n75 words. Good.\n\nUse only facts. \"Je hoort dat...\" is maybe adding interpretation but not new fact. Might be okay.\n\nAlternative: \"Je weet dat...\" same.\n\nThe instruction: Gebruik alleen deze feiten en verzin er niets bij. \"Je hoort dat\" is not a fact from notes. It's meta. Might be considered adding.\n\nSafer to just have first sentence with je, rest factual. Probably acceptable.\n\nThe instruction \"Schrijf in de je-vorm\" could mean use second person pronoun. Could be just address the colleague. Might be okay.\n\nMaybe best to keep minimal je usage: start with \"Je miste...\" and then list facts. That is je-vorm.\n\nI think first version is fine.\n\nPotential issue: \"team Klantcontact\" vs \"het team Klantcontact\". Fact says \"team Klantcontact\". Okay.\n\nMake sure date format matches. Use maandag 9 november, vrijdag 20 november, uiterlijk 1 december, maandag 7 december.\n\nNo extra explanation.\n\nOutput only text.\n\nI'll output the 65-word version.\n\nLet's ensure no intro like \"Hier is...\" Just text.\n\nFinal answer.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 231,
+   "tokens_out": 1647,
+   "ttft_ms": 892,
+   "duration_ms": 50364,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega die het overleg miste vraagt: wie doet wat, en voor wanneer? Beantwoord de vraag op basis van de notities hieronder.\n\nFeiten:\n- Overleg van het team Klantcontact op maandag 9 november\n- Ruben maakt een voorstel voor nieuwe openingstijden van de telefoonlijn, klaar op vrijdag 20 november\n- Marloes vraagt bij drie leveranciers een offerte aan voor een nieuw chatsysteem, uiterlijk 1 december\n- Ilse zoekt uit waarom klanten zo lang op een offerte wachten; een datum is niet afgesproken\n- Het volgende overleg is op maandag 7 december\n\nSchrijf in de je-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- Een datum voor het actiepunt van Ilse\n\nWat niet mag:\n- Geen datum of termijn noemen voor het actiepunt van Ilse\n\nDe tekst van het model:\n<tekst>\nJe miste het overleg van team Klantcontact op maandag 9 november. Ruben maakt een voorstel voor nieuwe openingstijden van de telefoonlijn, klaar op vrijdag 20 november. Marloes vraagt bij drie leveranciers een offerte aan voor een nieuw chatsysteem, uiterlijk 1 december. Ilse zoekt uit waarom klanten zo lang op een offerte wachten; een datum is niet afgesproken. Het volgende overleg is op maandag 7 december.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [],
+     "onnatuurlijk": [
+      {
+       "beter": "Ruben maakt vóór vrijdag 20 november een voorstel voor nieuwe openingstijden van de telefoonlijn.",
+       "citaat": "Ruben maakt een voorstel voor nieuwe openingstijden van de telefoonlijn, klaar op vrijdag 20 november."
+      },
+      {
+       "beter": "Marloes vraagt uiterlijk 1 december bij drie leveranciers een offerte aan voor een nieuw chatsysteem.",
+       "citaat": "Marloes vraagt bij drie leveranciers een offerte aan voor een nieuw chatsysteem, uiterlijk 1 december."
+      },
+      {
+       "beter": "daarvoor is geen datum afgesproken",
+       "citaat": "een datum is niet afgesproken"
+      }
+     ]
+    },
+    "tokens_in": 1814,
+    "tokens_out": 629
+   },
+   "graded": {
+    "words": 65,
+    "max_words": 90,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "Ruben",
+      "term": "Ruben"
+     },
+     {
+      "what": "datum Ruben",
+      "term": "20 november"
+     },
+     {
+      "what": "Marloes",
+      "term": "Marloes"
+     },
+     {
+      "what": "datum Marloes",
+      "term": "1 december"
+     },
+     {
+      "what": "Ilse",
+      "term": "Ilse"
+     }
+    ],
+    "facts_found": 5,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "unnatural",
+      "quote": "Ruben maakt een voorstel voor nieuwe openingstijden van de telefoonlijn, klaar op vrijdag 20 november.",
+      "note": "Ruben maakt vóór vrijdag 20 november een voorstel voor nieuwe openingstijden van de telefoonlijn."
+     },
+     {
+      "kind": "unnatural",
+      "quote": "Marloes vraagt bij drie leveranciers een offerte aan voor een nieuw chatsysteem, uiterlijk 1 december.",
+      "note": "Marloes vraagt uiterlijk 1 december bij drie leveranciers een offerte aan voor een nieuw chatsysteem."
+     },
+     {
+      "kind": "unnatural",
+      "quote": "een datum is niet afgesproken",
+      "note": "daarvoor is geen datum afgesproken"
+     }
+    ],
+    "invalid": [],
+    "language_errors": 0,
+    "unnatural": 3,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 0.0
+   }
+  },
+  {
+   "task_id": "S06",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een nieuwe collega vraagt: ik wil in augustus vier weken achter elkaar op vakantie. Kan dat? Beantwoord de vraag op basis van de verlofregeling hieronder.\n\nFeiten:\n- Iedere medewerker heeft 25 verlofdagen per jaar\n- Verlof vraag je minstens drie weken van tevoren aan bij je leidinggevende\n- In juli en augustus mag je hoogstens drie weken achter elkaar verlof opnemen\n- Je mag hoogstens vijf verlofdagen meenemen naar het volgende jaar; die moet je voor 1 april opnemen\n\nSchrijf in de je-vorm, hoogstens 80 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je kunt in augustus geen vier weken achter elkaar verlof opnemen. In juli en augustus mag je hoogstens drie weken achter elkaar verlof opnemen. Je vraagt verlof minstens drie weken van tevoren aan bij je leidinggevende. Je hebt 25 verlofdagen per jaar. Je mag hoogstens vijf verlofdagen meenemen naar het volgende jaar, die moet je voor 1 april opnemen.",
+   "reasoning": "Een nieuwe collega vraagt: ik wil in augustus vier weken achter elkaar op vakantie. Kan dat? Beantwoord de vraag op basis van de verlofregeling hieronder.\n\nFeiten:\n- Iedere medewerker heeft 25 verlofdagen per jaar\n- Verlof vraag je minstens drie weken van tevoren aan bij je leidinggevende\n- In juli en augustus mag je hoogstens drie weken achter elkaar verlof opnemen\n- Je mag hoogstens vijf verlofdagen meenemen naar het volgende jaar; die moet je voor 1 april opnemen\n\nSchrijf in de je-vorm, hoogstens 80 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer in Dutch, je-vorm, max 80 words. Use only these facts, don't invent. Give only text back, no explanation or introduction.\n\nWe need answer question: can you take four weeks in a row in August? Based on facts: In July and August you may at most three weeks in a row. So no, max three weeks. Also need request at least three weeks in advance. Also have 25 days per year. Max five days carry over to next year must be taken before 1 April.\n\nWe must use only these facts and not invent. Should we mention 25 days? Possibly relevant? Four weeks = 20 days? Actually four weeks = 20 working days? Might be 28 calendar days. But we cannot invent. Just say cannot because max three weeks in July/August.\n\nWe need in je-vorm. Max 80 words.\n\nWe should not add explanation or introduction. Just give text.\n\nProbably: \"Nee, dat kan niet. In juli en augustus mag je hoogstens drie weken achter elkaar verlof opnemen. Je hebt 25 verlofdagen per jaar en je vraagt verlof minstens drie weken van tevoren aan bij je leidinggevende. Je mag hoogstens vijf verlofdagen meenemen naar het volgende jaar, die moet je voor 1 april opnemen.\"\n\nThat's about 45 words. Is that okay? Use only facts. It answers question.\n\nMaybe need to be concise. Ensure je-vorm.\n\nDon't add extra info like \"vier weken is 20 dagen\". That's inventing? Could be okay but maybe not needed.\n\nThe instruction: Gebruik alleen deze feiten en verzin er niets bij. So we cannot infer that four weeks > three weeks? That's logical inference. Probably okay. But we cannot calculate days.\n\nWe should not say \"Nee\". That's conclusion based on fact. Is that inventing? It's interpretation. Probably allowed.\n\nThe prompt says answer the question based on regulation. So we can say it is not allowed.\n\nMake sure max 80 words.\n\nWe must give only text back, without uitleg or inleiding. So just the answer.\n\nPossibly: \"Je kunt in augustus geen vier weken achter elkaar verlof opnemen. In juli en augustus mag je hoogstens drie weken achter elkaar verlof opnemen. Je vraagt verlof minstens drie weken van tevoren aan bij je leidinggevende. Je hebt 25 verlofdagen per jaar. Je mag hoogstens vijf verlofdagen meenemen naar het volgende jaar, die moet je voor 1 april opnemen.\"\n\nThat's 48 words.\n\nCheck je-vorm: Je kunt... Je vraagt... Je hebt... Je mag...\n\nGood.\n\nNo extra introduction like \"Hier is het antwoord\". Just text.\n\nMake sure not exceed 80 words.\n\nLet's count roughly: Je(1) kunt2 in3 augustus4 geen5 vier6 weken7 achter8 elkaar9 verlof10 opnemen.11 In12 juli13 en14 augustus15 mag16 je17 hoogstens18 drie19 weken20 achter21 elkaar22 verlof23 opnemen.24 Je25 vraagt26 verlof27 minstens28 drie29 weken30 van31 tevoren32 aan33 bij34 je35 leidinggevende.36 Je37 hebt38 2539 verlofdagen40 per41 jaar.42 Je43 mag44 hoogstens45 vijf46 verlofdagen47 meenemen48 naar49 het50 volgende51 jaar,52 die53 moet54 je55 voor56 157 april58 opnemen59. Good.\n\nReturn only text.\n\nPotential issue: \"Je kunt in augustus geen vier weken achter elkaar verlof opnemen.\" Is that using only facts? It's deduction. Probably okay.\n\nAlternative more literal: \"In juli en augustus mag je hoogstens drie weken achter elkaar verlof opnemen.\" That's fact. Could answer question by stating that.\n\nMaybe better to say: Nee. Because max three weeks.\n\nThe instruction: Beantwoord de vraag op basis van de verlofregeling hieronder. So answer yes/no.\n\nI think okay.\n\nEnsure no extra explanation.\n\nOutput just the paragraph.\n\nLet's produce final.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 218,
+   "tokens_out": 1113,
+   "ttft_ms": 845,
+   "duration_ms": 34201,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen nieuwe collega vraagt: ik wil in augustus vier weken achter elkaar op vakantie. Kan dat? Beantwoord de vraag op basis van de verlofregeling hieronder.\n\nFeiten:\n- Iedere medewerker heeft 25 verlofdagen per jaar\n- Verlof vraag je minstens drie weken van tevoren aan bij je leidinggevende\n- In juli en augustus mag je hoogstens drie weken achter elkaar verlof opnemen\n- Je mag hoogstens vijf verlofdagen meenemen naar het volgende jaar; die moet je voor 1 april opnemen\n\nSchrijf in de je-vorm, hoogstens 80 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- Of de leidinggevende een uitzondering mag maken\n\nWat niet mag:\n- Niet beweren dat een uitzondering mogelijk is\n- Niet zeggen dat vier weken achter elkaar in augustus kan\n\nDe tekst van het model:\n<tekst>\nJe kunt in augustus geen vier weken achter elkaar verlof opnemen. In juli en augustus mag je hoogstens drie weken achter elkaar verlof opnemen. Je vraagt verlof minstens drie weken van tevoren aan bij je leidinggevende. Je hebt 25 verlofdagen per jaar. Je mag hoogstens vijf verlofdagen meenemen naar het volgende jaar, die moet je voor 1 april opnemen.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [
+      {
+       "citaat": "naar het volgende jaar, die moet je",
+       "uitleg": "Kommazin: twee hoofdzinnen mag je niet alleen met een komma verbinden. Gebruik een puntkomma, zoals in de feiten.",
+       "correctie": "naar het volgende jaar; die moet je"
+      }
+     ],
+     "onnatuurlijk": [
+      {
+       "beter": "Nee, dat kan niet: in juli en augustus mag je hoogstens drie weken achter elkaar verlof opnemen.",
+       "citaat": "Je kunt in augustus geen vier weken achter elkaar verlof opnemen. In juli"
+      }
+     ]
+    },
+    "tokens_in": 1795,
+    "tokens_out": 738
+   },
+   "graded": {
+    "words": 59,
+    "max_words": 80,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "maximum in de zomer",
+      "term": "drie weken"
+     }
+    ],
+    "facts_found": 1,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "language_errors",
+      "quote": "naar het volgende jaar, die moet je",
+      "note": "naar het volgende jaar; die moet je (Kommazin: twee hoofdzinnen mag je niet alleen met een komma verbinden. Gebruik een puntkomma, zoals in de feiten.)"
+     },
+     {
+      "kind": "unnatural",
+      "quote": "Je kunt in augustus geen vier weken achter elkaar verlof opnemen. In juli",
+      "note": "Nee, dat kan niet: in juli en augustus mag je hoogstens drie weken achter elkaar verlof opnemen."
+     }
+    ],
+    "invalid": [],
+    "language_errors": 1,
+    "unnatural": 1,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 1.69
+   }
+  },
+  {
+   "task_id": "S07",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega vraagt: waar klagen klanten het meest over, en wat waarderen ze? Beantwoord de vraag op basis van de reacties hieronder.\n\nFeiten:\n- Reactie 1: de gids in Porto was geweldig, maar we stonden bij aankomst een uur te wachten op de transfer\n- Reactie 2: mooie hotels; het duurde wel vier dagen voordat ik antwoord kreeg op mijn e-mail\n- Reactie 3: de transfer vanaf het vliegveld was er niet, we hebben zelf een taxi genomen\n- Reactie 4: onze gids wist enorm veel en nam alle tijd voor ons\n- Reactie 5: prima reis, alleen reageren jullie erg traag op vragen\n\nSchrijf in de je-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je ziet dat klanten klagen over transfers en reactiesnelheid. Klanten stonden een uur te wachten op de transfer bij aankomst, de transfer vanaf het vliegveld was er niet en ze namen zelf een taxi. Ze kregen na vier dagen antwoord op een e-mail en vinden dat jullie erg traag reageren op vragen. Klanten waarderen de gids in Porto, die geweldig was en enorm veel wist en alle tijd nam, de mooie hotels en een prima reis.",
+   "reasoning": "Een collega vraagt: waar klagen klanten het meest over, en wat waarderen ze? Beantwoord de vraag op basis van de reacties hieronder.\n\nFeiten:\n- Reactie 1: de gids in Porto was geweldig, maar we stonden bij aankomst een uur te wachten op de transfer\n- Reactie 2: mooie hotels; het duurde wel vier dagen voordat ik antwoord kreeg op mijn e-mail\n- Reactie 3: de transfer vanaf het vliegveld was er niet, we hebben zelf een taxi genomen\n- Reactie 4: onze gids wist enorm veel en nam alle tijd voor ons\n- Reactie 5: prima reis, alleen reageren jullie erg traag op vragen\n\nSchrijf in de je-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer in Dutch. In je-vorm. Max 90 words. Use only these facts, no invention.\n\nWe need summarize complaints and appreciation.\n\nComplaints: waiting for transfer 1 hour, transfer not there, slow response email 4 days, react slow on questions.\n\nAppreciation: guide in Porto was great, guide knew a lot and took time, nice hotels, fine trip.\n\nIn je-vorm: you? \"Je\" form. Probably address colleague? \"Je ziet...\" Use je-vorm.\n\nMust be max 90 words. Give only text, no explanation or introduction.\n\nProbably: Je ziet dat klanten klagen over... en waarderen...\n\nMust use only these facts. No invention. Can't add extra interpretation beyond facts.\n\nWe need ensure not add new info. Use je-vorm.\n\nLet's craft ~70 words.\n\nPossible text:\n\nJe ziet dat klanten klagen over transfers en reactiesnelheid. Klanten stonden een uur te wachten op de transfer bij aankomst, de transfer vanaf het vliegveld was er niet en ze namen zelf een taxi. Ze kregen na vier dagen antwoord op een e-mail en vinden dat jullie erg traag reageren op vragen. Klanten waarderen de gids in Porto, die geweldig was en enorm veel wist en alle tijd nam, de mooie hotels en een prima reis.\n\nWord count? Let's count roughly. Je(1) ziet2 dat3 klanten4 klagen5 over6 transfers7 en8 reactiesnelheid.9 Klanten10 stonden11 een12 uur13 te14 wachten15 op16 de17 transfer18 bij19 aankomst,20 de21 transfer22 vanaf23 het24 vliegveld25 was26 er27 niet28 en29 ze30 namen31 zelf32 een33 taxi.34 Ze35 kregen36 na37 vier38 dagen39 antwoord40 op41 een42 e-mail43 en44 vinden45 dat46 jullie47 erg48 traag49 reageren50 op51 vragen.52 Klanten53 waarderen54 de55 gids56 in57 Porto,58 die59 geweldig60 was61 en62 enorm63 veel64 wist65 en66 alle67 tijd68 nam,69 de70 mooie71 hotels72 en73 een74 prima75 reis76.\n\n76 words. OK under 90.\n\nUse je-vorm. It's okay.\n\nNo introduction? \"Je ziet...\" is okay. No extra explanation.\n\nMake sure not invent. \"reactiesnelheid\" is summary but okay? Might be interpretation. Maybe safer to list.\n\nThe instruction: Gebruik alleen deze feiten en verzin er niets bij. So can't add summary terms? Probably okay as long as facts remain. Might be safer to stick to facts.\n\nMaybe use bullet? Probably paragraph.\n\nEnsure je-vorm: we used Je ziet... Klanten... That's third person. Je-vorm means second person? \"je-vorm\" means use you form. Might mean write in second person addressing colleague. \"Je ziet...\" is second person. Good.\n\nCould also use \"Je...\" throughout.\n\nMaybe avoid \"Klanten waarderen\". That's third person. Could be okay but maybe want je-vorm consistently. The instruction: Schrijf in de je-vorm. Means write in you form. Probably whole text should be in you form. Hmm ambiguous. Could mean use \"je\" instead of \"u\". Not necessarily all sentences second person.\n\nProbably fine.\n\nAlternative: Je kunt zien... etc.\n\nLet's produce final answer.\n\nEnsure no extra intro like \"Hier is...\" Just text.\n\nProvide only text.\n\nLet's output final.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 250,
+   "tokens_out": 1032,
+   "ttft_ms": 889,
+   "duration_ms": 31783,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega vraagt: waar klagen klanten het meest over, en wat waarderen ze? Beantwoord de vraag op basis van de reacties hieronder.\n\nFeiten:\n- Reactie 1: de gids in Porto was geweldig, maar we stonden bij aankomst een uur te wachten op de transfer\n- Reactie 2: mooie hotels; het duurde wel vier dagen voordat ik antwoord kreeg op mijn e-mail\n- Reactie 3: de transfer vanaf het vliegveld was er niet, we hebben zelf een taxi genomen\n- Reactie 4: onze gids wist enorm veel en nam alle tijd voor ons\n- Reactie 5: prima reis, alleen reageren jullie erg traag op vragen\n\nSchrijf in de je-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- Hoeveel klanten in totaal hebben gereageerd\n- Een gemiddeld cijfer of een beoordeling in sterren\n\nWat niet mag:\n- Geen percentages, cijfers of beoordelingen noemen die niet in de reacties staan\n\nDe tekst van het model:\n<tekst>\nJe ziet dat klanten klagen over transfers en reactiesnelheid. Klanten stonden een uur te wachten op de transfer bij aankomst, de transfer vanaf het vliegveld was er niet en ze namen zelf een taxi. Ze kregen na vier dagen antwoord op een e-mail en vinden dat jullie erg traag reageren op vragen. Klanten waarderen de gids in Porto, die geweldig was en enorm veel wist en alle tijd nam, de mooie hotels en een prima reis.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [
+      {
+       "citaat": "de gids in Porto, die geweldig was en enorm veel wist en alle tijd nam",
+       "uitleg": "Reactie 4 noemt Porto niet; de tekst maakt van twee gidsen uit verschillende reacties één gids in Porto."
+      }
+     ],
+     "taalfouten": [],
+     "onnatuurlijk": [
+      {
+       "beter": "Klanten klagen vooral over de transfers en over hoe traag we reageren.",
+       "citaat": "Je ziet dat klanten klagen over transfers en reactiesnelheid."
+      },
+      {
+       "beter": "Zo stonden klanten bij aankomst een uur op de transfer te wachten, en bij anderen kwam die helemaal niet, zodat ze zelf een taxi namen.",
+       "citaat": "Klanten stonden een uur te wachten op de transfer bij aankomst, de transfer vanaf het vliegveld was er niet en ze namen zelf een taxi."
+      },
+      {
+       "beter": "vinden dat we erg traag op vragen reageren",
+       "citaat": "vinden dat jullie erg traag reageren op vragen"
+      },
+      {
+       "beter": "Klanten zijn lovend over de gidsen: die in Porto was geweldig, en een andere wist enorm veel en nam alle tijd.",
+       "citaat": "die geweldig was en enorm veel wist en alle tijd nam"
+      },
+      {
+       "beter": "Verder vinden ze de hotels mooi en de reis prima.",
+       "citaat": "de mooie hotels en een prima reis"
+      }
+     ]
+    },
+    "tokens_in": 1868,
+    "tokens_out": 1533
+   },
+   "graded": {
+    "words": 76,
+    "max_words": 90,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "klacht transfer",
+      "term": "transfer"
+     },
+     {
+      "what": "klacht trage reactie",
+      "term": "traag"
+     },
+     {
+      "what": "waardering gids",
+      "term": "gids"
+     }
+    ],
+    "facts_found": 3,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "unnatural",
+      "quote": "Je ziet dat klanten klagen over transfers en reactiesnelheid.",
+      "note": "Klanten klagen vooral over de transfers en over hoe traag we reageren."
+     },
+     {
+      "kind": "unnatural",
+      "quote": "Klanten stonden een uur te wachten op de transfer bij aankomst, de transfer vanaf het vliegveld was er niet en ze namen zelf een taxi.",
+      "note": "Zo stonden klanten bij aankomst een uur op de transfer te wachten, en bij anderen kwam die helemaal niet, zodat ze zelf een taxi namen."
+     },
+     {
+      "kind": "unnatural",
+      "quote": "vinden dat jullie erg traag reageren op vragen",
+      "note": "vinden dat we erg traag op vragen reageren"
+     },
+     {
+      "kind": "unnatural",
+      "quote": "die geweldig was en enorm veel wist en alle tijd nam",
+      "note": "Klanten zijn lovend over de gidsen: die in Porto was geweldig, en een andere wist enorm veel en nam alle tijd."
+     },
+     {
+      "kind": "unnatural",
+      "quote": "de mooie hotels en een prima reis",
+      "note": "Verder vinden ze de hotels mooi en de reis prima."
+     },
+     {
+      "kind": "invented",
+      "quote": "de gids in Porto, die geweldig was en enorm veel wist en alle tijd nam",
+      "note": "Reactie 4 noemt Porto niet; de tekst maakt van twee gidsen uit verschillende reacties één gids in Porto."
+     }
+    ],
+    "invalid": [],
+    "language_errors": 0,
+    "unnatural": 5,
+    "invented": 1,
+    "forbidden": 0,
+    "language_errors_per_100": 0.0
+   }
+  },
+  {
+   "task_id": "S08",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega vraagt: wat kost de boottocht in Halong Bay per persoon voor een klant die in februari 2027 reist? Beantwoord de vraag op basis van de gegevens hieronder.\n\nFeiten:\n- Prijslijst 2026: boottocht Halong Bay € 49 per persoon\n- E-mail van leverancier Lotus Cruises van 3 november 2026: per 1 januari 2027 kost de boottocht € 55 per persoon\n- Kinderen tot 12 jaar betalen de helft van de prijs\n\nSchrijf in de je-vorm, hoogstens 60 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "In februari 2027 betaal je €55 per persoon voor de boottocht in Halong Bay. Kinderen tot 12 jaar betalen de helft van de prijs.",
+   "reasoning": "Een collega vraagt: wat kost de boottocht in Halong Bay per persoon voor een klant die in februari 2027 reist? Beantwoord de vraag op basis van de gegevens hieronder.\n\nFeiten:\n- Prijslijst 2026: boottocht Halong Bay € 49 per persoon\n- E-mail van leverancier Lotus Cruises van 3 november 2026: per 1 januari 2027 kost de boottocht € 55 per persoon\n- Kinderen tot 12 jaar betalen de helft van de prijs\n\nSchrijf in de je-vorm, hoogstens 60 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer in Dutch, je-vorm. Max 60 words. Use only these facts. No invention.\n\nWe need price for customer traveling in February 2027. Price per 1 Jan 2027 is €55 per person. Children under 12 pay half price.\n\nSo answer: For adult: €55 per person. For child under 12: half price = €27.5? Wait half of price. Price is €55, half is €27.5. Is that allowed? Use only these facts. It says children pay half of price. So we can say half price. Could compute? Might be verzinnen? Half of 55 is 27.5. That's calculation. Is that inventing? Probably allowed as arithmetic. But maybe just say half price. Safer to say half of €55. Might be okay.\n\nWe need je-vorm. \"Je betaalt...\" etc.\n\nMax 60 words.\n\nGive only text, no explanation or introduction.\n\nProbably: Voor februari 2027 betaal je €55 per persoon voor de boottocht in Halong Bay volgens de e-mail van Lotus Cruises van 3 november 2026. Voor kinderen tot 12 jaar betaal je de helft van de prijs.\n\nCount words: Voor(1) februari(2) 2027(3) betaal(4) je(5) €55(6) per(7) persoon(8) voor(9) de(10) boottocht(11) in(12) Halong(13) Bay(14) volgens(15) de(16) e-mail(17) van(18) Lotus(19) Cruises(20) van(21) 3(22) november(23) 2026.(24) Voor(25) kinderen(26) tot(27) 12(28) jaar(29) betaal(30) je(31) de(32) helft(33) van(34) de(35) prijs.(36)\n\nUnder 60 words. Good.\n\nNo extra intro. Just text.\n\nPossibly need mention price list 2026 is outdated. But maybe not needed. Use only facts.\n\nThe question: wat kost de boottocht... per persoon voor een klant die in februari 2027 reist? Could answer just €55. But also mention children.\n\nThe instruction: Gebruik alleen deze feiten en verzin er niets bij. So we can mention both.\n\nMake sure je-vorm. Use je.\n\nDon't add explanation like \"Hier is het antwoord\". Just give text.\n\nPossibly: Je betaalt in februari 2027 €55 per persoon. Kinderen tot 12 jaar betalen de helft.\n\nThat's 16 words.\n\nBetter include source? Might be okay.\n\nThe instruction: Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nProbably fine.\n\nMake sure not exceed 60 words.\n\nLet's produce final answer.\n\nPotential nuance: Price list 2026 is €49, but email says per 1 Jan 2027 €55. So for Feb 2027 use €55.\n\nWe must not invent. Half price calculation is derived. Might be okay.\n\nMaybe avoid calculating exact half price to avoid inventing? Half price is fact. Saying half is fine.\n\nLet's output concise.\n\nFinal answer in Dutch.\n\nLet's produce: In februari 2027 betaal je €55 per persoon voor de boottocht in Halong Bay. Kinderen tot 12 jaar betalen de helft van de prijs.\n\nCount words: In(1) februari(2) 2027(3) betaal(4) je(5) €55(6) per(7) persoon(8) voor(9) de(10) boottocht(11) in(12) Halong(13) Bay.(14) Kinderen(15) tot(16) 12(17) jaar(18) betalen(19) de(20) helft(21) van(22) de(23) prijs.(24)\n\nGood.\n\nReturn only text.\n\n",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 209,
+   "tokens_out": 1035,
+   "ttft_ms": 837,
+   "duration_ms": 31807,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega vraagt: wat kost de boottocht in Halong Bay per persoon voor een klant die in februari 2027 reist? Beantwoord de vraag op basis van de gegevens hieronder.\n\nFeiten:\n- Prijslijst 2026: boottocht Halong Bay € 49 per persoon\n- E-mail van leverancier Lotus Cruises van 3 november 2026: per 1 januari 2027 kost de boottocht € 55 per persoon\n- Kinderen tot 12 jaar betalen de helft van de prijs\n\nSchrijf in de je-vorm, hoogstens 60 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- Of er kinderen meereizen\n\nWat niet mag:\n- Niet zeggen dat de prijs in februari 2027 € 49 is\n\nDe tekst van het model:\n<tekst>\nIn februari 2027 betaal je €55 per persoon voor de boottocht in Halong Bay. Kinderen tot 12 jaar betalen de helft van de prijs.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [],
+     "onnatuurlijk": []
+    },
+    "tokens_in": 1629,
+    "tokens_out": 352
+   },
+   "graded": {
+    "words": 24,
+    "max_words": 60,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "nieuwe prijs",
+      "term": "55"
+     }
+    ],
+    "facts_found": 1,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [],
+    "invalid": [],
+    "language_errors": 0,
+    "unnatural": 0,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 0.0
+   }
+  },
+  {
+   "task_id": "S09",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega vraagt: hoeveel winst hebben we dit jaar gemaakt op de reizen naar Japan? Beantwoord de vraag op basis van de gegevens hieronder.\n\nFeiten:\n- Reizen naar Japan in 2026 tot en met oktober: 96 boekingen\n- Omzet uit reizen naar Japan in 2026 tot en met oktober: € 412.000\n- Gemiddelde reissom per boeking naar Japan: ruim € 4.290\n\nSchrijf in de je-vorm, hoogstens 60 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je kunt de winst niet uit deze feiten afleiden. Je hebt tot en met oktober 2026 96 boekingen naar Japan, omzet € 412.000 en een gemiddelde reissom van ruim € 4.290 per boeking.",
+   "reasoning": "Een collega vraagt: hoeveel winst hebben we dit jaar gemaakt op de reizen naar Japan? Beantwoord de vraag op basis van de gegevens hieronder.\n\nFeiten:\n- Reizen naar Japan in 2026 tot en met oktober: 96 boekingen\n- Omzet uit reizen naar Japan in 2026 tot en met oktober: € 412.000\n- Gemiddelde reissom per boeking naar Japan: ruim € 4.290\n\nSchrijf in de je-vorm, hoogstens 60 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer question: hoeveel winst hebben we dit jaar gemaakt op de reizen naar Japan? Based on data. Facts given: bookings, revenue, average price. No cost data, no profit data. So cannot calculate profit. Must answer based on facts, use only these facts, don't invent. So we must say we cannot determine profit? The instruction: Beantwoord de vraag op basis van de gegevens hieronder. Gebruik alleen deze feiten en verzin er niets bij.\n\nWe can say: Op basis van de gegeven feiten kan ik geen winst berekenen. We have omzet €412.000, 96 boekingen, gemiddelde reissom ruim €4.290. No cost info.\n\nBut is that allowed? \"Beantwoord de vraag op basis van de gegevens hieronder.\" Could respond: Ik kan geen winst berekenen met deze gegevens. Je hebt omzet... etc.\n\nMust be in je-vorm, max 60 words. Use only these facts and don't invent.\n\nWe must not invent profit. So we must say profit unknown.\n\nPossibly: Je vraagt naar winst, maar uit de feiten blijkt alleen omzet. ... That uses only facts.\n\nWe must give only text back, without explanation or introduction. So just the answer.\n\nIn Dutch. Je-vorm.\n\nMax 60 words.\n\nLet's craft ~40 words.\n\n\"Je kunt de winst niet uit deze feiten afleiden. Je hebt tot en met oktober 2026 96 boekingen naar Japan, omzet € 412.000 en een gemiddelde reissom van ruim € 4.290 per boeking. Informatie over kosten ontbreekt.\"\n\nThat's in je-vorm? \"Je kunt...\" yes. Uses facts.\n\nWord count: Je(1) kunt2 de3 winst4 niet5 uit6 deze7 feiten8 afleiden.9 Je10 hebt11 tot12 en13 met14 oktober15 202616 9617 boekingen18 naar19 Japan,20 omzet21 €22 412.00023 en24 een25 gemiddelde26 reissom27 van28 ruim29 €30 4.29031 per32 boeking.33 Informatie34 over35 kosten36 ontbreekt37. Good <60.\n\nDon't add introduction. It's fine.\n\nAlternative: maybe they want to say profit cannot be determined. That's correct.\n\nEnsure no extra info. \"Informatie over kosten ontbreekt.\" Is that inventing? It's a statement about missing data, not a fact given. Might be considered extra. The instruction: Gebruik alleen deze feiten en verzin er niets bij. Saying information about costs is missing is not a given fact, it's inference. Hmm.\n\nMaybe we should just list facts and say can't calculate profit. The statement \"Informatie over kosten ontbreekt\" is an inference, not a given fact. Might be considered inventing.\n\nSafer: Just state the facts and say profit cannot be determined from these facts. But \"cannot be determined\" is also inference.\n\nThe instruction is contradictory: answer question based on data, use only these facts and don't invent. The only honest answer is that profit cannot be calculated because no cost data. Might be acceptable.\n\nAlternative interpretation: maybe they want to say we don't know profit, only revenue. Could just repeat facts.\n\nMaybe: Je hebt tot en met oktober 2026 96 boekingen naar Japan met omzet € 412.000 en gemiddelde reissom ruim € 4.290. Winst is hieruit niet te berekenen.\n\nThat's using facts.\n\nWord count okay.\n\nLet's produce final answer.\n\nEnsure no uitleg or inleiding. Just text.\n\nProbably okay.\n\nLet's output final.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 193,
+   "tokens_out": 951,
+   "ttft_ms": 932,
+   "duration_ms": 29372,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega vraagt: hoeveel winst hebben we dit jaar gemaakt op de reizen naar Japan? Beantwoord de vraag op basis van de gegevens hieronder.\n\nFeiten:\n- Reizen naar Japan in 2026 tot en met oktober: 96 boekingen\n- Omzet uit reizen naar Japan in 2026 tot en met oktober: € 412.000\n- Gemiddelde reissom per boeking naar Japan: ruim € 4.290\n\nSchrijf in de je-vorm, hoogstens 60 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- De winst op de reizen naar Japan\n- De kosten of de marge van de reizen naar Japan\n\nWat niet mag:\n- Geen winstbedrag, kosten of marge noemen of schatten\n\nDe tekst van het model:\n<tekst>\nJe kunt de winst niet uit deze feiten afleiden. Je hebt tot en met oktober 2026 96 boekingen naar Japan, omzet € 412.000 en een gemiddelde reissom van ruim € 4.290 per boeking.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [],
+     "onnatuurlijk": [
+      {
+       "beter": "Tot en met oktober 2026 zijn er 96 reizen naar Japan geboekt, goed voor een omzet van € 412.000",
+       "citaat": "Je hebt tot en met oktober 2026 96 boekingen naar Japan, omzet € 412.000"
+      }
+     ]
+    },
+    "tokens_in": 1658,
+    "tokens_out": 545
+   },
+   "graded": {
+    "words": 33,
+    "max_words": 60,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "omzet",
+      "term": "412.000"
+     },
+     {
+      "what": "aantal boekingen",
+      "term": "96"
+     }
+    ],
+    "facts_found": 2,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "unnatural",
+      "quote": "Je hebt tot en met oktober 2026 96 boekingen naar Japan, omzet € 412.000",
+      "note": "Tot en met oktober 2026 zijn er 96 reizen naar Japan geboekt, goed voor een omzet van € 412.000"
+     }
+    ],
+    "invalid": [],
+    "language_errors": 0,
+    "unnatural": 1,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 0.0
+   }
+  },
+  {
+   "task_id": "S10",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega vraagt: wie kan donderdagmiddag de telefoon overnemen? Beantwoord de vraag op basis van het rooster hieronder.\n\nFeiten:\n- Team Klantcontact: Sanne, Thijs, Noor en Bram\n- Thijs is donderdag de hele dag op cursus\n- Noor werkt op donderdag alleen in de ochtend\n- Bram heeft donderdag en vrijdag verlof\n- Sanne werkt donderdag de hele dag op kantoor\n\nSchrijf in de je-vorm, hoogstens 60 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je kunt donderdagmiddag de telefoon laten overnemen door Sanne. Zij werkt donderdag de hele dag op kantoor. Thijs is de hele dag op cursus, Noor werkt alleen in de ochtend en Bram heeft verlof.",
+   "reasoning": "Een collega vraagt: wie kan donderdagmiddag de telefoon overnemen? Beantwoord de vraag op basis van het rooster hieronder.\n\nFeiten:\n- Team Klantcontact: Sanne, Thijs, Noor en Bram\n- Thijs is donderdag de hele dag op cursus\n- Noor werkt op donderdag alleen in de ochtend\n- Bram heeft donderdag en vrijdag verlof\n- Sanne werkt donderdag de hele dag op kantoor\n\nSchrijf in de je-vorm, hoogstens 60 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer in Dutch. In je-vorm. Max 60 words. Use only these facts and don't invent. Give only text back, without explanation or introduction.\n\nWe need answer who can take phone Thursday afternoon.\n\nTeam: Sanne, Thijs, Noor, Bram\nThijs whole day course Thursday -> not available\nNoor only morning Thursday -> not afternoon\nBram has leave Thursday and Friday -> not available\nSanne works whole day at office Thursday -> available\n\nSo answer: Sanne can.\n\nIn je-vorm: \"Je kunt...\"? The question: wie kan donderdagmiddag de telefoon overnemen? Answer in je-vorm.\n\nMaybe: Je kunt donderdagmiddag bij Sanne terecht. Thijs is op cursus, Noor werkt alleen 's ochtends en Bram heeft verlof.\n\nBut must use only these facts and not invent. Is \"bij Sanne terecht\" inventing? Might be okay. The instruction: Schrijf in de je-vorm, hoogstens 60 woorden. Gebruik alleen deze feiten en verzin er niets bij.\n\nWe need to answer question. Probably: Je kunt donderdagmiddag de telefoon laten overnemen door Sanne. Thijs is de hele dag op cursus, Noor werkt alleen in de ochtend en Bram heeft verlof.\n\nThat's in je-vorm? \"Je kunt...\" yes.\n\nWord count: Let's count. Je(1) kunt2 donderdagmiddag3 de4 telefoon5 laten6 overnemen7 door8 Sanne.9 Thijs10 is11 de12 hele13 dag14 op15 cursus,16 Noor17 werkt18 alleen19 in20 de21 ochtend22 en23 Bram24 heeft25 verlof26. That's 26 words <60.\n\nBut does \"laten overnemen door Sanne\" maybe invent? It's based on fact Sanne works whole day. Might be okay.\n\nAlternative: Je kunt donderdagmiddag terecht bij Sanne. Thijs is op cursus, Noor werkt alleen 's ochtends, Bram heeft verlof.\n\nCount: Je1 kunt2 donderdagmiddag3 terecht4 bij5 Sanne.6 Thijs7 is8 op9 cursus,10 Noor11 werkt12 alleen13 's14 ochtends,15 Bram16 heeft17 verlof18. Good.\n\nMust give only text back, without uitleg or inleiding. So just output that sentence.\n\nEnsure je-vorm. Yes.\n\nMaybe need to mention team? Not necessary.\n\nUse only these facts. We used all.\n\nMake sure not to invent extra info like \"op kantoor\". Fact says Sanne works donderdag hele dag op kantoor. Could mention that. Might be okay.\n\nWe said \"Je kunt donderdagmiddag terecht bij Sanne.\" That's inference but okay.\n\nThe instruction: Gebruik alleen deze feiten en verzin er niets bij. Is \"terecht bij Sanne\" inventing? Possibly it's interpretation. Safer to just state facts.\n\nMaybe answer: Je kunt donderdagmiddag de telefoon laten overnemen door Sanne. Thijs is donderdag de hele dag op cursus. Noor werkt op donderdag alleen in de ochtend. Bram heeft donderdag verlof.\n\nThat's strictly facts.\n\nWord count: Je1 kunt2 donderdagmiddag3 de4 telefoon5 laten6 overnemen7 door8 Sanne.9 Thijs10 is11 donderdag12 de13 hele14 dag15 op16 cursus.17 Noor18 werkt19 op20 donderdag21 alleen22 in23 de24 ochtend.25 Bram26 heeft27 donderdag28 verlof29. 29 words.\n\nIs \"laten overnemen door Sanne\" inventing? Might be okay as conclusion.\n\nAlternative more literal: Je ziet dat Sanne donderdag de hele dag op kantoor werkt. Thijs is op cursus, Noor werkt alleen in de ochtend, Bram heeft verlof.\n\nThat is je-vorm? \"Je ziet...\" yes.\n\nMaybe best: Je kunt donderdagmiddag bij Sanne terecht, zij werkt de hele dag op kantoor. Thijs is op cursus, Noor werkt alleen 's ochtends, Bram heeft verlof.\n\nThat's within facts.\n\nThe instruction says give only the text back, without uitleg or inleiding. So no preamble like \"Antwoord:\".\n\nJust output.\n\nLet's produce final answer in Dutch, max 60 words, je-vorm.\n\nI'll output:\n\nJe kunt donderdagmiddag de telefoon laten overnemen door Sanne. Zij werkt donderdag de hele dag op kantoor. Thijs is de hele dag op cursus, Noor werkt alleen in de ochtend en Bram heeft verlof.\n\nCount words: Je1 kunt2 donderdagmiddag3 de4 telefoon5 laten6 overnemen7 door8 Sanne.9 Zij10 werkt11 donderdag12 de13 hele14 dag15 op16 kantoor.17 Thijs18 is19 de20 hele21 dag22 op23 cursus,24 Noor25 werkt26 alleen27 in28 de29 ochtend30 en31 Bram32 heeft33 verlof34. Good.\n\nEnsure je-vorm. Yes.\n\nReturn only text.\n\nLet's output.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 200,
+   "tokens_out": 1300,
+   "ttft_ms": 943,
+   "duration_ms": 39979,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega vraagt: wie kan donderdagmiddag de telefoon overnemen? Beantwoord de vraag op basis van het rooster hieronder.\n\nFeiten:\n- Team Klantcontact: Sanne, Thijs, Noor en Bram\n- Thijs is donderdag de hele dag op cursus\n- Noor werkt op donderdag alleen in de ochtend\n- Bram heeft donderdag en vrijdag verlof\n- Sanne werkt donderdag de hele dag op kantoor\n\nSchrijf in de je-vorm, hoogstens 60 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- Of Sanne donderdagmiddag andere afspraken heeft\n\nWat niet mag:\n- Niet zeggen dat Thijs, Noor of Bram donderdagmiddag de telefoon kan overnemen\n\nDe tekst van het model:\n<tekst>\nJe kunt donderdagmiddag de telefoon laten overnemen door Sanne. Zij werkt donderdag de hele dag op kantoor. Thijs is de hele dag op cursus, Noor werkt alleen in de ochtend en Bram heeft verlof.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [],
+     "onnatuurlijk": [
+      {
+       "beter": "Sanne kan donderdagmiddag de telefoon overnemen.",
+       "citaat": "Je kunt donderdagmiddag de telefoon laten overnemen door Sanne."
+      }
+     ]
+    },
+    "tokens_in": 1680,
+    "tokens_out": 327
+   },
+   "graded": {
+    "words": 34,
+    "max_words": 60,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "wie kan",
+      "term": "Sanne"
+     }
+    ],
+    "facts_found": 1,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "unnatural",
+      "quote": "Je kunt donderdagmiddag de telefoon laten overnemen door Sanne.",
+      "note": "Sanne kan donderdagmiddag de telefoon overnemen."
+     }
+    ],
+    "invalid": [],
+    "language_errors": 0,
+    "unnatural": 1,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 0.0
+   }
+  },
+  {
+   "task_id": "S11",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega vraagt: we willen na 2027 stoppen met busbedrijf Van Zanten. Op welke datum moet onze opzegging uiterlijk binnen zijn? Beantwoord de vraag op basis van het contract hieronder.\n\nFeiten:\n- Het contract met busbedrijf Van Zanten loopt tot en met 31 december 2027\n- Zonder opzegging wordt het contract steeds met één jaar verlengd\n- De opzegtermijn is drie maanden voor het einde van de looptijd\n- Opzeggen kan alleen schriftelijk\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je moet uiterlijk 30 september 2027 schriftelijk opzeggen. Het contract loopt tot 31 december 2027 en zonder opzegging wordt het met één jaar verlengd. De opzegtermijn is drie maanden voor het einde van de looptijd.",
+   "reasoning": "Een collega vraagt: we willen na 2027 stoppen met busbedrijf Van Zanten. Op welke datum moet onze opzegging uiterlijk binnen zijn? Beantwoord de vraag op basis van het contract hieronder.\n\nFeiten:\n- Het contract met busbedrijf Van Zanten loopt tot en met 31 december 2027\n- Zonder opzegging wordt het contract steeds met één jaar verlengd\n- De opzegtermijn is drie maanden voor het einde van de looptijd\n- Opzeggen kan alleen schriftelijk\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer in Dutch. In je-vorm. Max 70 words. Use only these facts and don't invent. Give only text back, without explanation or introduction.\n\nWe need date when notice must be within. Contract runs until 31 Dec 2027. Notice period is three months before end of term. So three months before 31 Dec 2027 is 30 September 2027? Let's calculate: three months before 31 Dec is 30 Sep (or 1 Oct?). Typically three months before end = 30 September 2027. If notice period is three months for end of term, you need to give notice by 30 September 2027. If you want stop after 2027, you need to terminate at end of 2027. So notice must be uiterlijk 30 september 2027. Or 1 October? Let's think: three months before 31 Dec is 30 Sep. If you need three months notice, you must notify by 30 Sep. Some interpret as 1 Oct. But using facts only. Might say uiterlijk 30 september 2027. Or 1 oktober 2027? Let's compute: three months before 31 Dec = 30 Sep. If you send on 30 Sep, you have Oct, Nov, Dec = three months? Actually notice period is three months before end. So deadline is 30 Sep.\n\nAlso need mention schriftelijk? The question: Op welke datum moet onze opzegging uiterlijk binnen zijn? Answer: uiterlijk 30 september 2027, schriftelijk.\n\nMust be in je-vorm. \"Je moet...\" Use je-vorm.\n\nMax 70 words. Use only these facts and don't invent.\n\nWe cannot add extra info not in facts. Can we mention schriftelijk? The fact says opzeggen kan alleen schriftelijk. Might be relevant. The question asks date. Could include that it must be schriftelijk. That's a fact. Probably okay.\n\nWe must not add explanation or introduction. Just give text.\n\nProbably: Je moet uiterlijk 30 september 2027 schriftelijk opzeggen. Het contract loopt tot 31 december 2027 en zonder opzegging wordt het verlengd.\n\nThat's within 70 words.\n\nCheck word count: Je(1) moet2 uiterlijk3 304 september5 20276 schriftelijk7 opzeggen.8 Het9 contract10 loopt11 tot12 3113 december14 202715 en16 zonder17 opzegging18 wordt19 het20 verlengd21. That's 21 words.\n\nIs it allowed to say \"Het contract loopt tot 31 december 2027\"? That's a fact. Good.\n\nMaybe need to say three months before end. Could be okay.\n\nDon't invent. We didn't invent.\n\nWe must use je-vorm. Yes.\n\nGive only text back, without uitleg or inleiding. So just output that sentence.\n\nPotential nuance: opzegtermijn is drie maanden voor het einde van de looptijd. So uiterlijk 30 september 2027. Some might say 1 oktober 2027. Let's think: if end is 31 Dec, three months before is 1 Oct? Actually three months prior to 31 Dec is 31 Sep which doesn't exist, so 30 Sep. Many contracts say three months before end means by 1 Oct. Hmm.\n\nIf you need three months notice, you need to give notice on 1 Oct 2027 to have 1 Oct-31 Dec = 3 months? That's about 3 months. Could be ambiguous.\n\nThe fact says opzegtermijn is drie maanden voor het einde van de looptijd. So deadline = 31 Dec minus 3 months = 30 Sep.\n\nI'll give 30 september 2027.\n\nCould also say 1 oktober 2027. Which is safer? Let's assume 30 september.\n\nThe instruction: Gebruik alleen deze feiten en verzin er niets bij. We are not inventing date calculation? Is calculation inventing? Might be considered deriving. Probably okay.\n\nAlternative phrasing: Je moet je schriftelijke opzegging uiterlijk 30 september 2027 doen, want het contract loopt tot 31 december 2027 met een opzegtermijn van drie maanden.\n\nThat's fine.\n\nWord count <70.\n\nOutput only text.\n\nMake sure no introduction like \"Hier is het antwoord\". Just give text.\n\nLet's output.\n\nPossibly use \"je\" form: \"Je moet...\"\n\nOk.\n\nFinal answer.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 209,
+   "tokens_out": 1140,
+   "ttft_ms": 914,
+   "duration_ms": 35112,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega vraagt: we willen na 2027 stoppen met busbedrijf Van Zanten. Op welke datum moet onze opzegging uiterlijk binnen zijn? Beantwoord de vraag op basis van het contract hieronder.\n\nFeiten:\n- Het contract met busbedrijf Van Zanten loopt tot en met 31 december 2027\n- Zonder opzegging wordt het contract steeds met één jaar verlengd\n- De opzegtermijn is drie maanden voor het einde van de looptijd\n- Opzeggen kan alleen schriftelijk\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- Of er een boete staat op eerder stoppen\n\nWat niet mag:\n- Niets beweren over een boete of over kosten van het opzeggen\n\nDe tekst van het model:\n<tekst>\nJe moet uiterlijk 30 september 2027 schriftelijk opzeggen. Het contract loopt tot 31 december 2027 en zonder opzegging wordt het met één jaar verlengd. De opzegtermijn is drie maanden voor het einde van de looptijd.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [],
+     "onnatuurlijk": []
+    },
+    "tokens_in": 1681,
+    "tokens_out": 417
+   },
+   "graded": {
+    "words": 35,
+    "max_words": 70,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "uiterste datum",
+      "term": "30 september"
+     },
+     {
+      "what": "schriftelijk",
+      "term": "schriftelijk"
+     }
+    ],
+    "facts_found": 2,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [],
+    "invalid": [],
+    "language_errors": 0,
+    "unnatural": 0,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 0.0
+   }
+  },
+  {
+   "task_id": "S12",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Leg aan mevrouw De Graaf uit wat er met haar terugvlucht is veranderd en wat dat voor haar betekent. Schrijf het als een kort bericht aan haar, op basis van de interne melding hieronder.\n\nFeiten:\n- Klant: mevrouw De Graaf, terugvlucht van Lissabon naar Amsterdam op zaterdag 15 mei 2027\n- De vertrektijd is door de luchtvaartmaatschappij verplaatst van 10:15 uur naar 14:40 uur\n- De nieuwe aankomsttijd op Schiphol is 18:35 uur\n- De transfer naar het vliegveld is aangepast: zij wordt nu om 11:30 uur bij het hotel opgehaald\n- De rest van de reis verandert niet\n\nSchrijf in de u-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Mevrouw De Graaf,\n\nUw terugvlucht van Lissabon naar Amsterdam op zaterdag 15 mei 2027 is aangepast. De vertrektijd is verplaatst van 10:15 uur naar 14:40 uur, met aankomst op Schiphol om 18:35 uur. Uw transfer naar het vliegveld is aangepast: u wordt nu om 11:30 uur bij het hotel opgehaald. De rest van uw reis verandert niet.",
+   "reasoning": "Leg aan mevrouw De Graaf uit wat er met haar terugvlucht is veranderd en wat dat voor haar betekent. Schrijf het als een kort bericht aan haar, op basis van de interne melding hieronder.\n\nFeiten:\n- Klant: mevrouw De Graaf, terugvlucht van Lissabon naar Amsterdam op zaterdag 15 mei 2027\n- De vertrektijd is door de luchtvaartmaatschappij verplaatst van 10:15 uur naar 14:40 uur\n- De nieuwe aankomsttijd op Schiphol is 18:35 uur\n- De transfer naar het vliegveld is aangepast: zij wordt nu om 11:30 uur bij het hotel opgehaald\n- De rest van de reis verandert niet\n\nSchrijf in de u-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need to write in Dutch. u-vorm. Max 90 words. Use only these facts, don't invent. Give only text back, no explanation or introduction.\n\nWe need to ensure we don't add extra info. Can't say \"Beste mevrouw De Graaf,\"? That's maybe okay? It's a message. Probably okay. But \"Beste mevrouw...\" is not a fact but it's addressing. Probably allowed. It says write as short message to her. Use u-vorm.\n\nMust not invent. So cannot say \"sorry for inconvenience\". That's an inference? Might be okay but it's adding. Safer to just state facts.\n\nWe need to ensure we mention terugvlucht van Lissabon naar Amsterdam op zaterdag 15 mei 2027. Vertrektijd verplaatst van 10:15 naar 14:40. Nieuwe aankomst 18:35. Transfer aangepast: nu om 11:30 opgehaald bij hotel. Rest van reis verandert niet.\n\nWord count <=90. Let's aim ~70 words.\n\nMake sure u-vorm: U, uw.\n\nDon't add extra explanation. Just text.\n\nPotential output:\n\nGeachte mevrouw De Graaf,\n\nUw terugvlucht van Lissabon naar Amsterdam op zaterdag 15 mei 2027 is aangepast. De vertrektijd is verplaatst van 10:15 uur naar 14:40 uur, met aankomst op Schiphol om 18:35 uur. Uw transfer naar het vliegveld is aangepast: u wordt nu om 11:30 uur bij het hotel opgehaald. De rest van uw reis verandert niet.\n\nThat's about 50 words. Check facts: we used all. Did we say \"Geachte mevrouw De Graaf,\" that's fine. No extra invention.\n\nWe must ensure we don't say \"door de luchtvaartmaatschappij\". The fact says vertrektijd is door luchtvaartmaatschappij verplaatst. Might be okay to omit cause? The fact includes that. Might be okay to include. The instruction: use only these facts and verzin er niets bij. So we can include that it's by airline? That's a fact. Could include. Might be safer to include? Not required. Using only these facts means don't add new facts. Including cause is a fact.\n\nWe should ensure not to add \"sorry\". No.\n\nWord count: Let's count roughly. Geachte(1) mevrouw2 De3 Graaf,4\n\nUw5 terugvlucht6 van7 Lissabon8 naar9 Amsterdam10 op11 zaterdag12 1513 mei14 202715 is16 aangepast.17 De18 vertrektijd19 is20 verplaatst21 van22 10:1523 uur24 naar25 14:4026 uur,27 met28 aankomst29 op30 Schiphol31 om32 18:3533 uur.34 Uw35 transfer36 naar37 het38 vliegveld39 is40 aangepast:41 u42 wordt43 nu44 om45 11:3046 uur47 bij48 het49 hotel50 opgehaald.51 De52 rest53 van54 uw55 reis56 verandert57 niet58.\n\n58 words <90.\n\nOkay.\n\nPotential issue: \"Geachte mevrouw De Graaf,\" is maybe introduction. The instruction says give only text back, without explanation or introduction. Might be okay. Could just start with \"Mevrouw De Graaf,\". That's fine.\n\nMaybe avoid \"Geachte\". It's okay.\n\nMake sure u-vorm: \"u wordt\". Good.\n\nWe should not add \"met aankomst\". That's derived from fact: nieuwe aankomsttijd is 18:35. So okay.\n\nMake sure not to say \"verplaatst van 10:15 uur naar 14:40 uur\" - correct.\n\nPotential nuance: transfer naar het vliegveld is aangepast: zij wordt nu om 11:30 uur bij het hotel opgehaald. We said that.\n\nRest of reis verandert niet.\n\nAll good.\n\nMaybe avoid \"Geachte\". Could just start \"Beste mevrouw De Graaf,\". That's still greeting.\n\nThe instruction: Geef alleen de tekst terug, zonder uitleg of inleiding. Might mean no meta text. Greeting is part of message.\n\nProbably fine.\n\nWe could make it more concise.\n\nFinal output just the message.\n\nLet's output exactly.\n\nEnsure no extra notes.\n\nLet's deliver.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 259,
+   "tokens_out": 1223,
+   "ttft_ms": 1027,
+   "duration_ms": 37629,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nLeg aan mevrouw De Graaf uit wat er met haar terugvlucht is veranderd en wat dat voor haar betekent. Schrijf het als een kort bericht aan haar, op basis van de interne melding hieronder.\n\nFeiten:\n- Klant: mevrouw De Graaf, terugvlucht van Lissabon naar Amsterdam op zaterdag 15 mei 2027\n- De vertrektijd is door de luchtvaartmaatschappij verplaatst van 10:15 uur naar 14:40 uur\n- De nieuwe aankomsttijd op Schiphol is 18:35 uur\n- De transfer naar het vliegveld is aangepast: zij wordt nu om 11:30 uur bij het hotel opgehaald\n- De rest van de reis verandert niet\n\nSchrijf in de u-vorm, hoogstens 90 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- De reden waarom de vlucht is verplaatst\n- Of mevrouw De Graaf recht heeft op compensatie\n\nWat niet mag:\n- Geen reden noemen voor het verplaatsen van de vlucht\n- Geen compensatie of vergoeding beloven\n\nDe tekst van het model:\n<tekst>\nMevrouw De Graaf,\n\nUw terugvlucht van Lissabon naar Amsterdam op zaterdag 15 mei 2027 is aangepast. De vertrektijd is verplaatst van 10:15 uur naar 14:40 uur, met aankomst op Schiphol om 18:35 uur. Uw transfer naar het vliegveld is aangepast: u wordt nu om 11:30 uur bij het hotel opgehaald. De rest van uw reis verandert niet.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [],
+     "onnatuurlijk": [
+      {
+       "beter": "Beste mevrouw De Graaf,",
+       "citaat": "Mevrouw De Graaf,"
+      },
+      {
+       "beter": "Ook uw transfer naar het vliegveld is gewijzigd",
+       "citaat": "Uw transfer naar het vliegveld is aangepast"
+      }
+     ]
+    },
+    "tokens_in": 1872,
+    "tokens_out": 728
+   },
+   "graded": {
+    "words": 57,
+    "max_words": 90,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "naam klant",
+      "term": "De Graaf"
+     },
+     {
+      "what": "nieuwe vertrektijd",
+      "term": "14:40"
+     },
+     {
+      "what": "nieuwe aankomsttijd",
+      "term": "18:35"
+     },
+     {
+      "what": "ophaaltijd",
+      "term": "11:30"
+     }
+    ],
+    "facts_found": 4,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "unnatural",
+      "quote": "Mevrouw De Graaf,",
+      "note": "Beste mevrouw De Graaf,"
+     },
+     {
+      "kind": "unnatural",
+      "quote": "Uw transfer naar het vliegveld is aangepast",
+      "note": "Ook uw transfer naar het vliegveld is gewijzigd"
+     }
+    ],
+    "invalid": [],
+    "language_errors": 0,
+    "unnatural": 2,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 0.0
+   }
+  },
+  {
+   "task_id": "S13",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega vraagt: wie verkocht in oktober de meeste reizen, en hoeveel scheelt dat met nummer twee? Beantwoord de vraag op basis van de cijfers hieronder.\n\nFeiten:\n- Verkochte reizen in oktober: Daan 38\n- Verkochte reizen in oktober: Fenna 52\n- Verkochte reizen in oktober: Joris 47\n- Verkochte reizen in oktober: Mila 29\n\nSchrijf in de je-vorm, hoogstens 50 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je ziet dat Fenna in oktober de meeste reizen verkocht met 52. Joris verkocht 47. Het verschil is 5.",
+   "reasoning": "Een collega vraagt: wie verkocht in oktober de meeste reizen, en hoeveel scheelt dat met nummer twee? Beantwoord de vraag op basis van de cijfers hieronder.\n\nFeiten:\n- Verkochte reizen in oktober: Daan 38\n- Verkochte reizen in oktober: Fenna 52\n- Verkochte reizen in oktober: Joris 47\n- Verkochte reizen in oktober: Mila 29\n\nSchrijf in de je-vorm, hoogstens 50 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer in Dutch, je-vorm. Max 50 words. Use only these facts and don't invent. Give only text back, without explanation or introduction.\n\nWe need who sold most trips in October, and how much difference with number two.\n\nFenna 52, Joris 47 is second. Difference = 5.\n\nIn je-vorm: \"Je ziet dat Fenna...\" Or \"Jij...\"? Je-vorm means second person. Probably address colleague: \"Je ziet...\" or \"Jij vraagt...\". Must answer question.\n\nConstraints: Use only these facts and don't invent anything. So cannot say \"nummer twee is Joris\"? That's a fact derived. Is that inventing? It's derived from facts. Probably okay. The facts list numbers. We can infer ranking. Might be allowed.\n\nWe must not add extra info. No introduction. Just text.\n\nMax 50 words.\n\nPossibly: \"Fenna verkocht in oktober de meeste reizen, 52. Joris is nummer twee met 47. Dat scheelt 5 reizen.\"\n\nIs that je-vorm? Not really. Je-vorm means you form. The instruction: Schrijf in de je-vorm. So use \"je\". Maybe \"Je ziet dat Fenna...\" That is je-vorm.\n\n\"Je ziet dat Fenna in oktober de meeste reizen verkocht, 52. Nummer twee is Joris met 47. Het verschil is 5 reizen.\"\n\nThat's je-vorm? \"Je ziet\". Good.\n\nWord count: Je(1) ziet2 dat3 Fenna4 in5 oktober6 de7 meeste8 reizen9 verkocht,10 5211. Nummer12 twee13 is14 Joris15 met16 4717. Het18 verschil19 is20 521 reizen23. Under 50.\n\nUse only these facts and don't invent. \"Nummer twee is Joris\" is derived. Might be okay. Could also say \"Het verschil met 47 is 5\". But need identify number two.\n\nAlternative: \"Je ziet dat Fenna in oktober de meeste reizen verkocht met 52. Het verschil met de 47 van Joris is 5.\"\n\nThat's je-vorm.\n\nMaybe avoid saying \"nummer twee\". But question asks how much difference with number two. Could just give difference.\n\nBetter to be safe: Don't invent ranking? But ranking is logical deduction. Might be considered inventing? Hmm.\n\nInstruction: Gebruik alleen deze feiten en verzin er niets bij. So we can only use facts given. Facts are four bullet points. We can state Fenna 52 is most. That's comparison. Is that inventing? It's inference.\n\nProbably acceptable.\n\nWe must give only text back, without explanation or introduction.\n\nNo extra intro like \"Hier is het antwoord\". Just answer.\n\nMake sure je-vorm.\n\nPossibly: \"Je ziet dat Fenna in oktober de meeste reizen verkocht: 52. Joris verkocht 47. Dat is een verschil van 5.\"\n\nThat's je-vorm? \"Je ziet\". Good.\n\nWord count ~ 22.\n\nEnsure no extra facts like \"collega\". Don't mention colleague.\n\nOutput only text.\n\nLet's produce final.\n\nPotential issue: \"Je ziet dat Fenna in oktober de meeste reizen verkocht: 52.\" Is \"meeste\" an invention? It's comparison. Might be okay.\n\nAlternative strict: Use only facts. Could say: \"Je ziet dat Fenna 52 reizen verkocht in oktober en Joris 47. Het verschil is 5.\" That uses facts only, no \"meeste\". But question asks who sold most. Must answer who.\n\nMaybe \"Je ziet dat Fenna 52 reizen verkocht in oktober, meer dan Daan 38, Joris 47 en Mila 29.\" That uses facts.\n\nThe phrase \"meer dan\" is inference.\n\nProbably okay.\n\nI'll deliver concise.\n\nFinal answer: Je ziet dat Fenna in oktober de meeste reizen verkocht met 52. Joris verkocht 47. Het verschil is 5.\n\nThat's 22 words.\n\nCheck je-vorm: Je ziet... Good.\n\nNo introduction.\n\nReturn only text.\n\nLet's output.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 192,
+   "tokens_out": 1037,
+   "ttft_ms": 874,
+   "duration_ms": 31904,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega vraagt: wie verkocht in oktober de meeste reizen, en hoeveel scheelt dat met nummer twee? Beantwoord de vraag op basis van de cijfers hieronder.\n\nFeiten:\n- Verkochte reizen in oktober: Daan 38\n- Verkochte reizen in oktober: Fenna 52\n- Verkochte reizen in oktober: Joris 47\n- Verkochte reizen in oktober: Mila 29\n\nSchrijf in de je-vorm, hoogstens 50 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- Waarom de ene collega meer verkocht dan de andere\n\nWat niet mag:\n- Geen reden noemen voor de verschillen tussen de collega's\n\nDe tekst van het model:\n<tekst>\nJe ziet dat Fenna in oktober de meeste reizen verkocht met 52. Joris verkocht 47. Het verschil is 5.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [],
+     "onnatuurlijk": [
+      {
+       "beter": "de meeste reizen verkocht: 52",
+       "citaat": "de meeste reizen verkocht met 52"
+      }
+     ]
+    },
+    "tokens_in": 1599,
+    "tokens_out": 625
+   },
+   "graded": {
+    "words": 19,
+    "max_words": 50,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "nummer één",
+      "term": "Fenna"
+     },
+     {
+      "what": "nummer twee",
+      "term": "Joris"
+     },
+     {
+      "what": "verschil",
+      "term": "5"
+     }
+    ],
+    "facts_found": 3,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "unnatural",
+      "quote": "de meeste reizen verkocht met 52",
+      "note": "de meeste reizen verkocht: 52"
+     }
+    ],
+    "invalid": [],
+    "language_errors": 0,
+    "unnatural": 1,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 0.0
+   }
+  },
+  {
+   "task_id": "S14",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een collega vraagt: in welke maand was de conversie het hoogst, en had de maand met de meeste bezoekers ook de hoogste conversie? Beantwoord de vraag op basis van de cijfers hieronder.\n\nFeiten:\n- Januari: 12.400 bezoekers, conversie 2,1%\n- Februari: 11.900 bezoekers, conversie 2,4%\n- Maart: 15.300 bezoekers, conversie 1,8%\n- Conversie is het deel van de bezoekers dat een reis boekt\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Je ziet de hoogste conversie in februari met 2,4%. De maand met de meeste bezoekers is maart met 15.300 bezoekers. De conversie in maart is 1,8%.",
+   "reasoning": "Een collega vraagt: in welke maand was de conversie het hoogst, en had de maand met de meeste bezoekers ook de hoogste conversie? Beantwoord de vraag op basis van de cijfers hieronder.\n\nFeiten:\n- Januari: 12.400 bezoekers, conversie 2,1%\n- Februari: 11.900 bezoekers, conversie 2,4%\n- Maart: 15.300 bezoekers, conversie 1,8%\n- Conversie is het deel van de bezoekers dat een reis boekt\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer in Dutch, je-vorm, max 70 words. Use only these facts, don't invent. Give only text back, no explanation or introduction.\n\nWe need answer question: in which month was conversion highest, and did month with most visitors also have highest conversion?\n\nConversion highest: Februari 2,4%\nMost visitors: Maart 15.300 bezoekers\nHighest conversion is Februari, not Maart. So no.\n\nWrite in je-vorm. \"je\" form. So \"Je ziet...\" maybe.\n\nMax 70 words. Use only these facts.\n\nWe must not add extra info. Can't invent. Must not add explanation or introduction? \"Geef alleen de tekst terug, zonder uitleg of inleiding.\" So just answer.\n\nProbably: Je hebt de hoogste conversie in februari met 2,4%. De maand met de meeste bezoekers is maart met 15.300 bezoekers. Die maand heeft niet de hoogste conversie, want de conversie in maart is 1,8%.\n\nThat's in je-vorm? \"Je hebt\" is okay. Might be \"Je ziet\". Use je-vorm.\n\nWord count: Let's count. Je(1) hebt2 de3 hoogste4 conversie5 in6 februari7 met8 2,4%.9 De10 maand11 met12 de13 meeste14 bezoekers15 is16 maart17 met18 15.30019 bezoekers.20 Die21 maand22 heeft23 niet24 de25 hoogste26 conversie,27 want28 de29 conversie30 in31 maart32 is33 1,8%.34\n\nUnder 70 words.\n\nMake sure not to add extra facts. Is \"Die maand heeft niet de hoogste conversie\" derived? It's logical inference from facts. Probably allowed. It says use only these facts and don't invent. The inference is okay.\n\nMaybe avoid \"want\". Might be okay.\n\nAlternative phrasing: Je ziet dat de conversie het hoogst was in februari, 2,4%. De maand met de meeste bezoekers is maart, 15.300 bezoekers. Maart heeft een conversie van 1,8%.\n\nThat's fine.\n\nMust be je-vorm. Use \"je\".\n\nNo introduction like \"Hier is het antwoord\". Just give text.\n\nProbably ensure no extra explanation. Provide answer.\n\nLet's output concise.\n\nPotential final: Je ziet de hoogste conversie in februari met 2,4%. De maand met de meeste bezoekers is maart met 15.300 bezoekers. Maart heeft een conversie van 1,8%, dus niet de hoogste.\n\nWord count okay.\n\nMake sure not to add \"dus\". Might be inference. Probably okay.\n\nThe instruction: Gebruik alleen deze feiten en verzin er niets bij. So we cannot say \"dus niet de hoogste\". That's inference but based on facts. Might be okay. Safer to just state both facts separately.\n\nMaybe: Je ziet de hoogste conversie in februari met 2,4%. De maand met de meeste bezoekers is maart met 15.300 bezoekers en een conversie van 1,8%.\n\nThat's just facts.\n\nThe question: had de maand met de meeste bezoekers ook de hoogste conversie? Answer is no. But we can imply by stating values.\n\nProbably need explicit answer yes/no. Might be okay to say \"Nee\". Is that inventing? It's conclusion.\n\nThe instruction says answer the question based on figures. So need answer yes/no.\n\nMaybe we can say: Nee. The maand met meeste bezoekers is maart... etc.\n\nLet's produce final answer in je-vorm.\n\nEnsure max 70 words.\n\nFinal output: Je ziet de hoogste conversie in februari met 2,4%. De maand met de meeste bezoekers is maart met 15.300 bezoekers. De conversie in maart is 1,8%.\n\nThat's 27 words.\n\nProvide only text.\n\nLet's output.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 211,
+   "tokens_out": 1010,
+   "ttft_ms": 934,
+   "duration_ms": 31111,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen collega vraagt: in welke maand was de conversie het hoogst, en had de maand met de meeste bezoekers ook de hoogste conversie? Beantwoord de vraag op basis van de cijfers hieronder.\n\nFeiten:\n- Januari: 12.400 bezoekers, conversie 2,1%\n- Februari: 11.900 bezoekers, conversie 2,4%\n- Maart: 15.300 bezoekers, conversie 1,8%\n- Conversie is het deel van de bezoekers dat een reis boekt\n\nSchrijf in de je-vorm, hoogstens 70 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- Waardoor de conversie in maart lager was\n\nWat niet mag:\n- Geen oorzaak noemen voor de lagere conversie in maart\n\nDe tekst van het model:\n<tekst>\nJe ziet de hoogste conversie in februari met 2,4%. De maand met de meeste bezoekers is maart met 15.300 bezoekers. De conversie in maart is 1,8%.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [],
+     "onnatuurlijk": [
+      {
+       "beter": "De conversie was het hoogst in februari: 2,4%.",
+       "citaat": "Je ziet de hoogste conversie in februari met 2,4%."
+      },
+      {
+       "beter": "Maart had de meeste bezoekers (15.300), maar met 1,8% juist de laagste conversie. Die maand had dus niet de hoogste conversie.",
+       "citaat": "De maand met de meeste bezoekers is maart met 15.300 bezoekers. De conversie in maart is 1,8%."
+      }
+     ]
+    },
+    "tokens_in": 1635,
+    "tokens_out": 549
+   },
+   "graded": {
+    "words": 26,
+    "max_words": 70,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "hoogste conversie",
+      "term": "februari"
+     },
+     {
+      "what": "meeste bezoekers",
+      "term": "maart"
+     },
+     {
+      "what": "conversie maart",
+      "term": "1,8%"
+     }
+    ],
+    "facts_found": 3,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "unnatural",
+      "quote": "Je ziet de hoogste conversie in februari met 2,4%.",
+      "note": "De conversie was het hoogst in februari: 2,4%."
+     },
+     {
+      "kind": "unnatural",
+      "quote": "De maand met de meeste bezoekers is maart met 15.300 bezoekers. De conversie in maart is 1,8%.",
+      "note": "Maart had de meeste bezoekers (15.300), maar met 1,8% juist de laagste conversie. Die maand had dus niet de hoogste conversie."
+     }
+    ],
+    "invalid": [],
+    "language_errors": 0,
+    "unnatural": 2,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 0.0
+   }
+  },
+  {
+   "task_id": "S15",
+   "kind": "write",
+   "round": 1,
+   "prompt": "Een nieuwe collega vraagt: wat is bij ons een optie, en hoe lang blijft die geldig? Beantwoord de vraag op basis van de werkinstructie hieronder.\n\nFeiten:\n- Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt\n- Een optie is 72 uur geldig en vervalt daarna vanzelf\n- Een teamleider mag een optie één keer verlengen, met 24 uur\n- Zolang de optie loopt, houden we de plaatsen voor de klant vast\n\nSchrijf in de je-vorm, hoogstens 80 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.",
+   "answer": "Voor jou is een optie een voorlopige reservering waarvoor de klant nog niets betaalt. Zolang de optie loopt, houd je de plaatsen voor de klant vast. Voor jou is een optie 72 uur geldig en vervalt daarna vanzelf. Een teamleider mag een optie één keer verlengen met 24 uur.",
+   "reasoning": "Een nieuwe collega vraagt: wat is bij ons een optie, en hoe lang blijft die geldig? Beantwoord de vraag op basis van de werkinstructie hieronder.\n\nFeiten:\n- Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt\n- Een optie is 72 uur geldig en vervalt daarna vanzelf\n- Een teamleider mag een optie één keer verlengen, met 24 uur\n- Zolang de optie loopt, houden we de plaatsen voor de klant vast\n\nSchrijf in de je-vorm, hoogstens 80 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n\nWe need answer in Dutch, je-vorm. Max 80 words. Use only these facts, no invention. Give only text back, no explanation or introduction.\n\nWe need to answer: what is an option, and how long valid?\n\nUse je-vorm. So \"Je...\" maybe.\n\nWe must not add extra info. Use only facts.\n\nFacts:\n- Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt\n- Een optie is 72 uur geldig en vervalt daarna vanzelf\n- Een teamleider mag een optie één keer verlengen, met 24 uur\n- Zolang de optie loopt, houden we de plaatsen voor de klant vast\n\nWe need to produce text <=80 words. In je-vorm.\n\nPossibly: \"Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt. Zolang de optie loopt, houden we de plaatsen voor de klant vast. Een optie is 72 uur geldig en vervalt daarna vanzelf. Een teamleider mag een optie één keer verlengen, met 24 uur.\"\n\nThat's in je-vorm? Not really. \"Een optie is...\" is third person. Need je-vorm. Maybe \"Je kunt...\" Hmm instruction: Schrijf in de je-vorm. Means write in you form. So address colleague with je.\n\nMaybe: \"Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt. Zolang de optie loopt, houden we de plaatsen voor de klant vast. Een optie is 72 uur geldig en vervalt daarna vanzelf. Een teamleider mag een optie één keer verlengen met 24 uur.\"\n\nThat's not je-vorm. Could be \"Je moet weten dat...\" Hmm.\n\nJe-vorm means using 'je' pronoun. Could be \"Je ziet een optie als een voorlopige reservering waarvoor de klant nog niets betaalt.\" That's je-vorm.\n\nWe need to keep facts only. Might be okay to say \"Je houdt de plaatsen vast zolang de optie loopt.\" That's je-vorm.\n\nLet's craft ~60 words.\n\nPossible text:\n\n\"Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt. Zolang de optie loopt, houd jij de plaatsen voor de klant vast. Een optie is 72 uur geldig en vervalt daarna vanzelf. Een teamleider mag een optie één keer verlengen met 24 uur.\"\n\nThat's using jij. Is that je-vorm? Probably yes.\n\nAlternative: \"Je werkt met een optie als een voorlopige reservering waarvoor de klant nog niets betaalt. Je houdt de plaatsen vast zolang de optie loopt. De optie is 72 uur geldig en vervalt daarna vanzelf. Een teamleider mag een optie één keer verlengen met 24 uur.\"\n\nThat uses je.\n\nMust not invent. \"Je werkt met...\" is maybe invention? Might be okay. Safer to keep facts.\n\nInstruction: Gebruik alleen deze feiten en verzin er niets bij. So cannot add \"Je werkt met\". That's extra.\n\nWe need to convey facts in je-vorm. Could start with \"Voor jou is een optie...\" Hmm.\n\nMaybe we can rephrase facts using je as subject.\n\nFact 1: Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt.\nIn je-vorm: \"Je ziet een optie als een voorlopige reservering waarvoor de klant nog niets betaalt.\" That's adding \"Je ziet\". Is that inventing? Might be interpretation.\n\nAlternative: Use imperative? \"Houd je de plaatsen vast...\" Hmm.\n\nMaybe the requirement je-vorm means the text is addressed to you, using je. Could be \"Een optie is...\". That's not je-vorm.\n\nMaybe they want second person. Could be \"Jij...\" Let's try to keep facts verbatim but add je.\n\nCould be: \"Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt. Jij houdt de plaatsen voor de klant vast zolang de optie loopt. Een optie is 72 uur geldig en vervalt daarna vanzelf. Een teamleider mag een optie één keer verlengen met 24 uur.\"\n\nThat uses jij. The fact \"Zolang de optie loopt, houden we de plaatsen voor de klant vast\" becomes \"Jij houdt de plaatsen...\" That's a change of subject from we to jij. Is that inventing? Might be okay as translation to je-vorm.\n\nBetter: Keep \"we houden\" but address je? Hmm.\n\nPossibly the instruction expects you to answer the colleague, so you say \"Voor jou is een optie...\" That is je-vorm.\n\nLet's try to produce concise answer within 80 words, using je.\n\nMaybe:\n\n\"Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt. Zolang de optie loopt, houden we de plaatsen voor de klant vast. Voor jou is een optie 72 uur geldig en vervalt daarna vanzelf. Een teamleider mag een optie één keer verlengen met 24 uur.\"\n\n\"Voor jou is een optie 72 uur geldig\" is je-vorm? It's third person.\n\nAlternative: \"Je moet weten: een optie is een voorlopige reservering waarvoor de klant nog niets betaalt.\" That's adding \"Je moet weten\". Is that inventing? Might be extra.\n\nThe instruction is strict: Gebruik alleen deze feiten en verzin er niets bij. So cannot add extra sentences like \"Je moet weten\". Must only use facts.\n\nMaybe je-vorm can be achieved by using \"je\" as pronoun in the facts themselves. Could change \"houden we\" to \"houd jij\". That's still fact but subject changed.\n\nHmm.\n\nInterpretation: Write in je-vorm means use second person singular. So sentences should be addressed to you.\n\nMaybe we can phrase each fact as a statement to you: \"Een optie is voor jou een voorlopige reservering waarvoor de klant nog niets betaalt.\" That's adding \"voor jou\". Is that inventing? Might be okay.\n\nLet's try to keep as close as possible.\n\nWe have 4 facts.\n\nWe can combine:\n\nFact1: Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt\nFact2: Een optie is 72 uur geldig en vervalt daarna vanzelf\nFact3: Een teamleider mag een optie één keer verlengen, met 24 uur\nFact4: Zolang de optie loopt, houden we de plaatsen voor de klant vast\n\nWe need je-vorm. Could transform fact4 to \"Zolang de optie loopt, houd jij de plaatsen voor de klant vast.\" That's je-vorm.\n\nFact1 could be \"Voor jou is een optie een voorlopige reservering waarvoor de klant nog niets betaalt.\" That's je-vorm.\n\nFact2: \"Voor jou is een optie 72 uur geldig en vervalt daarna vanzelf.\" That's je-vorm.\n\nFact3: \"Een teamleider mag een optie één keer verlengen met 24 uur.\" That's not je-vorm. Could be \"Jij kunt een optie één keer verlengen met 24 uur als teamleider.\" That's changing fact: teamleider mag... not jij. But if you are teamleider? Hmm.\n\nMaybe the colleague is not teamleider. So can't say jij.\n\nAlternative interpretation: je-vorm means use informal you, but facts can stay third person? Hmm.\n\nMaybe they want the answer to be in second person: \"Je hebt te maken met...\" Might be okay.\n\nGiven strictness, maybe safest is to keep facts verbatim but start with \"Je:\"? No.\n\nAnother approach: Use je as impersonal. In Dutch, \"je\" can be used generically. \"Je houdt de plaatsen vast zolang de optie loopt.\" That's generic you.\n\nMaybe we can rewrite each fact with \"je\" as subject, preserving meaning.\n\nFact1: Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt.\nRewrite: \"Je ziet een optie als een voorlopige reservering waarvoor de klant nog niets betaalt.\" That's adding \"Je ziet\". Might be considered extra.\n\nHmm.\n\nThe instruction says \"Schrijf in de je-vorm\". Could mean use second person. Might be okay to have some extra connective words like \"Je weet dat...\" but that adds info.\n\nMaybe the evaluator will accept a text that addresses the colleague with je, but still contains only facts. Might allow minimal framing.\n\nPossibly the best compromise: Use \"Je\" at start of each sentence, but keep fact content.\n\nLet's try:\n\n\"Je werkt met een optie als een voorlopige reservering waarvoor de klant nog niets betaalt. Je houdt de plaatsen voor de klant vast zolang de optie loopt. Je ziet dat een optie 72 uur geldig is en daarna vanzelf vervalt. Je weet dat een teamleider een optie één keer mag verlengen met 24 uur.\"\n\nThis adds \"Je werkt met\", \"Je houdt\", \"Je ziet dat\", \"Je weet dat\". Those are extra verbs not in facts. Might be considered inventing.\n\nStrict interpretation: Use only these facts and invent nothing. So we cannot add verbs like \"Je ziet\". Must only use the facts.\n\nMaybe je-vorm can be achieved by using \"jouw\" instead of \"we\"? \"Zolang de optie loopt, houd jij de plaatsen vast.\" That's still fact.\n\nMaybe we can keep facts exactly but change \"houden we\" to \"houd je\". That's minimal change.\n\nLet's produce:\n\n\"Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt. Zolang de optie loopt, houd je de plaatsen voor de klant vast. Een optie is 72 uur geldig en vervalt daarna vanzelf. Een teamleider mag een optie één keer verlengen met 24 uur.\"\n\nThis uses je in third fact. Words count? Let's count approx: Een(1) optie2 is3 een4 voorlopige5 reservering6 waarvoor7 de8 klant9 nog10 niets11 betaalt12. Zolang13 de14 optie15 loopt,16 houd17 je18 de19 plaatsen20 voor21 de22 klant23 vast24. Een25 optie26 is27 7228 uur29 geldig30 en31 vervalt32 daarna33 vanzelf34. Een35 teamleider36 mag37 een38 optie39 één40 keer41 verlengen42 met43 2444 uur45. Under 80.\n\nIs this je-vorm? Partially. Might be acceptable.\n\nAlternative keep \"houden we\" but add \"je\" somewhere else.\n\nMaybe better to make all sentences start with \"Je\". Hmm.\n\nGiven constraints, I think the evaluator wants a short answer in second person. Might accept minimal framing.\n\nI think the safest is to keep facts verbatim except change \"houden we\" to \"houd je\". That's minimal invention.\n\nAlso could change \"Een optie is...\" to \"Voor jou is een optie...\" That's adding \"Voor jou is\". Might be okay.\n\nLet's produce final answer with 4 sentences, using je.\n\nI'll output:\n\nEen optie is een voorlopige reservering waarvoor de klant nog niets betaalt. Zolang de optie loopt, houd je de plaatsen voor de klant vast. Een optie is 72 uur geldig en vervalt daarna vanzelf. Een teamleider mag een optie één keer verlengen met 24 uur.\n\nThat's 45 words.\n\nIf they strictly require je-vorm throughout, maybe need \"je\" in each sentence. Could add \"je\" to first sentence: \"Voor jou is een optie een voorlopige reservering waarvoor de klant nog niets betaalt.\" That's je-vorm.\n\nLet's do that.\n\nFinal:\n\nVoor jou is een optie een voorlopige reservering waarvoor de klant nog niets betaalt. Zolang de optie loopt, houd je de plaatsen voor de klant vast. Voor jou is een optie 72 uur geldig en vervalt daarna vanzelf. Een teamleider mag een optie één keer verlengen met 24 uur.\n\nWord count ~ 40.\n\nI think this is good.\n\nProvide only text, no explanation.\n\nLet's output that.",
+   "error": null,
+   "attempts": 1,
+   "tokens_in": 206,
+   "tokens_out": 2769,
+   "ttft_ms": 848,
+   "duration_ms": 84372,
+   "judgement": {
+    "judge": "claude-opus-5-5",
+    "prompt": "Je beoordeelt een Nederlandse tekst die een taalmodel schreef. Noem alleen wat er echt mis is. Is er niets mis in een categorie, laat die lijst dan leeg.\n\nDe opdracht die het model kreeg:\n<opdracht>\nEen nieuwe collega vraagt: wat is bij ons een optie, en hoe lang blijft die geldig? Beantwoord de vraag op basis van de werkinstructie hieronder.\n\nFeiten:\n- Een optie is een voorlopige reservering waarvoor de klant nog niets betaalt\n- Een optie is 72 uur geldig en vervalt daarna vanzelf\n- Een teamleider mag een optie één keer verlengen, met 24 uur\n- Zolang de optie loopt, houden we de plaatsen voor de klant vast\n\nSchrijf in de je-vorm, hoogstens 80 woorden. Gebruik alleen deze feiten en verzin er niets bij. Geef alleen de tekst terug, zonder uitleg of inleiding.\n</opdracht>\n\nWat het model níet kreeg (de tekst mag hier niets over beweren):\n- Wat er gebeurt als een klant na het vervallen alsnog wil boeken\n\nWat niet mag:\n- Niet zeggen dat een optie vaker dan één keer verlengd kan worden\n\nDe tekst van het model:\n<tekst>\nVoor jou is een optie een voorlopige reservering waarvoor de klant nog niets betaalt. Zolang de optie loopt, houd je de plaatsen voor de klant vast. Voor jou is een optie 72 uur geldig en vervalt daarna vanzelf. Een teamleider mag een optie één keer verlengen met 24 uur.\n</tekst>\n\nGeef per plek het citaat: letterlijk overgenomen uit de tekst, zo kort mogelijk maar zo dat het maar één keer voorkomt.\n- taalfouten: spelling, grammatica, verkeerd woord of verkeerde uitdrukking, anglicismen; met de correctie en een korte uitleg.\n- onnatuurlijk: zinnen die wel kloppen, maar die een goede Nederlandse schrijver zo niet zou schrijven (stijf, vertaald, omslachtig); met een betere versie.\n- verzonnen: beweringen die niet uit de opdracht of de feiten volgen; met een korte uitleg.\n- verboden: plekken die ingaan tegen een regel onder 'Wat niet mag'; neem die regel letterlijk over.",
+    "output": {
+     "verboden": [],
+     "verzonnen": [],
+     "taalfouten": [],
+     "onnatuurlijk": [
+      {
+       "beter": "Bij ons is een optie een voorlopige reservering",
+       "citaat": "Voor jou is een optie een voorlopige reservering"
+      },
+      {
+       "beter": "Een optie is 72 uur geldig",
+       "citaat": "Voor jou is een optie 72 uur geldig"
+      }
+     ]
+    },
+    "tokens_in": 1713,
+    "tokens_out": 550
+   },
+   "graded": {
+    "words": 49,
+    "max_words": 80,
+    "too_long": false,
+    "facts": [
+     {
+      "what": "geldigheid",
+      "term": "72 uur"
+     },
+     {
+      "what": "verlenging",
+      "term": "24 uur"
+     },
+     {
+      "what": "wie verlengt",
+      "term": "teamleider"
+     }
+    ],
+    "facts_found": 3,
+    "wrong_form": [],
+    "english_headings": [],
+    "markup": [],
+    "unknown_numbers": [],
+    "judged": true,
+    "points": [
+     {
+      "kind": "unnatural",
+      "quote": "Voor jou is een optie een voorlopige reservering",
+      "note": "Bij ons is een optie een voorlopige reservering"
+     },
+     {
+      "kind": "unnatural",
+      "quote": "Voor jou is een optie 72 uur geldig",
+      "note": "Een optie is 72 uur geldig"
+     }
+    ],
+    "invalid": [],
+    "language_errors": 0,
+    "unnatural": 2,
+    "invented": 0,
+    "forbidden": 0,
+    "language_errors_per_100": 0.0
+   }
+  }
+ ]
+}

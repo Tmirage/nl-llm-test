@@ -28,7 +28,7 @@ Anthropic and OpenAI). Every task has a fixed yardstick, made with Claude.
 Dependencies: chat.service, core.db, core.llm, core.wake, taaltoets.tasks.
 
     docker compose exec -T app python -m aigent.taaltoets.runs start <model> [provider]
-        [--rounds N] [--name NAME]
+        [--rounds N] [--name NAME] [--set SET]
     docker compose exec -T app python -m aigent.taaltoets.runs stop <run>
     docker compose exec -T app python -m aigent.taaltoets.runs list
     docker compose exec -T app python -m aigent.taaltoets.runs resume <run>
@@ -60,6 +60,10 @@ ROUNDS_LOCAL = 1
 ATTEMPTS = 3
 #: wait this long (seconds) before a new attempt
 PAUSE_S = 30
+#: one answer may take this long (seconds); after that it is cut off and saved as an error,
+#: without a new attempt. Some models keep writing without stopping on some prompts and held the
+#: whole local queue (27 Nov 2026); the longest good answer so far took 37 minutes.
+MAX_ANSWER_S = 3600
 #: this often (seconds) the worker checks, without a poke, whether a run is queued
 POLL_S = 60
 #: this often (seconds) a running run checks whether Stop was pressed
@@ -123,8 +127,21 @@ def requests(set_: tasks.TaskSet, rounds: int) -> list[Request]:
     ]
 
 
+class TooLong(RuntimeError):
+    """An answer took longer than MAX_ANSWER_S; trying again would only take as long again."""
+
+
 async def ask(run: dict[str, Any], prompt: str) -> dict[str, Any]:
-    """One answer from the model, with times and tokens; raises on an error or empty answer."""
+    """One answer from the model, with times and tokens; raises on an error or empty answer, and
+    `TooLong` when the model is still writing after MAX_ANSWER_S."""
+    try:
+        async with asyncio.timeout(MAX_ANSWER_S):
+            return await _ask(run, prompt)
+    except TimeoutError:
+        raise TooLong(f"no end after {MAX_ANSWER_S} s; cut off") from None
+
+
+async def _ask(run: dict[str, Any], prompt: str) -> dict[str, Any]:
     text: list[str] = []
     reasoning: list[str] = []
     tokens: tuple[int | None, int | None] = (None, None)
@@ -296,7 +313,7 @@ async def with_attempts(run: dict[str, Any], req: Request) -> tuple[dict[str, An
             raise
         except Exception as exc:
             log.warning("Taaltoets %s %s attempt %s: %s", run["id"], req.task_id, attempt, exc)
-            if attempt == ATTEMPTS:
+            if attempt == ATTEMPTS or isinstance(exc, TooLong):
                 ms = int((time.monotonic() - start) * 1000)
                 return {"error": str(exc) or type(exc).__name__, "duration_ms": ms}, attempt
             await asyncio.sleep(PAUSE_S)
@@ -394,7 +411,11 @@ def stop_loop() -> None:
 
 
 async def start(
-    model: str, provider: str | None, rounds: int | None = None, name: str | None = None
+    model: str,
+    provider: str | None,
+    rounds: int | None = None,
+    name: str | None = None,
+    task_set: str | None = None,
 ) -> int:
     """Queues a run for a model that /chat offers, or one of a provider that only serves the
     Taaltoets (OpenAI, Anthropic: `only: taaltoets` in models.yaml); returns the run number.
@@ -411,8 +432,8 @@ async def start(
         m = await service.find(model, provider)
     if m is None:
         raise ValueError(f"model {model!r} ({provider or 'lokaal'}) wordt niet aangeboden")
-    set_ = tasks.load()
-    if not set_.usable:
+    set_ = tasks.load(task_set or tasks.VERSION)
+    if not set_.usable or not (set_.error_texts or set_.writing_tasks):
         raise ValueError("taakset niet bruikbaar:\n" + tasks.report(set_))
     temperature: float | None
     temperature, extra = service.settings_for(model, provider)
@@ -512,8 +533,9 @@ async def _cli(args: list[str]) -> None:
             p.add_argument("provider", nargs="?")
             p.add_argument("--rounds", type=int)
             p.add_argument("--name")
+            p.add_argument("--set", dest="task_set")
             a = p.parse_args(args[1:])
-            rid = await start(a.model, a.provider, a.rounds, a.name)
+            rid = await start(a.model, a.provider, a.rounds, a.name, a.task_set)
             print(f"Run {rid} queued; the worker will pick it up.")
         elif args[:1] == ["stop"] and len(args) == 2:
             await request_stop(int(args[1]))

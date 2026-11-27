@@ -8,13 +8,15 @@ overview`):
 - `results/overview.csv`: one row per run with the measures of `scoring` (`row`);
 - `results/overview.json`: the same rows plus `per_category` per run, and `categories`: per error
   category the mean of the models' fixed_pct, every model counted once (`scoring.across_models`);
-- the results table in the README, between `RESULTS_BEGIN` and `RESULTS_END`.
+- the results table in the README, between `RESULTS_BEGIN` and `RESULTS_END`;
+- per extra set (`tasks.EXTRA_SETS`, such as "data1") its own rows under `extra_sets` in
+  overview.json and its own README table between `<!-- RESULTS:<set>:BEGIN -->` and `:END -->`.
 
 Nothing is computed here that `scoring` does not already compute: the numbers are copied from the
 stored result of each run file, which `taaltoets.py verify` recomputes from the answers. `updated`
 is the latest finish date of the runs, not today's date, so building twice gives the same files.
 
-Dependencies: taaltoets.scoring.
+Dependencies: taaltoets.scoring, taaltoets.tasks.
 """
 
 import csv
@@ -22,7 +24,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-from . import scoring
+from . import scoring, tasks
 
 #: the results table goes into the README between these lines
 RESULTS_BEGIN = "<!-- RESULTS:BEGIN -->"
@@ -41,6 +43,7 @@ MEASURES = (
     "facts_pct",
     "too_long_pct",
     "form_errors",
+    "writing_errors_per_100",
     "language_errors_per_100",
     "unnatural_per_text",
     "invented_per_text",
@@ -48,11 +51,12 @@ MEASURES = (
 )
 
 
-def run_files(results: Path) -> list[tuple[Path, dict[str, Any]]]:
-    """The published run files (`results/<task set>/rNN-*.json`, with a stored result); own runs
-    in `results/own/` are left out until they are added as a published run."""
+def run_files(results: Path, pattern: str = "v*") -> list[tuple[Path, dict[str, Any]]]:
+    """The published run files (`results/<task set>/rNN-*.json`, with a stored result) of the
+    task sets whose directory matches `pattern` (the main sets by default); own runs in
+    `results/own/` are left out until they are added as a published run."""
     files = []
-    for path in sorted(results.glob("v*/*.json")):
+    for path in sorted(results.glob(f"{pattern}/*.json")):
         data = json.loads(path.read_text(encoding="utf-8"))
         if "result" in data:
             files.append((path, data))
@@ -95,30 +99,63 @@ def _cell(value: Any, unit: str = "") -> str:
     return "–" if value is None else f"{value}{unit}"
 
 
+def _where(r: dict[str, Any]) -> str:
+    return "local" if r["local"] else f"{r['provider_name']} API"
+
+
 def table(rows: list[dict[str, Any]]) -> str:
     """The results as a Markdown table for the README, best corrector on top."""
     head = (
         "| Model | Runs on | Weights | Quantisation | Tokens/s | Errors fixed "
         "| Clean text changed (words / format only) | Facts included "
-        "| Language errors per 100 words | Invented per text | Answers |\n"
+        "| Writing errors per 100 words | Invented per text | Answers |\n"
         "|---|---|--:|---|--:|--:|--:|--:|--:|--:|--:|"
     )
     lines = [
-        f"| [{r['model']}]({r['file']}) | {'local' if r['local'] else f'{r["provider_name"]} API'} "
+        f"| [{r['model']}]({r['file']}) | {_where(r)} "
         f"| {_cell(r['weights_gb'], ' GB')} | {_cell(r['quantization'])} "
         f"| {_cell(r['tokens_per_second'])} | {_cell(r['fixed_pct'], '%')} "
         f"| {_cell(r['overcorrection_pct'], '%')} ({_cell(r['clean_changed_words_pct'], '%')} / "
         f"{_cell(r['clean_changed_format_pct'], '%')}) | {_cell(r['facts_pct'], '%')} "
-        f"| {_cell(r['language_errors_per_100'])} | {_cell(r['invented_per_text'])} "
+        f"| {_cell(r['writing_errors_per_100'])} | {_cell(r['invented_per_text'])} "
         f"| {r['answers_good']}/{r['answers_expected']} |"
         for r in rows
     ]
     return "\n".join([head, *lines])
 
 
+def writing_table(rows: list[dict[str, Any]]) -> str:
+    """The results of an extra set with only writing tasks, fewest writing errors on top."""
+    head = (
+        "| Model | Runs on | Weights | Writing errors per 100 words | Invented per text "
+        "| Broken rules per text | Facts included | Answers |\n"
+        "|---|---|--:|--:|--:|--:|--:|--:|"
+    )
+    lines = [
+        f"| [{r['model']}]({r['file']}) | {_where(r)} | {_cell(r['weights_gb'], ' GB')} "
+        f"| {_cell(r['writing_errors_per_100'])} | {_cell(r['invented_per_text'])} "
+        f"| {_cell(r['forbidden_per_text'])} | {_cell(r['facts_pct'], '%')} "
+        f"| {r['answers_good']}/{r['answers_expected']} |"
+        for r in rows
+    ]
+    return "\n".join([head, *lines])
+
+
+def _between(text: str, begin: str, end: str, content: str) -> str:
+    """`text` with `content` between the marker lines `begin` and `end`, if both are there."""
+    before, found, rest = text.partition(begin)
+    _, found_end, after = rest.partition(end)
+    return f"{before}{begin}\n{content}\n{end}{after}" if found and found_end else text
+
+
+def _fewest_errors(r: dict[str, Any]) -> tuple[bool, float, str]:
+    errors = r["writing_errors_per_100"]
+    return (errors is None, errors or 0.0, r["model"])
+
+
 def build(root: Path) -> list[dict[str, Any]]:
-    """Writes overview.csv, overview.json and the README table under `root` (the shareable
-    repo) from its run files; returns the rows."""
+    """Writes overview.csv, overview.json and the README tables under `root` (the shareable
+    repo) from its run files; returns the rows of the main set."""
     results = root / "results"
     files = run_files(results)
     rows = [row(data, path.relative_to(root).as_posix()) for path, data in files]
@@ -130,22 +167,32 @@ def build(root: Path) -> list[dict[str, Any]]:
         w = csv.DictWriter(f, fieldnames=list(rows[0]) if rows else ["model"])
         w.writeheader()
         w.writerows(rows)
+    # extra sets (tasks.EXTRA_SETS): their own rows, fewest writing errors on top
+    extra = {
+        name: sorted(
+            (row(d, p.relative_to(root).as_posix()) for p, d in run_files(results, name)),
+            key=_fewest_errors,
+        )
+        for name in tasks.EXTRA_SETS
+    }
+    dates = [r["finished_on"] or "" for r in [*rows, *(r for xs in extra.values() for r in xs)]]
     overview = {
-        "updated": max((r["finished_on"] or "" for r in rows), default=None) or None,
+        "updated": max(dates, default=None) or None,
         "models": [
             {**r, "per_category": t.get("per_category") or {}}
             for r, t in zip(rows, totals, strict=True)
         ],
         "categories": [{"category": c, **v} for c, v in scoring.across_models(totals).items()],
+        "extra_sets": extra,
     }
     (results / "overview.json").write_text(
         json.dumps(overview, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
     )
     readme = root / "README.md"
     if readme.is_file():
-        text = readme.read_text(encoding="utf-8")
-        before, found, rest = text.partition(RESULTS_BEGIN)
-        _, _, after = rest.partition(RESULTS_END)
-        middle = f"{RESULTS_BEGIN}\n{table(rows)}\n{RESULTS_END}"
-        readme.write_text((before + middle + after) if found else text, encoding="utf-8")
+        text = _between(readme.read_text(encoding="utf-8"), RESULTS_BEGIN, RESULTS_END, table(rows))
+        for name, xs in extra.items():
+            begin, end = f"<!-- RESULTS:{name}:BEGIN -->", f"<!-- RESULTS:{name}:END -->"
+            text = _between(text, begin, end, writing_table(xs))
+        readme.write_text(text, encoding="utf-8")
     return rows

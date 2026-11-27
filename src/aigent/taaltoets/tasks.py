@@ -33,6 +33,9 @@ from ..core.config import settings
 TASKS_DIR = "taaltoets"
 #: the version of the task sets that runs use now
 VERSION = "v1"
+#: extra sets next to the main one, each with its own runs and its own table: "data1" asks
+#: questions about given Dutch data (only writing tasks, no error texts)
+EXTRA_SETS = ("data1",)
 #: file name of the error texts (task 1)
 ERROR_TEXTS_FILE = "foutteksten.json"
 #: file name of the writing tasks (task 2)
@@ -337,9 +340,10 @@ def _ids(items: list[Any], prefix: str, out: list[Notice]) -> None:
         seen.add(iid)
 
 
-def _read(path: Path, out: list[Notice]) -> list[Any]:
+def _read(path: Path, out: list[Notice], optional: bool = False) -> list[Any]:
     if not path.is_file():
-        out.append(Notice(path.name, "error", "file is missing"))
+        if not optional:
+            out.append(Notice(path.name, "error", "file is missing"))
         return []
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
@@ -369,7 +373,8 @@ def load(version: str = VERSION, root: Path | None = None) -> TaskSet:
 
 def _load(version: str, base: Path) -> TaskSet:
     set_ = TaskSet(version)
-    error_items = _read(base / ERROR_TEXTS_FILE, set_.notices)
+    # an extra set (EXTRA_SETS, such as data1) has only writing tasks; a main set needs both files
+    error_items = _read(base / ERROR_TEXTS_FILE, set_.notices, optional=version in EXTRA_SETS)
     writing_items = _read(base / WRITING_TASKS_FILE, set_.notices)
     _ids(error_items, "F", set_.notices)
     _ids(writing_items, "S", set_.notices)
