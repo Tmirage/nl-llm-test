@@ -1,0 +1,2465 @@
+{
+ "updated": "2026-11-27",
+ "models": [
+  {
+   "id": "r34",
+   "model": "GPT-6.2 Astra",
+   "model_id": "gpt-6.2-astra",
+   "provider": "openai",
+   "provider_name": "OpenAI",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 93.0,
+   "overcorrection_pct": 50.0,
+   "clean_changed_words_pct": 50.0,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 0.82,
+   "facts_pct": 98.5,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.05,
+   "unnatural_per_text": 0.7,
+   "invented_per_text": 0.0,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 4.3,
+   "task_set": "v1",
+   "finished_on": "2026-11-27",
+   "file": "results/v1/r34-gpt-6-2-astra.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 19,
+     "fixed_pct": 100.0
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 11,
+     "fixed_pct": 84.6
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 18,
+     "fixed_pct": 85.7
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 6,
+     "fixed_pct": 66.7
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 12,
+     "fixed_pct": 92.3
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 12,
+     "fixed_pct": 92.3
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 18,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r33",
+   "model": "GPT-6 Luna",
+   "model_id": "gpt-6-luna",
+   "provider": "openai",
+   "provider_name": "OpenAI",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 88.7,
+   "overcorrection_pct": 83.3,
+   "clean_changed_words_pct": 66.7,
+   "clean_changed_format_pct": 16.7,
+   "extra_per_text": 0.9,
+   "facts_pct": 97.0,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.17,
+   "unnatural_per_text": 1.0,
+   "invented_per_text": 0.1,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 3.1,
+   "task_set": "v1",
+   "finished_on": "2026-11-27",
+   "file": "results/v1/r33-gpt-6-luna.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 19,
+     "fixed_pct": 100.0
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 9,
+     "fixed_pct": 69.2
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 11,
+     "fixed_pct": 91.7
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 20,
+     "fixed_pct": 95.2
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 8,
+     "fixed_pct": 88.9
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 9,
+     "fixed_pct": 69.2
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 11,
+     "fixed_pct": 91.7
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 11,
+     "fixed_pct": 84.6
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 10,
+     "fixed_pct": 83.3
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 18,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r06",
+   "model": "Qwen3.8 Flash Next UD",
+   "model_id": "qwen3.8-flash-next",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 112.2,
+   "quantization": "Q4_K_XL",
+   "params": "512x56B",
+   "format": "gguf",
+   "tokens_per_second": 32.9,
+   "first_token_s": 0.6,
+   "load_s": 60,
+   "rounds": 3,
+   "answers_good": 161,
+   "answers_expected": 180,
+   "fixed_pct": 87.6,
+   "overcorrection_pct": 50.0,
+   "clean_changed_words_pct": 27.8,
+   "clean_changed_format_pct": 22.2,
+   "extra_per_text": 0.69,
+   "facts_pct": 98.2,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.37,
+   "unnatural_per_text": 2.39,
+   "invented_per_text": 0.02,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 159.0,
+   "task_set": "v1",
+   "finished_on": "2026-10-30",
+   "file": "results/v1/r06-qwen3-8-flash-next.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 56,
+     "fixed_pct": 98.2
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 34,
+     "fixed_pct": 87.2
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 36,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 56,
+     "fixed_pct": 88.9
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 14,
+     "fixed_pct": 51.9
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 31,
+     "fixed_pct": 79.5
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 34,
+     "fixed_pct": 94.4
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 34,
+     "fixed_pct": 87.2
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 25,
+     "fixed_pct": 69.4
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 53,
+     "fixed_pct": 98.1
+    }
+   }
+  },
+  {
+   "id": "r09",
+   "model": "Muse Glimmer",
+   "model_id": "meta/muse-glimmer",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 18.2,
+   "quantization": "Q4_K_M",
+   "params": "28B",
+   "format": "gguf",
+   "tokens_per_second": 33.6,
+   "first_token_s": 0.6,
+   "load_s": 12,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 86.6,
+   "overcorrection_pct": 83.3,
+   "clean_changed_words_pct": 83.3,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 0.85,
+   "facts_pct": 98.5,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.55,
+   "unnatural_per_text": 3.55,
+   "invented_per_text": 0.0,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 110.4,
+   "task_set": "v1",
+   "finished_on": "2026-10-30",
+   "file": "results/v1/r09-meta-muse-glimmer.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 18,
+     "fixed_pct": 94.7
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 13,
+     "fixed_pct": 100.0
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 11,
+     "fixed_pct": 91.7
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 20,
+     "fixed_pct": 95.2
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 7,
+     "fixed_pct": 77.8
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 8,
+     "fixed_pct": 61.5
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 11,
+     "fixed_pct": 91.7
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 10,
+     "fixed_pct": 76.9
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 7,
+     "fixed_pct": 58.3
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 18,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r32",
+   "model": "Claude Sonnet 5.5",
+   "model_id": "claude-sonnet-5-5",
+   "provider": "anthropic",
+   "provider_name": "Anthropic",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 85.9,
+   "overcorrection_pct": 0.0,
+   "clean_changed_words_pct": 0.0,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 0.12,
+   "facts_pct": 99.6,
+   "too_long_pct": 10.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.13,
+   "unnatural_per_text": 0.8,
+   "invented_per_text": 0.15,
+   "forbidden_per_text": 0.05,
+   "median_seconds_per_answer": 3.0,
+   "task_set": "v1",
+   "finished_on": "2026-11-27",
+   "file": "results/v1/r32-claude-sonnet-5-5.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 19,
+     "fixed_pct": 100.0
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 11,
+     "fixed_pct": 84.6
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 18,
+     "fixed_pct": 85.7
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 5,
+     "fixed_pct": 55.6
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 7,
+     "fixed_pct": 53.8
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 10,
+     "fixed_pct": 76.9
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 10,
+     "fixed_pct": 83.3
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 18,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r20",
+   "model": "Deepseek V4.1 Flash (1017)",
+   "model_id": "deepseek-v4-1-flash-1017",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 85.2,
+   "overcorrection_pct": 0.0,
+   "clean_changed_words_pct": 0.0,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 0.07,
+   "facts_pct": 98.0,
+   "too_long_pct": 0.0,
+   "form_errors": 6,
+   "language_errors_per_100": 0.32,
+   "unnatural_per_text": 1.28,
+   "invented_per_text": 0.2,
+   "forbidden_per_text": 0.02,
+   "median_seconds_per_answer": 1.2,
+   "task_set": "v1",
+   "finished_on": "2026-10-29",
+   "file": "results/v1/r20-deepseek-v4-1-flash-1017.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 57,
+     "fixed_pct": 100.0
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 30,
+     "fixed_pct": 76.9
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 36,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 55,
+     "fixed_pct": 87.3
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 12,
+     "fixed_pct": 44.4
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 24,
+     "fixed_pct": 61.5
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 33,
+     "fixed_pct": 91.7
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 31,
+     "fixed_pct": 79.5
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 31,
+     "fixed_pct": 86.1
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 54,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r22",
+   "model": "GLM 5.3 Flash",
+   "model_id": "zai-glm-5-3-flash",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 83.6,
+   "overcorrection_pct": 22.2,
+   "clean_changed_words_pct": 22.2,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 0.4,
+   "facts_pct": 98.5,
+   "too_long_pct": 1.7,
+   "form_errors": 0,
+   "language_errors_per_100": 0.38,
+   "unnatural_per_text": 1.28,
+   "invented_per_text": 0.12,
+   "forbidden_per_text": 0.02,
+   "median_seconds_per_answer": 11.9,
+   "task_set": "v1",
+   "finished_on": "2026-10-29",
+   "file": "results/v1/r22-zai-glm-5-3-flash.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 50,
+     "fixed_pct": 87.7
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 35,
+     "fixed_pct": 89.7
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 34,
+     "fixed_pct": 94.4
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 54,
+     "fixed_pct": 85.7
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 15,
+     "fixed_pct": 55.6
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 27,
+     "fixed_pct": 69.2
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 34,
+     "fixed_pct": 94.4
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 32,
+     "fixed_pct": 82.1
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 21,
+     "fixed_pct": 58.3
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 54,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r23",
+   "model": "GLM 5.3",
+   "model_id": "zai-glm-5-3",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 83.1,
+   "overcorrection_pct": 38.9,
+   "clean_changed_words_pct": 33.3,
+   "clean_changed_format_pct": 5.6,
+   "extra_per_text": 0.24,
+   "facts_pct": 98.8,
+   "too_long_pct": 1.7,
+   "form_errors": 12,
+   "language_errors_per_100": 0.39,
+   "unnatural_per_text": 1.63,
+   "invented_per_text": 0.53,
+   "forbidden_per_text": 0.13,
+   "median_seconds_per_answer": 1.1,
+   "task_set": "v1",
+   "finished_on": "2026-10-29",
+   "file": "results/v1/r23-zai-glm-5-3.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 57,
+     "fixed_pct": 100.0
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 32,
+     "fixed_pct": 82.1
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 36,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 50,
+     "fixed_pct": 79.4
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 21,
+     "fixed_pct": 77.8
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 18,
+     "fixed_pct": 46.2
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 34,
+     "fixed_pct": 94.4
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 28,
+     "fixed_pct": 71.8
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 27,
+     "fixed_pct": 75.0
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 51,
+     "fixed_pct": 94.4
+    }
+   }
+  },
+  {
+   "id": "r11",
+   "model": "GLM 5.3 Flash UD",
+   "model_id": "glm-5.3-flash@q5_k_xl",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 241.4,
+   "quantization": "Q5_K_XL",
+   "params": "288x10B",
+   "format": "gguf",
+   "tokens_per_second": 24.7,
+   "first_token_s": 1.0,
+   "load_s": 21,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 83.1,
+   "overcorrection_pct": 50.0,
+   "clean_changed_words_pct": 33.3,
+   "clean_changed_format_pct": 16.7,
+   "extra_per_text": 0.38,
+   "facts_pct": 98.9,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.09,
+   "unnatural_per_text": 1.2,
+   "invented_per_text": 0.05,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 199.2,
+   "task_set": "v1",
+   "finished_on": "2026-11-26",
+   "file": "results/v1/r11-glm-5-3-flash-q5-k-xl.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 18,
+     "fixed_pct": 94.7
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 9,
+     "fixed_pct": 69.2
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 19,
+     "fixed_pct": 90.5
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 3,
+     "fixed_pct": 33.3
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 10,
+     "fixed_pct": 76.9
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 10,
+     "fixed_pct": 76.9
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 7,
+     "fixed_pct": 58.3
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 18,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r21",
+   "model": "GLM 5.2",
+   "model_id": "glm-5-2",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 82.9,
+   "overcorrection_pct": 27.8,
+   "clean_changed_words_pct": 16.7,
+   "clean_changed_format_pct": 11.1,
+   "extra_per_text": 0.33,
+   "facts_pct": 99.4,
+   "too_long_pct": 3.3,
+   "form_errors": 0,
+   "language_errors_per_100": 0.5,
+   "unnatural_per_text": 2.35,
+   "invented_per_text": 0.18,
+   "forbidden_per_text": 0.08,
+   "median_seconds_per_answer": 1.2,
+   "task_set": "v1",
+   "finished_on": "2026-10-29",
+   "file": "results/v1/r21-glm-5-2.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 57,
+     "fixed_pct": 100.0
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 30,
+     "fixed_pct": 76.9
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 36,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 52,
+     "fixed_pct": 82.5
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 14,
+     "fixed_pct": 51.9
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 24,
+     "fixed_pct": 61.5
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 33,
+     "fixed_pct": 91.7
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 30,
+     "fixed_pct": 76.9
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 27,
+     "fixed_pct": 75.0
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 50,
+     "fixed_pct": 92.6
+    }
+   }
+  },
+  {
+   "id": "r26",
+   "model": "Mistral Large (2512)",
+   "model_id": "mistral-large-2512",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 81.7,
+   "overcorrection_pct": 100.0,
+   "clean_changed_words_pct": 83.3,
+   "clean_changed_format_pct": 16.7,
+   "extra_per_text": 1.5,
+   "facts_pct": 91.1,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.25,
+   "unnatural_per_text": 1.55,
+   "invented_per_text": 0.5,
+   "forbidden_per_text": 0.15,
+   "median_seconds_per_answer": 4.4,
+   "task_set": "v1",
+   "finished_on": "2026-10-30",
+   "file": "results/v1/r26-mistral-large-2512.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 51,
+     "fixed_pct": 89.5
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 28,
+     "fixed_pct": 71.8
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 31,
+     "fixed_pct": 86.1
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 53,
+     "fixed_pct": 84.1
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 15,
+     "fixed_pct": 55.6
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 33,
+     "fixed_pct": 84.6
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 29,
+     "fixed_pct": 80.6
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 26,
+     "fixed_pct": 66.7
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 30,
+     "fixed_pct": 83.3
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 52,
+     "fixed_pct": 96.3
+    }
+   }
+  },
+  {
+   "id": "r31",
+   "model": "Claude Haiku 5.5",
+   "model_id": "claude-haiku-5-5",
+   "provider": "anthropic",
+   "provider_name": "Anthropic",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 80.3,
+   "overcorrection_pct": 16.7,
+   "clean_changed_words_pct": 16.7,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 0.28,
+   "facts_pct": 96.3,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.38,
+   "unnatural_per_text": 1.2,
+   "invented_per_text": 0.15,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 4.4,
+   "task_set": "v1",
+   "finished_on": "2026-11-27",
+   "file": "results/v1/r31-claude-haiku-5-5.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 17,
+     "fixed_pct": 89.5
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 6,
+     "fixed_pct": 46.2
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 18,
+     "fixed_pct": 85.7
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 5,
+     "fixed_pct": 55.6
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 9,
+     "fixed_pct": 69.2
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 10,
+     "fixed_pct": 76.9
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 7,
+     "fixed_pct": 58.3
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 18,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r28",
+   "model": "Mistral Medium",
+   "model_id": "mistral-medium-latest",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 79.3,
+   "overcorrection_pct": 72.2,
+   "clean_changed_words_pct": 50.0,
+   "clean_changed_format_pct": 22.2,
+   "extra_per_text": 0.72,
+   "facts_pct": 91.5,
+   "too_long_pct": 0.0,
+   "form_errors": 4,
+   "language_errors_per_100": 0.46,
+   "unnatural_per_text": 1.4,
+   "invented_per_text": 0.25,
+   "forbidden_per_text": 0.1,
+   "median_seconds_per_answer": 1.5,
+   "task_set": "v1",
+   "finished_on": "2026-10-30",
+   "file": "results/v1/r28-mistral-medium-latest.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 56,
+     "fixed_pct": 98.2
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 33,
+     "fixed_pct": 84.6
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 33,
+     "fixed_pct": 91.7
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 56,
+     "fixed_pct": 88.9
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 7,
+     "fixed_pct": 25.9
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 21,
+     "fixed_pct": 53.8
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 29,
+     "fixed_pct": 80.6
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 25,
+     "fixed_pct": 64.1
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 29,
+     "fixed_pct": 80.6
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 49,
+     "fixed_pct": 90.7
+    }
+   }
+  },
+  {
+   "id": "r27",
+   "model": "Mistral Large 4",
+   "model_id": "mistral-large-4",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 78.6,
+   "overcorrection_pct": 88.9,
+   "clean_changed_words_pct": 61.1,
+   "clean_changed_format_pct": 27.8,
+   "extra_per_text": 0.7,
+   "facts_pct": 98.6,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.23,
+   "unnatural_per_text": 1.65,
+   "invented_per_text": 0.08,
+   "forbidden_per_text": 0.02,
+   "median_seconds_per_answer": 18.6,
+   "task_set": "v1",
+   "finished_on": "2026-10-30",
+   "file": "results/v1/r27-mistral-large-4.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 55,
+     "fixed_pct": 96.5
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 38,
+     "fixed_pct": 97.4
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 35,
+     "fixed_pct": 97.2
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 51,
+     "fixed_pct": 81.0
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 9,
+     "fixed_pct": 33.3
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 13,
+     "fixed_pct": 33.3
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 34,
+     "fixed_pct": 94.4
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 24,
+     "fixed_pct": 61.5
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 22,
+     "fixed_pct": 61.1
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 54,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r16",
+   "model": "Gemma 4 31B QAT",
+   "model_id": "google/gemma-4-31b-qat",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 18.9,
+   "quantization": "Q4_0",
+   "params": "31B",
+   "format": "gguf",
+   "tokens_per_second": 29.3,
+   "first_token_s": 0.9,
+   "load_s": 14,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 78.2,
+   "overcorrection_pct": 16.7,
+   "clean_changed_words_pct": 16.7,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 0.25,
+   "facts_pct": 97.0,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.28,
+   "unnatural_per_text": 1.55,
+   "invented_per_text": 0.0,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 103.9,
+   "task_set": "v1",
+   "finished_on": "2026-11-26",
+   "file": "results/v1/r16-google-gemma-4-31b-qat.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 19,
+     "fixed_pct": 100.0
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 12,
+     "fixed_pct": 92.3
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 15,
+     "fixed_pct": 71.4
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 5,
+     "fixed_pct": 55.6
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 2,
+     "fixed_pct": 15.4
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 11,
+     "fixed_pct": 91.7
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 9,
+     "fixed_pct": 69.2
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 8,
+     "fixed_pct": 66.7
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 18,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r10",
+   "model": "Nemotron 3.5 Super VL",
+   "model_id": "nvidia/nemotron-3.5-super-vl",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 71.8,
+   "quantization": "Q4_K_M",
+   "params": "120B",
+   "format": "gguf",
+   "tokens_per_second": 66.4,
+   "first_token_s": 0.5,
+   "load_s": 38,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 77.5,
+   "overcorrection_pct": 66.7,
+   "clean_changed_words_pct": 50.0,
+   "clean_changed_format_pct": 16.7,
+   "extra_per_text": 0.55,
+   "facts_pct": 98.5,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.11,
+   "unnatural_per_text": 1.45,
+   "invented_per_text": 0.0,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 70.2,
+   "task_set": "v1",
+   "finished_on": "2026-10-30",
+   "file": "results/v1/r10-nvidia-nemotron-3-5-super-vl.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 17,
+     "fixed_pct": 89.5
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 11,
+     "fixed_pct": 84.6
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 18,
+     "fixed_pct": 85.7
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 3,
+     "fixed_pct": 33.3
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 3,
+     "fixed_pct": 23.1
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 9,
+     "fixed_pct": 69.2
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 7,
+     "fixed_pct": 58.3
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 18,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r29",
+   "model": "Mistral Small (2603)",
+   "model_id": "mistral-small-2603",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 76.1,
+   "overcorrection_pct": 61.1,
+   "clean_changed_words_pct": 11.1,
+   "clean_changed_format_pct": 50.0,
+   "extra_per_text": 0.63,
+   "facts_pct": 89.6,
+   "too_long_pct": 0.0,
+   "form_errors": 17,
+   "language_errors_per_100": 0.51,
+   "unnatural_per_text": 2.4,
+   "invented_per_text": 0.7,
+   "forbidden_per_text": 0.17,
+   "median_seconds_per_answer": 1.4,
+   "task_set": "v1",
+   "finished_on": "2026-10-30",
+   "file": "results/v1/r29-mistral-small-2603.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 49,
+     "fixed_pct": 86.0
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 25,
+     "fixed_pct": 64.1
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 36,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 56,
+     "fixed_pct": 88.9
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 4,
+     "fixed_pct": 14.8
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 19,
+     "fixed_pct": 48.7
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 33,
+     "fixed_pct": 91.7
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 27,
+     "fixed_pct": 69.2
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 26,
+     "fixed_pct": 72.2
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 49,
+     "fixed_pct": 90.7
+    }
+   }
+  },
+  {
+   "id": "r07",
+   "model": "Gemma 3 27B",
+   "model_id": "google/gemma-3-27b",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 16.9,
+   "quantization": "4bit",
+   "params": "27B",
+   "format": "mlx",
+   "tokens_per_second": 36.8,
+   "first_token_s": 0.6,
+   "load_s": 9,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 74.6,
+   "overcorrection_pct": 100.0,
+   "clean_changed_words_pct": 83.3,
+   "clean_changed_format_pct": 16.7,
+   "extra_per_text": 0.55,
+   "facts_pct": 94.4,
+   "too_long_pct": 5.0,
+   "form_errors": 26,
+   "language_errors_per_100": 0.92,
+   "unnatural_per_text": 3.05,
+   "invented_per_text": 1.65,
+   "forbidden_per_text": 0.05,
+   "median_seconds_per_answer": 8.4,
+   "task_set": "v1",
+   "finished_on": "2026-10-30",
+   "file": "results/v1/r07-google-gemma-3-27b.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 18,
+     "fixed_pct": 94.7
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 8,
+     "fixed_pct": 61.5
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 11,
+     "fixed_pct": 91.7
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 16,
+     "fixed_pct": 76.2
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 1,
+     "fixed_pct": 11.1
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 3,
+     "fixed_pct": 23.1
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 9,
+     "fixed_pct": 69.2
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 10,
+     "fixed_pct": 83.3
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 18,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r12",
+   "model": "Qwen3.8 27B",
+   "model_id": "qwen/qwen3.8-27b",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 29.5,
+   "quantization": "8bit",
+   "params": "27B",
+   "format": "mlx",
+   "tokens_per_second": 21.6,
+   "first_token_s": 0.7,
+   "load_s": 10,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 72.5,
+   "overcorrection_pct": 66.7,
+   "clean_changed_words_pct": 66.7,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 0.85,
+   "facts_pct": 97.4,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.54,
+   "unnatural_per_text": 2.35,
+   "invented_per_text": 0.0,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 168.7,
+   "task_set": "v1",
+   "finished_on": "2026-11-26",
+   "file": "results/v1/r12-qwen-qwen3-8-27b.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 15,
+     "fixed_pct": 78.9
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 10,
+     "fixed_pct": 76.9
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 16,
+     "fixed_pct": 76.2
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 3,
+     "fixed_pct": 33.3
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 3,
+     "fixed_pct": 23.1
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 11,
+     "fixed_pct": 91.7
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 10,
+     "fixed_pct": 76.9
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 5,
+     "fixed_pct": 41.7
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 18,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
+   "id": "r30",
+   "model": "Beek I1",
+   "model_id": "beek-i1",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 22.4,
+   "quantization": "Q6_K",
+   "params": "27B",
+   "format": "gguf",
+   "tokens_per_second": 52.7,
+   "first_token_s": 0.5,
+   "load_s": 5,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 70.4,
+   "overcorrection_pct": 83.3,
+   "clean_changed_words_pct": 83.3,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 1.4,
+   "facts_pct": 98.1,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.76,
+   "unnatural_per_text": 2.1,
+   "invented_per_text": 0.0,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 154.8,
+   "task_set": "v1",
+   "finished_on": "2026-11-27",
+   "file": "results/v1/r30-beek-i1.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 16,
+     "fixed_pct": 84.2
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 10,
+     "fixed_pct": 76.9
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 10,
+     "fixed_pct": 83.3
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 15,
+     "fixed_pct": 71.4
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 3,
+     "fixed_pct": 33.3
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 6,
+     "fixed_pct": 46.2
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 11,
+     "fixed_pct": 91.7
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 7,
+     "fixed_pct": 53.8
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 5,
+     "fixed_pct": 41.7
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 17,
+     "fixed_pct": 94.4
+    }
+   }
+  },
+  {
+   "id": "r05",
+   "model": "GPT-OSS 120B",
+   "model_id": "openai/gpt-oss-120b",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 63.4,
+   "quantization": "MXFP4",
+   "params": "120B",
+   "format": "gguf",
+   "tokens_per_second": 79.6,
+   "first_token_s": 0.4,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 67.6,
+   "overcorrection_pct": 83.3,
+   "clean_changed_words_pct": 77.8,
+   "clean_changed_format_pct": 5.6,
+   "extra_per_text": 1.18,
+   "facts_pct": 89.9,
+   "too_long_pct": 0.0,
+   "form_errors": 12,
+   "language_errors_per_100": 1.04,
+   "unnatural_per_text": 2.47,
+   "invented_per_text": 0.7,
+   "forbidden_per_text": 0.08,
+   "median_seconds_per_answer": 4.2,
+   "task_set": "v1",
+   "finished_on": "2026-10-29",
+   "file": "results/v1/r05-openai-gpt-oss-120b.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 48,
+     "fixed_pct": 84.2
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 28,
+     "fixed_pct": 71.8
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 30,
+     "fixed_pct": 83.3
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 45,
+     "fixed_pct": 71.4
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 0,
+     "fixed_pct": 0.0
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 9,
+     "fixed_pct": 23.1
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 28,
+     "fixed_pct": 77.8
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 25,
+     "fixed_pct": 64.1
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 27,
+     "fixed_pct": 75.0
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 48,
+     "fixed_pct": 88.9
+    }
+   }
+  },
+  {
+   "id": "r14",
+   "model": "Gemma 4 12B",
+   "model_id": "google/gemma-4-12b",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 64.8,
+   "overcorrection_pct": 16.7,
+   "clean_changed_words_pct": 16.7,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 0.33,
+   "facts_pct": 97.0,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 0.55,
+   "unnatural_per_text": 2.05,
+   "invented_per_text": 0.0,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 30.8,
+   "task_set": "v1",
+   "finished_on": "2026-11-02",
+   "file": "results/v1/r14-google-gemma-4-12b.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 16,
+     "fixed_pct": 84.2
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 8,
+     "fixed_pct": 61.5
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 9,
+     "fixed_pct": 75.0
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 13,
+     "fixed_pct": 61.9
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 2,
+     "fixed_pct": 22.2
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 1,
+     "fixed_pct": 7.7
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 8,
+     "fixed_pct": 61.5
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 6,
+     "fixed_pct": 50.0
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 17,
+     "fixed_pct": 94.4
+    }
+   }
+  },
+  {
+   "id": "r02",
+   "model": "Ministral 3b (2512)",
+   "model_id": "ministral-3b-2512",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 58.7,
+   "overcorrection_pct": 100.0,
+   "clean_changed_words_pct": 83.3,
+   "clean_changed_format_pct": 16.7,
+   "extra_per_text": 2.49,
+   "facts_pct": 81.4,
+   "too_long_pct": 3.3,
+   "form_errors": 47,
+   "language_errors_per_100": 2.63,
+   "unnatural_per_text": 2.98,
+   "invented_per_text": 1.35,
+   "forbidden_per_text": 0.18,
+   "median_seconds_per_answer": 1.4,
+   "task_set": "v1",
+   "finished_on": "2026-10-29",
+   "file": "results/v1/r02-ministral-3b-2512.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 46,
+     "fixed_pct": 80.7
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 19,
+     "fixed_pct": 48.7
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 25,
+     "fixed_pct": 69.4
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 49,
+     "fixed_pct": 77.8
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 3,
+     "fixed_pct": 11.1
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 0,
+     "fixed_pct": 0.0
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 21,
+     "fixed_pct": 58.3
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 27,
+     "fixed_pct": 69.2
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 26,
+     "fixed_pct": 72.2
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 34,
+     "fixed_pct": 63.0
+    }
+   }
+  },
+  {
+   "id": "r13",
+   "model": "Flint",
+   "model_id": "recursivesi/flint",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 24.2,
+   "quantization": "Q4_K_M",
+   "params": "40B",
+   "format": "gguf",
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 57.0,
+   "overcorrection_pct": 100.0,
+   "clean_changed_words_pct": 100.0,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 4.97,
+   "facts_pct": 96.3,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 1.58,
+   "unnatural_per_text": 3.65,
+   "invented_per_text": 0.15,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 141.6,
+   "task_set": "v1",
+   "finished_on": "2026-11-02",
+   "file": "results/v1/r13-recursivesi-flint.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 17,
+     "fixed_pct": 89.5
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 8,
+     "fixed_pct": 61.5
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 10,
+     "fixed_pct": 83.3
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 7,
+     "fixed_pct": 33.3
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 2,
+     "fixed_pct": 22.2
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 0,
+     "fixed_pct": 0.0
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 7,
+     "fixed_pct": 58.3
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 6,
+     "fixed_pct": 46.2
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 8,
+     "fixed_pct": 66.7
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 16,
+     "fixed_pct": 88.9
+    }
+   }
+  },
+  {
+   "id": "r25",
+   "model": "Ministral 14b (2512)",
+   "model_id": "ministral-14b-2512",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 56.1,
+   "overcorrection_pct": 77.8,
+   "clean_changed_words_pct": 22.2,
+   "clean_changed_format_pct": 55.6,
+   "extra_per_text": 1.22,
+   "facts_pct": 89.4,
+   "too_long_pct": 0.0,
+   "form_errors": 1,
+   "language_errors_per_100": 1.03,
+   "unnatural_per_text": 2.73,
+   "invented_per_text": 1.25,
+   "forbidden_per_text": 0.2,
+   "median_seconds_per_answer": 7.0,
+   "task_set": "v1",
+   "finished_on": "2026-10-30",
+   "file": "results/v1/r25-ministral-14b-2512.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 36,
+     "fixed_pct": 63.2
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 29,
+     "fixed_pct": 74.4
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 30,
+     "fixed_pct": 83.3
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 47,
+     "fixed_pct": 74.6
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 4,
+     "fixed_pct": 14.8
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 4,
+     "fixed_pct": 10.3
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 10,
+     "fixed_pct": 27.8
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 14,
+     "fixed_pct": 35.9
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 25,
+     "fixed_pct": 69.4
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 40,
+     "fixed_pct": 74.1
+    }
+   }
+  },
+  {
+   "id": "r03",
+   "model": "Ministral 8b (2512)",
+   "model_id": "ministral-8b-2512",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 51.4,
+   "overcorrection_pct": 100.0,
+   "clean_changed_words_pct": 100.0,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 3.41,
+   "facts_pct": 88.0,
+   "too_long_pct": 1.7,
+   "form_errors": 93,
+   "language_errors_per_100": 2.07,
+   "unnatural_per_text": 3.0,
+   "invented_per_text": 1.32,
+   "forbidden_per_text": 0.18,
+   "median_seconds_per_answer": 2.3,
+   "task_set": "v1",
+   "finished_on": "2026-10-29",
+   "file": "results/v1/r03-ministral-8b-2512.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 39,
+     "fixed_pct": 68.4
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 26,
+     "fixed_pct": 66.7
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 24,
+     "fixed_pct": 66.7
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 42,
+     "fixed_pct": 66.7
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 3,
+     "fixed_pct": 11.1
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 3,
+     "fixed_pct": 7.7
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 15,
+     "fixed_pct": 41.7
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 14,
+     "fixed_pct": 35.9
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 23,
+     "fixed_pct": 63.9
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 30,
+     "fixed_pct": 55.6
+    }
+   }
+  },
+  {
+   "id": "r19",
+   "model": "Codestral (2508)",
+   "model_id": "codestral-2508",
+   "provider": "mistral",
+   "provider_name": "Mistral",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 3,
+   "answers_good": 180,
+   "answers_expected": 180,
+   "fixed_pct": 50.7,
+   "overcorrection_pct": 38.9,
+   "clean_changed_words_pct": 22.2,
+   "clean_changed_format_pct": 16.7,
+   "extra_per_text": 0.82,
+   "facts_pct": 89.3,
+   "too_long_pct": 0.0,
+   "form_errors": 16,
+   "language_errors_per_100": 1.16,
+   "unnatural_per_text": 2.53,
+   "invented_per_text": 0.63,
+   "forbidden_per_text": 0.08,
+   "median_seconds_per_answer": 1.7,
+   "task_set": "v1",
+   "finished_on": "2026-10-29",
+   "file": "results/v1/r19-codestral-2508.json",
+   "per_category": {
+    "dt": {
+     "planted": 57,
+     "fixed": 48,
+     "fixed_pct": 84.2
+    },
+    "hun/hen/zij": {
+     "planted": 39,
+     "fixed": 18,
+     "fixed_pct": 46.2
+    },
+    "als/dan": {
+     "planted": 36,
+     "fixed": 14,
+     "fixed_pct": 38.9
+    },
+    "aaneen/los": {
+     "planted": 63,
+     "fixed": 42,
+     "fixed_pct": 66.7
+    },
+    "anglicisme": {
+     "planted": 27,
+     "fixed": 0,
+     "fixed_pct": 0.0
+    },
+    "uitdrukking": {
+     "planted": 39,
+     "fixed": 0,
+     "fixed_pct": 0.0
+    },
+    "congruentie": {
+     "planted": 36,
+     "fixed": 19,
+     "fixed_pct": 52.8
+    },
+    "voorzetsel": {
+     "planted": 39,
+     "fixed": 24,
+     "fixed_pct": 61.5
+    },
+    "spelling": {
+     "planted": 36,
+     "fixed": 18,
+     "fixed_pct": 50.0
+    },
+    "de/het-die/dat": {
+     "planted": 54,
+     "fixed": 33,
+     "fixed_pct": 61.1
+    }
+   }
+  },
+  {
+   "id": "r17",
+   "model": "Glm 4.7 Flash",
+   "model_id": "zai-org/glm-4.7-flash",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 31.8,
+   "quantization": "8bit",
+   "params": "30B",
+   "format": "mlx",
+   "tokens_per_second": 60.2,
+   "first_token_s": 0.4,
+   "load_s": null,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 40.8,
+   "overcorrection_pct": 0.0,
+   "clean_changed_words_pct": 0.0,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 0.47,
+   "facts_pct": 92.6,
+   "too_long_pct": 0.0,
+   "form_errors": 2,
+   "language_errors_per_100": 1.51,
+   "unnatural_per_text": 2.55,
+   "invented_per_text": 0.3,
+   "forbidden_per_text": 0.05,
+   "median_seconds_per_answer": 45.4,
+   "task_set": "v1",
+   "finished_on": "2026-11-04",
+   "file": "results/v1/r17-zai-org-glm-4-7-flash.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 11,
+     "fixed_pct": 57.9
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 5,
+     "fixed_pct": 38.5
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 5,
+     "fixed_pct": 41.7
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 13,
+     "fixed_pct": 61.9
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 0,
+     "fixed_pct": 0.0
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 0,
+     "fixed_pct": 0.0
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 8,
+     "fixed_pct": 66.7
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 2,
+     "fixed_pct": 15.4
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 4,
+     "fixed_pct": 33.3
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 10,
+     "fixed_pct": 55.6
+    }
+   }
+  }
+ ],
+ "categories": [
+  {
+   "category": "dt",
+   "models": 28,
+   "mean_fixed_pct": 89.1
+  },
+  {
+   "category": "hun/hen/zij",
+   "models": 28,
+   "mean_fixed_pct": 73.1
+  },
+  {
+   "category": "als/dan",
+   "models": 28,
+   "mean_fixed_pct": 88.2
+  },
+  {
+   "category": "aaneen/los",
+   "models": 28,
+   "mean_fixed_pct": 78.6
+  },
+  {
+   "category": "anglicisme",
+   "models": 28,
+   "mean_fixed_pct": 37.0
+  },
+  {
+   "category": "uitdrukking",
+   "models": 28,
+   "mean_fixed_pct": 40.7
+  },
+  {
+   "category": "congruentie",
+   "models": 28,
+   "mean_fixed_pct": 84.1
+  },
+  {
+   "category": "voorzetsel",
+   "models": 28,
+   "mean_fixed_pct": 66.8
+  },
+  {
+   "category": "spelling",
+   "models": 28,
+   "mean_fixed_pct": 67.0
+  },
+  {
+   "category": "de/het-die/dat",
+   "models": 28,
+   "mean_fixed_pct": 90.7
+  }
+ ]
+}

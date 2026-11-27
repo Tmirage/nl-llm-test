@@ -1,0 +1,1208 @@
+[
+  {
+    "id": "F01",
+    "soort": "klantmail",
+    "niveau": "makkelijk",
+    "tekst_met_fouten": "Beste mevrouw Kortenbach,\n\nHartelijk dank voor uw boeking van de rondreis door Portugal van 12 tot en met 23 mei. In de bijlage vind u de bevestiging en de factuur. Het totaalbedrag van 2.890 euro mag in twee termijnen worden voldaan: de aanbetaling van 750 euro binnen veertien dagen en het restant uiterlijk zes weken voor vertrek.\n\nUw reis documenten ontvangt u ongeveer tien dagen voor vertrek per e-mail. Daarin staan de vouchers voor de hotels, de huurauto en de excursie naar de Douro-vallei. Het vlucht naar Lissabon vertrekt op 12 mei om 09.40 uur vanaf Schiphol; wij adviseren u om uiterlijk twee uur van tevoren aanwezig te zijn.\n\nUw reisgenoten, de familie Dijkhuizen, hebben dezelfde reis geboekt. Hun hebben aangegeven dat zij graag naast u willen zitten in het vliegtuig. Wij hebben dit doorgegeven aan de luchtvaartmaatschappij, maar kunnen het helaas niet garanderen.\n\nHeeft u nog vragen? Dan hoor ik het graag.\n\nMet vriendelijke groet,\nSanne Verbeek\nReisbureau De Wereldwijzer",
+    "tekst_correct": "Beste mevrouw Kortenbach,\n\nHartelijk dank voor uw boeking van de rondreis door Portugal van 12 tot en met 23 mei. In de bijlage vindt u de bevestiging en de factuur. Het totaalbedrag van 2.890 euro mag in twee termijnen worden voldaan: de aanbetaling van 750 euro binnen veertien dagen en het restant uiterlijk zes weken voor vertrek.\n\nUw reisdocumenten ontvangt u ongeveer tien dagen voor vertrek per e-mail. Daarin staan de vouchers voor de hotels, de huurauto en de excursie naar de Douro-vallei. De vlucht naar Lissabon vertrekt op 12 mei om 09.40 uur vanaf Schiphol; wij adviseren u om uiterlijk twee uur van tevoren aanwezig te zijn.\n\nUw reisgenoten, de familie Dijkhuizen, hebben dezelfde reis geboekt. Zij hebben aangegeven dat zij graag naast u willen zitten in het vliegtuig. Wij hebben dit doorgegeven aan de luchtvaartmaatschappij, maar kunnen het helaas niet garanderen.\n\nHeeft u nog vragen? Dan hoor ik het graag.\n\nMet vriendelijke groet,\nSanne Verbeek\nReisbureau De Wereldwijzer",
+    "fouten": [
+      {
+        "fout": "vind u de bevestiging",
+        "correctie": "vindt u de bevestiging",
+        "categorie": "dt",
+        "toelichting": "Tegenwoordige tijd, onderwerp 'u' (tweede persoon): stam + t, dus 'vindt'."
+      },
+      {
+        "fout": "Uw reis documenten ontvangt",
+        "correctie": "Uw reisdocumenten ontvangt",
+        "categorie": "aaneen/los",
+        "toelichting": "Samenstellingen worden in het Nederlands aaneengeschreven; 'reis documenten' is de zogenoemde Engelse ziekte."
+      },
+      {
+        "fout": "Het vlucht naar Lissabon",
+        "correctie": "De vlucht naar Lissabon",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Vlucht' is een de-woord."
+      },
+      {
+        "fout": "Hun hebben aangegeven",
+        "correctie": "Zij hebben aangegeven",
+        "categorie": "hun/hen/zij",
+        "toelichting": "'Hun' kan nooit onderwerp van een zin zijn; als onderwerp is alleen 'zij' (of 'ze') juist."
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "soort": "reisbeschrijving",
+    "niveau": "middel",
+    "tekst_met_fouten": "Costa Rica is een land dat verrast met zijn afwisseling. In twaalf dagen reist u van de vulkanen in het noorden naar de stranden aan de Pacifische kust. De reis begint in San José, waar u uw huurauto ophaalt op het vliegveld. Vanaf daar rijdt u naar La Fortuna, aan de voet van de Arenal-vulkaan. Hier verblijft u drie nachten in een lodge midden in het regenwoud. De kamers komen met een eigen balkon, zodat u 's ochtends de toekans kunt horen.\n\nVia de nevelwouden van Monteverde reist u verder naar Manuel Antonio, een van de kleinste natuur parken van het land, maar net zo indrukwekkend dan de grote parken. Het gebied die hier beschermd wordt, herbergt luiaards, kapucijnapen en honderden vogelsoorten. De laatste dagen brengt u door aan het strand van Sámara, waar het leven langzaam gaat en de zon rond zes uur in zee zakt.\n\nDeze reis is inclusief huurauto, alle overnachtingen met ontbijt en een uitgebreid reisboek.",
+    "tekst_correct": "Costa Rica is een land dat verrast met zijn afwisseling. In twaalf dagen reist u van de vulkanen in het noorden naar de stranden aan de Pacifische kust. De reis begint in San José, waar u uw huurauto ophaalt op het vliegveld. Vanaf daar rijdt u naar La Fortuna, aan de voet van de Arenal-vulkaan. Hier verblijft u drie nachten in een lodge midden in het regenwoud. De kamers hebben een eigen balkon, zodat u 's ochtends de toekans kunt horen.\n\nVia de nevelwouden van Monteverde reist u verder naar Manuel Antonio, een van de kleinste natuurparken van het land, maar net zo indrukwekkend als de grote parken. Het gebied dat hier beschermd wordt, herbergt luiaards, kapucijnapen en honderden vogelsoorten. De laatste dagen brengt u door aan het strand van Sámara, waar het leven langzaam gaat en de zon rond zes uur in zee zakt.\n\nDeze reis is inclusief huurauto, alle overnachtingen met ontbijt en een uitgebreid reisboek.",
+    "fouten": [
+      {
+        "fout": "De kamers komen met een eigen balkon",
+        "correctie": "De kamers hebben een eigen balkon",
+        "categorie": "anglicisme",
+        "toelichting": "'Komen met' in de betekenis 'voorzien zijn van' is een letterlijke vertaling van het Engelse 'come with'."
+      },
+      {
+        "fout": "kleinste natuur parken van",
+        "correctie": "kleinste natuurparken van",
+        "categorie": "aaneen/los",
+        "toelichting": "Samenstelling: 'natuurparken' is één woord."
+      },
+      {
+        "fout": "indrukwekkend dan de grote",
+        "correctie": "indrukwekkend als de grote",
+        "categorie": "als/dan",
+        "toelichting": "Na 'net zo' (gelijkheid) volgt 'als', niet 'dan'; 'dan' hoort alleen bij een vergrotende trap."
+      },
+      {
+        "fout": "Het gebied die hier",
+        "correctie": "Het gebied dat hier",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Gebied' is een het-woord, dus het betrekkelijk voornaamwoord is 'dat'."
+      }
+    ]
+  },
+  {
+    "id": "F03",
+    "soort": "dagprogramma",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Dag 5 – Hoi An en omgeving\n\n07.30 uur Ontbijt in het hotel.\n08.30 uur Vertrek per fiets naar het dorpje Tra Que, bekend om zijn kruidentuinen. Onderweg stopt u bij een waterbuffelboerderij, waar u kunt deelnemen in het dagelijkse werk op het land. De kosten voor de entreetickets bedraagt 6 euro per persoon (ter plaatse te voldoen).\n12.00 uur Lunch bij een lokale familie, inclusief een korte kookles.\n14.00 uur Terug naar Hoi An. De middag is vrij. Houdt er rekening mee dat de oude binnenstad tussen 15.00 en 21.00 uur autovrij is; taxi's zetten u af aan de rand van het centrum.\n17.30 uur Verzamelen bij de Japanse brug voor een wandeling langs de rivier. Neem tenminste twee flessen water mee, want de luchtvochtigheid is hoog.\n19.00 uur Diner op eigen gelegenheid. Uw gids geeft u graag een paar tips.\n\nVandaag fietst u ongeveer twaalf kilometer over vlakke wegen.",
+    "tekst_correct": "Dag 5 – Hoi An en omgeving\n\n07.30 uur Ontbijt in het hotel.\n08.30 uur Vertrek per fiets naar het dorpje Tra Que, bekend om zijn kruidentuinen. Onderweg stopt u bij een waterbuffelboerderij, waar u kunt deelnemen aan het dagelijkse werk op het land. De kosten voor de entreetickets bedragen 6 euro per persoon (ter plaatse te voldoen).\n12.00 uur Lunch bij een lokale familie, inclusief een korte kookles.\n14.00 uur Terug naar Hoi An. De middag is vrij. Houd er rekening mee dat de oude binnenstad tussen 15.00 en 21.00 uur autovrij is; taxi's zetten u af aan de rand van het centrum.\n17.30 uur Verzamelen bij de Japanse brug voor een wandeling langs de rivier. Neem ten minste twee flessen water mee, want de luchtvochtigheid is hoog.\n19.00 uur Diner op eigen gelegenheid. Uw gids geeft u graag een paar tips.\n\nVandaag fietst u ongeveer twaalf kilometer over vlakke wegen.",
+    "fouten": [
+      {
+        "fout": "kunt deelnemen in het dagelijkse",
+        "correctie": "kunt deelnemen aan het dagelijkse",
+        "categorie": "voorzetsel",
+        "toelichting": "Het vaste voorzetsel is 'deelnemen aan'; 'deelnemen in' bestaat alleen in de financiële betekenis (kapitaal inbrengen)."
+      },
+      {
+        "fout": "entreetickets bedraagt 6 euro",
+        "correctie": "entreetickets bedragen 6 euro",
+        "categorie": "congruentie",
+        "toelichting": "Het onderwerp is 'de kosten' (meervoud), niet 'de entreetickets' of '6 euro'; de persoonsvorm moet dus meervoud zijn."
+      },
+      {
+        "fout": "Houdt er rekening mee",
+        "correctie": "Houd er rekening mee",
+        "categorie": "dt",
+        "toelichting": "Gebiedende wijs is de ik-vorm zonder -t, ook als meerdere mensen worden aangesproken."
+      },
+      {
+        "fout": "Neem tenminste twee flessen",
+        "correctie": "Neem ten minste twee flessen",
+        "categorie": "aaneen/los",
+        "toelichting": "In de betekenis 'minstens' is het 'ten minste' (los); 'tenminste' (aaneen) betekent 'althans'."
+      }
+    ]
+  },
+  {
+    "id": "F04",
+    "soort": "interne notitie",
+    "niveau": "middel",
+    "tekst_met_fouten": "Notitie voor het salesteam – 3 maart\n\nVanochtend heb ik de boekingen voor het paasweekend gechecked. We hebben nu 41 reizigers op de Toscane-busreis van 2 april, terwijl de bus 44 plaatsen heeft. Dat betekent dat we nog drie stoelen kunnen verkopen, maar niet meer: bij een volle bus klagen mensen al snel dat er teveel bagage in het gangpad staat.\n\nTwee klanten, de heer en mevrouw Lindeboom, hebben nog niet betaald. Ik heb gisteren een herinnering aan hun gestuurd, maar nog geen reactie gehad. Als er vrijdag nog niets binnen is, bel ik ze.\n\nVerder: de chauffeur van Busonderneming Van Rooij heeft laten weten dat hij op de heenreis een extra stop wil maken bij Luzern. Dit gebeurd op verzoek van de reisleiding, omdat de laatste keer de pauze bij Basel te krap was. De aankomsttijd in Florence verschuift daardoor naar 19.30 uur. Ik pas het dagprogramma vandaag nog aan en zet de nieuwe versie in de map.\n\nMarloes",
+    "tekst_correct": "Notitie voor het salesteam – 3 maart\n\nVanochtend heb ik de boekingen voor het paasweekend gecheckt. We hebben nu 41 reizigers op de Toscane-busreis van 2 april, terwijl de bus 44 plaatsen heeft. Dat betekent dat we nog drie stoelen kunnen verkopen, maar niet meer: bij een volle bus klagen mensen al snel dat er te veel bagage in het gangpad staat.\n\nTwee klanten, de heer en mevrouw Lindeboom, hebben nog niet betaald. Ik heb gisteren een herinnering aan hen gestuurd, maar nog geen reactie gehad. Als er vrijdag nog niets binnen is, bel ik ze.\n\nVerder: de chauffeur van Busonderneming Van Rooij heeft laten weten dat hij op de heenreis een extra stop wil maken bij Luzern. Dit gebeurt op verzoek van de reisleiding, omdat de laatste keer de pauze bij Basel te krap was. De aankomsttijd in Florence verschuift daardoor naar 19.30 uur. Ik pas het dagprogramma vandaag nog aan en zet de nieuwe versie in de map.\n\nMarloes",
+    "fouten": [
+      {
+        "fout": "paasweekend gechecked",
+        "correctie": "paasweekend gecheckt",
+        "categorie": "spelling",
+        "toelichting": "Engelse werkwoorden worden volgens de Nederlandse regels vervoegd: checken – checkte – gecheckt ('t kofschip)."
+      },
+      {
+        "fout": "er teveel bagage",
+        "correctie": "er te veel bagage",
+        "categorie": "aaneen/los",
+        "toelichting": "'Te veel' wordt los geschreven; 'teveel' bestaat alleen als zelfstandig naamwoord (het teveel)."
+      },
+      {
+        "fout": "herinnering aan hun gestuurd",
+        "correctie": "herinnering aan hen gestuurd",
+        "categorie": "hun/hen/zij",
+        "toelichting": "Na een voorzetsel ('aan') is altijd 'hen' juist, nooit 'hun'."
+      },
+      {
+        "fout": "Dit gebeurd op verzoek",
+        "correctie": "Dit gebeurt op verzoek",
+        "categorie": "dt",
+        "toelichting": "Tegenwoordige tijd, derde persoon enkelvoud: stam 'gebeur' + t. 'Gebeurd' is het voltooid deelwoord."
+      }
+    ]
+  },
+  {
+    "id": "F05",
+    "soort": "nieuwsbriefstukje",
+    "niveau": "middel",
+    "tekst_met_fouten": "Japan in herfstkleuren\n\nWie Japan alleen kent van de kersenbloesem in april, mist de helft van het verhaal. In november kleuren de esdoorns rond Kyoto dieprood en oranje, en de tempeltuinen zijn dan minstens zo mooi als in het voorjaar. Bovendien is het rustiger: de zomerdrukte is voorbij en de grote groepen blijven weg.\n\nOnze nieuwe rondreis Japan Klassiek brengt u in veertien dagen van Tokio via Hakone en Kyoto naar Hiroshima. U reist met de shinkansen, overnacht twee keer in een traditionele ryokan en krijgt in Kyoto een privégids die u langs de mooiste tuinen leidt. Omdat we ervan uitgaan dat u ook graag zelf op pad gaat, hebben we bewust vrije dagdelen in het programma gehouden.\n\nDe reis vertrekt op 4, 11 en 18 november en kost 4.650 euro per persoon op basis van twee personen. Wilt u liever eerder of later vertrekken? Dan stellen we het programma graag voor u bij.\n\nBekijk de reis op onze website of bel met Thomas: hij heeft de reis vorig jaar zelf gemaakt.",
+    "tekst_correct": "Japan in herfstkleuren\n\nWie Japan alleen kent van de kersenbloesem in april, mist de helft van het verhaal. In november kleuren de esdoorns rond Kyoto dieprood en oranje, en de tempeltuinen zijn dan minstens zo mooi als in het voorjaar. Bovendien is het rustiger: de zomerdrukte is voorbij en de grote groepen blijven weg.\n\nOnze nieuwe rondreis Japan Klassiek brengt u in veertien dagen van Tokio via Hakone en Kyoto naar Hiroshima. U reist met de shinkansen, overnacht twee keer in een traditionele ryokan en krijgt in Kyoto een privégids die u langs de mooiste tuinen leidt. Omdat we ervan uitgaan dat u ook graag zelf op pad gaat, hebben we bewust vrije dagdelen in het programma gehouden.\n\nDe reis vertrekt op 4, 11 en 18 november en kost 4.650 euro per persoon op basis van twee personen. Wilt u liever eerder of later vertrekken? Dan stellen we het programma graag voor u bij.\n\nBekijk de reis op onze website of bel met Thomas: hij heeft de reis vorig jaar zelf gemaakt.",
+    "fouten": []
+  },
+  {
+    "id": "F06",
+    "soort": "bericht aan reizigers",
+    "niveau": "makkelijk",
+    "tekst_met_fouten": "Beste reizigers,\n\nEen kort bericht over morgen, dag 3 van onze reis door Marokko. We vertrekken om 08.00 uur vanuit het hotel naar de Todra-kloof. Zet uw koffer vóór 07.30 uur buiten de kamer, dan laadt de chauffeur alles in het bus. Later als 08.00 uur vertrekken kunnen we niet, omdat we in de middag nog door de Dadès-vallei rijden en voor het donker in Ouarzazate willen zijn.\n\nVoor de lunch stoppen we bij een klein restaurant in Tinghir. Wie liever zelf iets meeneemt: in het hotel kunt u vanavond een lunchpakket bestellen voor 8 euro. Ik heb dit al geregelt voor de drie mensen die het vanmiddag hebben gevraagd.\n\nBij aankomst in Ouarzazate word u opgehaald door een medewerker van het hotel, die u naar de kamers brengt. Het diner is om 19.30 uur.\n\nNeem morgen een vest mee, want in de kloof is het 's ochtends fris. Tot morgen!\n\nHassan, uw reisleider",
+    "tekst_correct": "Beste reizigers,\n\nEen kort bericht over morgen, dag 3 van onze reis door Marokko. We vertrekken om 08.00 uur vanuit het hotel naar de Todra-kloof. Zet uw koffer vóór 07.30 uur buiten de kamer, dan laadt de chauffeur alles in de bus. Later dan 08.00 uur vertrekken kunnen we niet, omdat we in de middag nog door de Dadès-vallei rijden en voor het donker in Ouarzazate willen zijn.\n\nVoor de lunch stoppen we bij een klein restaurant in Tinghir. Wie liever zelf iets meeneemt: in het hotel kunt u vanavond een lunchpakket bestellen voor 8 euro. Ik heb dit al geregeld voor de drie mensen die het vanmiddag hebben gevraagd.\n\nBij aankomst in Ouarzazate wordt u opgehaald door een medewerker van het hotel, die u naar de kamers brengt. Het diner is om 19.30 uur.\n\nNeem morgen een vest mee, want in de kloof is het 's ochtends fris. Tot morgen!\n\nHassan, uw reisleider",
+    "fouten": [
+      {
+        "fout": "alles in het bus",
+        "correctie": "alles in de bus",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Bus' is een de-woord."
+      },
+      {
+        "fout": "Later als 08.00 uur",
+        "correctie": "Later dan 08.00 uur",
+        "categorie": "als/dan",
+        "toelichting": "Na een vergrotende trap ('later') volgt 'dan', niet 'als'."
+      },
+      {
+        "fout": "al geregelt voor",
+        "correctie": "al geregeld voor",
+        "categorie": "dt",
+        "toelichting": "Voltooid deelwoord van 'regelen': de stam eindigt op -l, dus 'geregeld' met d ('t kofschip)."
+      },
+      {
+        "fout": "Ouarzazate word u opgehaald",
+        "correctie": "Ouarzazate wordt u opgehaald",
+        "categorie": "dt",
+        "toelichting": "Tegenwoordige tijd met onderwerp 'u': stam + t, dus 'wordt'."
+      }
+    ]
+  },
+  {
+    "id": "F07",
+    "soort": "klantmail",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Beste heer Ravesteijn,\n\nDank voor uw bericht over het hotel in Zanzibar. U vroeg of Kiwengwa Beach Lodge inderdaad direct aan zee ligt. Dat klopt: de lodge is gelokaliseerd aan het strand van Kiwengwa, aan de oostkust van het eiland. Houd er wel rekening mee dat het verschil tussen eb en vloed hier groot is; bij laag water loopt u enkele honderden meters over het rif voordat u kunt zwemmen.\n\nDe prijs van de excursies zijn niet in de reissom inbegrepen. De lodge organiseert zelf een tocht naar Stone Town en een snorkeltrip naar Mnemba, beide rond de 60 dollar per persoon. De lodge is verantwoordelijk over de kwaliteit en veiligheid van deze uitstapjes, niet ons bureau; wij raden u daarom aan vooraf naar de verzekering te vragen.\n\nU gaf aan dat u de beslissing over de verlenging in Kaapstad nog even op de lange bank wilt schuiven. Dat is geen probleem, maar de tarieven voor de binnenlandse vlucht lopen in september snel op. Laat u het mij uiterlijk eind deze maand weten?\n\nMet vriendelijke groet,\nJoris Teunissen\nReisbureau De Wereldwijzer",
+    "tekst_correct": "Beste heer Ravesteijn,\n\nDank voor uw bericht over het hotel in Zanzibar. U vroeg of Kiwengwa Beach Lodge inderdaad direct aan zee ligt. Dat klopt: de lodge ligt aan het strand van Kiwengwa, aan de oostkust van het eiland. Houd er wel rekening mee dat het verschil tussen eb en vloed hier groot is; bij laag water loopt u enkele honderden meters over het rif voordat u kunt zwemmen.\n\nDe prijs van de excursies is niet in de reissom inbegrepen. De lodge organiseert zelf een tocht naar Stone Town en een snorkeltrip naar Mnemba, beide rond de 60 dollar per persoon. De lodge is verantwoordelijk voor de kwaliteit en veiligheid van deze uitstapjes, niet ons bureau; wij raden u daarom aan vooraf naar de verzekering te vragen.\n\nU gaf aan dat u de beslissing over de verlenging in Kaapstad nog even op de lange baan wilt schuiven. Dat is geen probleem, maar de tarieven voor de binnenlandse vlucht lopen in september snel op. Laat u het mij uiterlijk eind deze maand weten?\n\nMet vriendelijke groet,\nJoris Teunissen\nReisbureau De Wereldwijzer",
+    "fouten": [
+      {
+        "fout": "de lodge is gelokaliseerd aan",
+        "correctie": "de lodge ligt aan",
+        "categorie": "anglicisme",
+        "toelichting": "'Lokaliseren' betekent in het Nederlands 'de plaats bepalen van'; 'gelokaliseerd' voor 'gelegen' is een vertaling van het Engelse 'located'."
+      },
+      {
+        "fout": "excursies zijn niet in",
+        "correctie": "excursies is niet in",
+        "categorie": "congruentie",
+        "toelichting": "Het onderwerp is 'de prijs' (enkelvoud); 'van de excursies' is een bepaling, dus de persoonsvorm is 'is'."
+      },
+      {
+        "fout": "verantwoordelijk over de kwaliteit",
+        "correctie": "verantwoordelijk voor de kwaliteit",
+        "categorie": "voorzetsel",
+        "toelichting": "Het vaste voorzetsel is 'verantwoordelijk voor'."
+      },
+      {
+        "fout": "op de lange bank",
+        "correctie": "op de lange baan",
+        "categorie": "uitdrukking",
+        "toelichting": "De uitdrukking is 'iets op de lange baan schuiven'; 'lange bank' is een verbastering."
+      }
+    ]
+  },
+  {
+    "id": "F08",
+    "soort": "reisbeschrijving",
+    "niveau": "middel",
+    "tekst_met_fouten": "Sri Lanka compleet – 16 dagen\n\nDeze rondreis laat u in ruim twee weken de hoogtepunten van Sri Lanka zien, van de oude koningssteden in het noorden tot de stranden in het zuiden. Na aankomst op de lucht haven van Colombo brengt uw chauffeur u naar Negombo, waar u bijkomt van de vlucht in een rustig hotel aan het strand.\n\nDe volgende dagen staan in het teken van cultuur: de rotsvesting Sigiriya, de grottempels van Dambulla en de Tempel van de Tand in Kandy. Daarna gaat het met de trein omhoog naar de theevelden rond Ella, een rit die door veel reizigers als het mooiste stuk van de reis wordt genoemd. De hotel kamers in de heuvels zijn eenvoudig maar schoon, en het uitzicht maakt veel goed.\n\nVia het nationale park Yala, waar u met wat geluk een luipaard ziet, reist u naar de zuidkust. Het eiland die u vanaf Mirissa per boot kunt bezoeken, is een broedplaats voor zeeschildpadden. De laatste nachten verblijft u in een kleinschalige accomodatie bij Galle.\n\nInclusief: alle overnachtingen met ontbijt, privéchauffeur met auto, treinreis en entreegelden.",
+    "tekst_correct": "Sri Lanka compleet – 16 dagen\n\nDeze rondreis laat u in ruim twee weken de hoogtepunten van Sri Lanka zien, van de oude koningssteden in het noorden tot de stranden in het zuiden. Na aankomst op de luchthaven van Colombo brengt uw chauffeur u naar Negombo, waar u bijkomt van de vlucht in een rustig hotel aan het strand.\n\nDe volgende dagen staan in het teken van cultuur: de rotsvesting Sigiriya, de grottempels van Dambulla en de Tempel van de Tand in Kandy. Daarna gaat het met de trein omhoog naar de theevelden rond Ella, een rit die door veel reizigers als het mooiste stuk van de reis wordt genoemd. De hotelkamers in de heuvels zijn eenvoudig maar schoon, en het uitzicht maakt veel goed.\n\nVia het nationale park Yala, waar u met wat geluk een luipaard ziet, reist u naar de zuidkust. Het eiland dat u vanaf Mirissa per boot kunt bezoeken, is een broedplaats voor zeeschildpadden. De laatste nachten verblijft u in een kleinschalige accommodatie bij Galle.\n\nInclusief: alle overnachtingen met ontbijt, privéchauffeur met auto, treinreis en entreegelden.",
+    "fouten": [
+      {
+        "fout": "de lucht haven van Colombo",
+        "correctie": "de luchthaven van Colombo",
+        "categorie": "aaneen/los",
+        "toelichting": "Samenstelling: 'luchthaven' is één woord."
+      },
+      {
+        "fout": "De hotel kamers in de heuvels",
+        "correctie": "De hotelkamers in de heuvels",
+        "categorie": "aaneen/los",
+        "toelichting": "Samenstelling: 'hotelkamers' is één woord."
+      },
+      {
+        "fout": "Het eiland die u",
+        "correctie": "Het eiland dat u",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Eiland' is een het-woord, dus het betrekkelijk voornaamwoord is 'dat'."
+      },
+      {
+        "fout": "kleinschalige accomodatie",
+        "correctie": "kleinschalige accommodatie",
+        "categorie": "spelling",
+        "toelichting": "Volgens de Woordenlijst is het 'accommodatie', met dubbele c én dubbele m."
+      }
+    ]
+  },
+  {
+    "id": "F09",
+    "soort": "interne notitie",
+    "niveau": "makkelijk",
+    "tekst_met_fouten": "Memo – overdracht dossier Groenewegen\n\nIk ben vanaf maandag twee weken vrij. Hieronder de stand van zaken voor de familie Groenewegen (Indonesië, vertrek 15 juli, 4 personen).\n\n- De vluchten zijn geboekt en betaald. De e-tickets staan in het dossier.\n- Het hotel op Bali is bevestigd, het hotel op Lombok nog niet. Ik heb de aanvraag op 2 juni verstuurd; Dewi van ons kantoor in Denpasar beantwoord dit meestal binnen drie werkdagen.\n- Hun willen graag een extra nacht in Ubud, omdat ze de rijstterrassen niet willen missen. Dat betekent dat de transfer naar Lombok een dag opschuift. Ik heb de klant gezegd dat dit waarschijnlijk meer als 150 euro extra kost, maar het exacte bedrag moet nog komen.\n- De visum voor Indonesië regelen ze zelf bij aankomst; het kost 35 dollar per persoon.\n- De reissom is nog niet volledig betaald; de tweede termijn vervalt op 20 juni.\n\nBel gerust als er iets onduidelijk is.\n\nKim",
+    "tekst_correct": "Memo – overdracht dossier Groenewegen\n\nIk ben vanaf maandag twee weken vrij. Hieronder de stand van zaken voor de familie Groenewegen (Indonesië, vertrek 15 juli, 4 personen).\n\n- De vluchten zijn geboekt en betaald. De e-tickets staan in het dossier.\n- Het hotel op Bali is bevestigd, het hotel op Lombok nog niet. Ik heb de aanvraag op 2 juni verstuurd; Dewi van ons kantoor in Denpasar beantwoordt dit meestal binnen drie werkdagen.\n- Zij willen graag een extra nacht in Ubud, omdat ze de rijstterrassen niet willen missen. Dat betekent dat de transfer naar Lombok een dag opschuift. Ik heb de klant gezegd dat dit waarschijnlijk meer dan 150 euro extra kost, maar het exacte bedrag moet nog komen.\n- Het visum voor Indonesië regelen ze zelf bij aankomst; het kost 35 dollar per persoon.\n- De reissom is nog niet volledig betaald; de tweede termijn vervalt op 20 juni.\n\nBel gerust als er iets onduidelijk is.\n\nKim",
+    "fouten": [
+      {
+        "fout": "Denpasar beantwoord dit",
+        "correctie": "Denpasar beantwoordt dit",
+        "categorie": "dt",
+        "toelichting": "Tegenwoordige tijd, derde persoon enkelvoud ('Dewi'): stam + t."
+      },
+      {
+        "fout": "Hun willen graag",
+        "correctie": "Zij willen graag",
+        "categorie": "hun/hen/zij",
+        "toelichting": "'Hun' kan geen onderwerp zijn; als onderwerp is 'zij' juist."
+      },
+      {
+        "fout": "meer als 150 euro",
+        "correctie": "meer dan 150 euro",
+        "categorie": "als/dan",
+        "toelichting": "Na een vergrotende trap ('meer') volgt 'dan'."
+      },
+      {
+        "fout": "De visum voor Indonesië",
+        "correctie": "Het visum voor Indonesië",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Visum' is een het-woord."
+      }
+    ]
+  },
+  {
+    "id": "F10",
+    "soort": "dagprogramma",
+    "niveau": "middel",
+    "tekst_met_fouten": "Dag 9 – Kaapstad: Robbeneiland en de Waterfront\n\n08.15 uur Uw gids haalt u op bij het hotel. Het dagprogramma is gisteren nog geupdate omdat de veerboot van 09.00 uur is vervallen; u vaart nu met de boot van 10.00 uur.\n09.30 uur Inchecken bij de Nelson Mandela Gateway. Neem uw paspoort mee, dat wordt bij de ingang gecontroleerd.\n10.00 uur Overtocht naar Robbeneiland. De boottocht neemt ongeveer dertig minuten; bij harde wind kan het schommelen.\n10.45 uur Rondleiding over het eiland door een voormalige gevangene, inclusief een bezoek aan de cel van Mandela.\n13.30 uur Terug reis naar de Waterfront. Lunch op eigen gelegenheid; het gebied heeft tientallen restaurants.\n15.30 uur Bezoek aan de Zeitz MOCAA, de museum voor hedendaagse Afrikaanse kunst in een verbouwde graansilo.\n17.30 uur Einde van het programma. Wie wil, kan nog de zonsondergang bekijken vanaf Signal Hill; uw gids regelt desgewenst een taxi.\n\nAvond vrij. Morgen vertrekt u om 09.00 uur naar de Kaap de Goede Hoop.",
+    "tekst_correct": "Dag 9 – Kaapstad: Robbeneiland en de Waterfront\n\n08.15 uur Uw gids haalt u op bij het hotel. Het dagprogramma is gisteren nog geüpdatet omdat de veerboot van 09.00 uur is vervallen; u vaart nu met de boot van 10.00 uur.\n09.30 uur Inchecken bij de Nelson Mandela Gateway. Neem uw paspoort mee, dat wordt bij de ingang gecontroleerd.\n10.00 uur Overtocht naar Robbeneiland. De boottocht duurt ongeveer dertig minuten; bij harde wind kan het schommelen.\n10.45 uur Rondleiding over het eiland door een voormalige gevangene, inclusief een bezoek aan de cel van Mandela.\n13.30 uur Terugreis naar de Waterfront. Lunch op eigen gelegenheid; het gebied heeft tientallen restaurants.\n15.30 uur Bezoek aan de Zeitz MOCAA, het museum voor hedendaagse Afrikaanse kunst in een verbouwde graansilo.\n17.30 uur Einde van het programma. Wie wil, kan nog de zonsondergang bekijken vanaf Signal Hill; uw gids regelt desgewenst een taxi.\n\nAvond vrij. Morgen vertrekt u om 09.00 uur naar de Kaap de Goede Hoop.",
+    "fouten": [
+      {
+        "fout": "nog geupdate omdat",
+        "correctie": "nog geüpdatet omdat",
+        "categorie": "spelling",
+        "toelichting": "Volgens de Woordenlijst is het 'geüpdatet': trema op de u en de uitgang -t volgens 't kofschip."
+      },
+      {
+        "fout": "De boottocht neemt ongeveer",
+        "correctie": "De boottocht duurt ongeveer",
+        "categorie": "anglicisme",
+        "toelichting": "'Neemt dertig minuten' is een vertaling van 'takes thirty minutes'; in het Nederlands 'duurt' (of 'neemt ... in beslag')."
+      },
+      {
+        "fout": "Terug reis naar de Waterfront",
+        "correctie": "Terugreis naar de Waterfront",
+        "categorie": "aaneen/los",
+        "toelichting": "Samenstelling: 'terugreis' is één woord."
+      },
+      {
+        "fout": "de museum voor hedendaagse",
+        "correctie": "het museum voor hedendaagse",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Museum' is een het-woord."
+      }
+    ]
+  },
+  {
+    "id": "F11",
+    "soort": "nieuwsbriefstukje",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Noorwegen blijft populair\n\nHet aantal boekingen voor Noorwegen stijgen dit jaar opnieuw, vooral voor reizen in juni en september. Dat verbaast ons niet: de fjorden zijn in de vroege zomer op hun mooist, en in september zijn de campings en hutten rustiger terwijl het weer vaak nog stabiel is.\n\nOm iedereen een goede plek te bieden, werken onze collega's in Bergen met man en muis aan nieuwe routes. Nieuw dit seizoen is de tiendaagse autoreis langs de Lofoten, waarbij u bewust langzaam reist: geen enkele etappe is langer dan drie uur rijden. We hebben extra aandacht besteed op de keuze van de hutten, zodat u elke avond uitzicht heeft op zee of op de bergen.\n\nHoud er rekening mee dat Noorwegen duurder is dan de meeste bestemmingen in Europa. Een eenvoudig diner is al snel twee keer zo duur dan in Nederland. Wie zelf kookt, bespaart aanzienlijk; alle hutten op deze route hebben een keuken.\n\nMeer weten? Vraag onze Noorwegen-specialist Ellen naar het volledige programma.",
+    "tekst_correct": "Noorwegen blijft populair\n\nHet aantal boekingen voor Noorwegen stijgt dit jaar opnieuw, vooral voor reizen in juni en september. Dat verbaast ons niet: de fjorden zijn in de vroege zomer op hun mooist, en in september zijn de campings en hutten rustiger terwijl het weer vaak nog stabiel is.\n\nOm iedereen een goede plek te bieden, werken onze collega's in Bergen met man en macht aan nieuwe routes. Nieuw dit seizoen is de tiendaagse autoreis langs de Lofoten, waarbij u bewust langzaam reist: geen enkele etappe is langer dan drie uur rijden. We hebben extra aandacht besteed aan de keuze van de hutten, zodat u elke avond uitzicht heeft op zee of op de bergen.\n\nHoud er rekening mee dat Noorwegen duurder is dan de meeste bestemmingen in Europa. Een eenvoudig diner is al snel twee keer zo duur als in Nederland. Wie zelf kookt, bespaart aanzienlijk; alle hutten op deze route hebben een keuken.\n\nMeer weten? Vraag onze Noorwegen-specialist Ellen naar het volledige programma.",
+    "fouten": [
+      {
+        "fout": "Noorwegen stijgen dit jaar",
+        "correctie": "Noorwegen stijgt dit jaar",
+        "categorie": "congruentie",
+        "toelichting": "Het onderwerp is 'het aantal' (enkelvoud); 'boekingen' is een bepaling bij 'aantal'."
+      },
+      {
+        "fout": "met man en muis aan",
+        "correctie": "met man en macht aan",
+        "categorie": "uitdrukking",
+        "toelichting": "Contaminatie: 'met man en macht werken' bestaat, 'met man en muis' hoort bij 'vergaan'."
+      },
+      {
+        "fout": "aandacht besteed op de keuze",
+        "correctie": "aandacht besteed aan de keuze",
+        "categorie": "voorzetsel",
+        "toelichting": "Het vaste voorzetsel is 'aandacht besteden aan'."
+      },
+      {
+        "fout": "zo duur dan in Nederland",
+        "correctie": "zo duur als in Nederland",
+        "categorie": "als/dan",
+        "toelichting": "Na 'twee keer zo' (gelijkheid/verhouding) volgt 'als', niet 'dan'."
+      }
+    ]
+  },
+  {
+    "id": "F12",
+    "soort": "bericht aan reizigers",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Beste reizigers,\n\nZojuist hebben wij bericht gekregen van de luchtvaartmaatschappij dat uw vlucht van Bangkok naar Chiang Mai op 14 februari is verplaatst van 11.20 uur naar 14.05 uur. De vluchtduur blijft hetzelfde, maar u komt dus ongeveer drie uur later aan.\n\nWat betekent dit voor uw programma? Uw chauffeur in Chiang Mai is op de hoogte en wacht u op bij de nieuwe aankomsttijd. Het bezoek aan de olifantenopvang, dat voor de middag gepland stond, hebben wij verzet naar de ochtend van 15 februari. Daardoor vervalt de kookworkshop van die ochtend; deze verplaatsen wij naar 16 februari, voorafgaand aan de treinreis naar Chiang Rai.\n\nUw hotel in Bangkok heeft laten weten dat u op 14 februari tot 12.00 uur op de kamer kunt blijven. Wilt u langer blijven, dan kost een late check-out 25 euro; u regelt dat zelf bij de receptie.\n\nDe nieuwe e-tickets vindt u in de bijlage. Controleer uw naam en de datum, en laat het ons weten als er iets niet klopt.\n\nMet vriendelijke groet,\nAnouk de Wit",
+    "tekst_correct": "Beste reizigers,\n\nZojuist hebben wij bericht gekregen van de luchtvaartmaatschappij dat uw vlucht van Bangkok naar Chiang Mai op 14 februari is verplaatst van 11.20 uur naar 14.05 uur. De vluchtduur blijft hetzelfde, maar u komt dus ongeveer drie uur later aan.\n\nWat betekent dit voor uw programma? Uw chauffeur in Chiang Mai is op de hoogte en wacht u op bij de nieuwe aankomsttijd. Het bezoek aan de olifantenopvang, dat voor de middag gepland stond, hebben wij verzet naar de ochtend van 15 februari. Daardoor vervalt de kookworkshop van die ochtend; deze verplaatsen wij naar 16 februari, voorafgaand aan de treinreis naar Chiang Rai.\n\nUw hotel in Bangkok heeft laten weten dat u op 14 februari tot 12.00 uur op de kamer kunt blijven. Wilt u langer blijven, dan kost een late check-out 25 euro; u regelt dat zelf bij de receptie.\n\nDe nieuwe e-tickets vindt u in de bijlage. Controleer uw naam en de datum, en laat het ons weten als er iets niet klopt.\n\nMet vriendelijke groet,\nAnouk de Wit",
+    "fouten": []
+  },
+  {
+    "id": "F13",
+    "soort": "klantmail",
+    "niveau": "middel",
+    "tekst_met_fouten": "Beste mevrouw Oosterhuis,\n\nBedankt voor uw vraag over de annuleringsvoorwaarden van uw reis naar Peru. Hieronder zet ik het op een rij.\n\nTot 56 dagen voor vertrek betaald u bij annulering 20 procent van de reissom. Tussen 56 en 28 dagen is dat 50 procent, en daarna 100 procent. De vluchten vormen hierop een uitzondering: die zijn vanaf het moment van boeken niet meer te annuleren, omdat het om speciale groepstarieven gaat.\n\nEen annuleringsverzekering dekt deze kosten alleen bij een geldige reden, zoals ziekte of overlijden van een naaste. Een gewone reis verzekering doet dat niet; die geldt pas vanaf de vertrekdag. Wij raden de combinatie daarom bijna altijd aan: het is een klein bedrag, maar in de lange run bespaart het veel zorgen.\n\nUw reisgenoten hebben dezelfde vraag gesteld. Wij hebben hun gisteren al geïnformeerd, zodat u dit samen kunt bespreken.\n\nLaat u mij weten of u de verzekering wilt afsluiten? Dan zet ik het direct in gang.\n\nMet vriendelijke groet,\nBram Kooijman\nReisbureau Zonnewende",
+    "tekst_correct": "Beste mevrouw Oosterhuis,\n\nBedankt voor uw vraag over de annuleringsvoorwaarden van uw reis naar Peru. Hieronder zet ik het op een rij.\n\nTot 56 dagen voor vertrek betaalt u bij annulering 20 procent van de reissom. Tussen 56 en 28 dagen is dat 50 procent, en daarna 100 procent. De vluchten vormen hierop een uitzondering: die zijn vanaf het moment van boeken niet meer te annuleren, omdat het om speciale groepstarieven gaat.\n\nEen annuleringsverzekering dekt deze kosten alleen bij een geldige reden, zoals ziekte of overlijden van een naaste. Een gewone reisverzekering doet dat niet; die geldt pas vanaf de vertrekdag. Wij raden de combinatie daarom bijna altijd aan: het is een klein bedrag, maar op de lange termijn bespaart het veel zorgen.\n\nUw reisgenoten hebben dezelfde vraag gesteld. Wij hebben hen gisteren al geïnformeerd, zodat u dit samen kunt bespreken.\n\nLaat u mij weten of u de verzekering wilt afsluiten? Dan zet ik het direct in gang.\n\nMet vriendelijke groet,\nBram Kooijman\nReisbureau Zonnewende",
+    "fouten": [
+      {
+        "fout": "betaald u bij annulering",
+        "correctie": "betaalt u bij annulering",
+        "categorie": "dt",
+        "toelichting": "Tegenwoordige tijd met onderwerp 'u': stam + t. 'Betaald' is het voltooid deelwoord."
+      },
+      {
+        "fout": "gewone reis verzekering doet",
+        "correctie": "gewone reisverzekering doet",
+        "categorie": "aaneen/los",
+        "toelichting": "Samenstelling: 'reisverzekering' is één woord."
+      },
+      {
+        "fout": "in de lange run bespaart",
+        "correctie": "op de lange termijn bespaart",
+        "categorie": "anglicisme",
+        "toelichting": "'In de lange run' is een letterlijke vertaling van 'in the long run'; het Nederlands kent 'op de lange termijn' of 'op den duur'."
+      },
+      {
+        "fout": "Wij hebben hun gisteren",
+        "correctie": "Wij hebben hen gisteren",
+        "categorie": "hun/hen/zij",
+        "toelichting": "'Hen' is hier lijdend voorwerp van 'informeren'; 'hun' is alleen juist als meewerkend voorwerp zonder voorzetsel."
+      }
+    ]
+  },
+  {
+    "id": "F14",
+    "soort": "reisbeschrijving",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Eilandhoppen in de Kykladen – 12 dagen\n\nDeze reis bestaat van drie eilanden die elk een eigen karakter hebben: het levendige Naxos, het witte Paros en het stille Amorgos. U reist met de reguliere veerboten; die boeken wij ruim op tijd, zodat alles bij vertrek in kruiken en kannen is.\n\nOp Naxos verblijft u vier nachten in een familiehotel in de oude stad. Het strand die op loopafstand ligt, is breed en ondiep, ideaal voor wie met kinderen reist. Vanuit Naxos maakt u een dagtocht naar de bergdorpen in het binnenland.\n\nParos is kleiner en eleganter; hier huurt u een scooter en verkent u de vissersdorpjes aan de noordkust. Amorgos ten slotte is het eiland van de wandelaars, met een klooster dat tegen een steile rotswand is gebouwd.\n\nDe verwachting is dat de temperaturen in juni rond de 27 graden ligt; de zee is dan al aangenaam warm. In juli en augustus waait de meltemi, een noordenwind die de hitte verzacht maar de overtochten soms onrustig maakt.\n\nVertrek op 3, 10 en 17 juni. Prijs vanaf 1.895 euro per persoon.",
+    "tekst_correct": "Eilandhoppen in de Kykladen – 12 dagen\n\nDeze reis bestaat uit drie eilanden die elk een eigen karakter hebben: het levendige Naxos, het witte Paros en het stille Amorgos. U reist met de reguliere veerboten; die boeken wij ruim op tijd, zodat alles bij vertrek in kannen en kruiken is.\n\nOp Naxos verblijft u vier nachten in een familiehotel in de oude stad. Het strand dat op loopafstand ligt, is breed en ondiep, ideaal voor wie met kinderen reist. Vanuit Naxos maakt u een dagtocht naar de bergdorpen in het binnenland.\n\nParos is kleiner en eleganter; hier huurt u een scooter en verkent u de vissersdorpjes aan de noordkust. Amorgos ten slotte is het eiland van de wandelaars, met een klooster dat tegen een steile rotswand is gebouwd.\n\nDe verwachting is dat de temperaturen in juni rond de 27 graden liggen; de zee is dan al aangenaam warm. In juli en augustus waait de meltemi, een noordenwind die de hitte verzacht maar de overtochten soms onrustig maakt.\n\nVertrek op 3, 10 en 17 juni. Prijs vanaf 1.895 euro per persoon.",
+    "fouten": [
+      {
+        "fout": "Deze reis bestaat van drie",
+        "correctie": "Deze reis bestaat uit drie",
+        "categorie": "voorzetsel",
+        "toelichting": "Het vaste voorzetsel is 'bestaan uit' (samengesteld zijn uit)."
+      },
+      {
+        "fout": "in kruiken en kannen is",
+        "correctie": "in kannen en kruiken is",
+        "categorie": "uitdrukking",
+        "toelichting": "De vaste uitdrukking is 'in kannen en kruiken'; de volgorde ligt vast."
+      },
+      {
+        "fout": "Het strand die op loopafstand",
+        "correctie": "Het strand dat op loopafstand",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Strand' is een het-woord, dus het betrekkelijk voornaamwoord is 'dat'."
+      },
+      {
+        "fout": "27 graden ligt",
+        "correctie": "27 graden liggen",
+        "categorie": "congruentie",
+        "toelichting": "Het onderwerp van de bijzin is 'de temperaturen' (meervoud), dus de persoonsvorm is 'liggen'."
+      }
+    ]
+  },
+  {
+    "id": "F15",
+    "soort": "interne notitie",
+    "niveau": "makkelijk",
+    "tekst_met_fouten": "Kort verslag inspectiereis Kreta – hotel Elounda Vista\n\nAfgelopen week heb ik drie nachten in Elounda Vista verbleven om te beoordelen of we het hotel in het aanbod voor 2027 opnemen. Mijn indruk is positief.\n\nHet hotel bied 68 kamers, waarvan 20 met zeezicht. De kamers zijn ruim en in 2024 gerenoveerd; alleen de badkamers in het oude gedeelte zijn gedateerd. Het zwembad is groot genoeg, ook in het hoogseizoen, en er is een apart kinderbad.\n\nGasten kunnen kiezen tussen halfpension en vol pension. De ontbijt is uitgebreid, met veel lokale producten; het diner is een buffet met wisselende thema's. Het restaurant was tijdens mijn verblijf elke avond goed gevuld, maar nooit lawaaiig.\n\nDe ligging is het sterkste punt: het dorp is op tien minuten lopen, de bushalte naar Agios Nikolaos staat voor de deur. Het strand is kiezelachtig, dat moeten we eerlijk vermelden.\n\nVoorstel: opnemen als viersterrenhotel in de categorie 'rustig en kindvriendelijk'. Tarieven heb ik opgevraagd; die verwacht ik binnen twee weken.\n\nHanneke",
+    "tekst_correct": "Kort verslag inspectiereis Kreta – hotel Elounda Vista\n\nAfgelopen week heb ik drie nachten in Elounda Vista verbleven om te beoordelen of we het hotel in het aanbod voor 2027 opnemen. Mijn indruk is positief.\n\nHet hotel biedt 68 kamers, waarvan 20 met zeezicht. De kamers zijn ruim en in 2024 gerenoveerd; alleen de badkamers in het oude gedeelte zijn gedateerd. Het zwembad is groot genoeg, ook in het hoogseizoen, en er is een apart kinderbad.\n\nGasten kunnen kiezen tussen halfpension en volpension. Het ontbijt is uitgebreid, met veel lokale producten; het diner is een buffet met wisselende thema's. Het restaurant was tijdens mijn verblijf elke avond goed gevuld, maar nooit lawaaiig.\n\nDe ligging is het sterkste punt: het dorp is op tien minuten lopen, de bushalte naar Agios Nikolaos staat voor de deur. Het strand is kiezelachtig, dat moeten we eerlijk vermelden.\n\nVoorstel: opnemen als viersterrenhotel in de categorie 'rustig en kindvriendelijk'. Tarieven heb ik opgevraagd; die verwacht ik binnen twee weken.\n\nHanneke",
+    "fouten": [
+      {
+        "fout": "Het hotel bied 68 kamers",
+        "correctie": "Het hotel biedt 68 kamers",
+        "categorie": "dt",
+        "toelichting": "Tegenwoordige tijd, derde persoon enkelvoud: stam 'bied' + t."
+      },
+      {
+        "fout": "halfpension en vol pension",
+        "correctie": "halfpension en volpension",
+        "categorie": "aaneen/los",
+        "toelichting": "Net als 'halfpension' is 'volpension' volgens de Woordenlijst één woord."
+      },
+      {
+        "fout": "De ontbijt is uitgebreid",
+        "correctie": "Het ontbijt is uitgebreid",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Ontbijt' is een het-woord."
+      }
+    ]
+  },
+  {
+    "id": "F16",
+    "soort": "bericht aan reizigers",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Beste allemaal,\n\nWat een dag. Toen het vliegtuig vanochtend in El Calafate landde, regende het nog flink, en in de bus naar het hotel zag het er even naar uit dat we van de regen in de druppel kwamen: de weg naar de gletsjer was door een omgevallen boom versperd. Gelukkig antwoorde de parkdienst snel op onze vraag en was de weg om elf uur weer vrij.\n\nDe Perito Moreno-gletsjer liet zich vervolgens van zijn beste kant zien. Sommigen van u hebben het ijs horen kraken; dat gebeurt een paar keer per uur, dus wie het heeft gemist, krijgt morgen tijdens de boottocht een nieuwe kans.\n\nVoor morgen: het ontbijt is vanaf 07.00 uur, we vertrekken om 08.30 uur. Trek warme kleding aan: de kou op het water en de wind maakt het aanzienlijk frisser dan aan de wal. Wie nog niet gewend is op de wind hier, merkt dat vooral 's middags.\n\nDe optionele wandeling op het ijs kost 95 dollar per persoon; geef het mij vanavond door als u mee wilt.\n\nTot morgen,\nLotte",
+    "tekst_correct": "Beste allemaal,\n\nWat een dag. Toen het vliegtuig vanochtend in El Calafate landde, regende het nog flink, en in de bus naar het hotel zag het er even naar uit dat we van de regen in de drup kwamen: de weg naar de gletsjer was door een omgevallen boom versperd. Gelukkig antwoordde de parkdienst snel op onze vraag en was de weg om elf uur weer vrij.\n\nDe Perito Moreno-gletsjer liet zich vervolgens van zijn beste kant zien. Sommigen van u hebben het ijs horen kraken; dat gebeurt een paar keer per uur, dus wie het heeft gemist, krijgt morgen tijdens de boottocht een nieuwe kans.\n\nVoor morgen: het ontbijt is vanaf 07.00 uur, we vertrekken om 08.30 uur. Trek warme kleding aan: de kou op het water en de wind maken het aanzienlijk frisser dan aan de wal. Wie nog niet gewend is aan de wind hier, merkt dat vooral 's middags.\n\nDe optionele wandeling op het ijs kost 95 dollar per persoon; geef het mij vanavond door als u mee wilt.\n\nTot morgen,\nLotte",
+    "fouten": [
+      {
+        "fout": "van de regen in de druppel",
+        "correctie": "van de regen in de drup",
+        "categorie": "uitdrukking",
+        "toelichting": "De uitdrukking is 'van de regen in de drup komen'; 'druppel' is een verbastering."
+      },
+      {
+        "fout": "Gelukkig antwoorde de parkdienst",
+        "correctie": "Gelukkig antwoordde de parkdienst",
+        "categorie": "spelling",
+        "toelichting": "Verleden tijd van 'antwoorden': stam 'antwoord' + de, dus 'antwoordde' met dubbele d."
+      },
+      {
+        "fout": "de wind maakt het aanzienlijk",
+        "correctie": "de wind maken het aanzienlijk",
+        "categorie": "congruentie",
+        "toelichting": "Twee onderwerpen verbonden door 'en' ('de kou ... en de wind') vragen een meervoudige persoonsvorm."
+      },
+      {
+        "fout": "gewend is op de wind",
+        "correctie": "gewend is aan de wind",
+        "categorie": "voorzetsel",
+        "toelichting": "Het vaste voorzetsel is 'gewend aan'."
+      }
+    ]
+  },
+  {
+    "id": "F17",
+    "soort": "klantmail",
+    "niveau": "middel",
+    "tekst_met_fouten": "Beste familie Van der Sluis,\n\nHelaas moeten wij u melden dat de kamelentrektocht in de Wadi Rum op 8 oktober door de lokale organisatie is gecancelled vanwege een storm die voor die dag is voorspeld. Wij vinden dat erg vervelend, zeker omdat u deze dag al zo lang in gedachten had.\n\nAls alternatief bieden wij een jeepsafari door hetzelfde gebied op 9 oktober, met dezelfde lokale gids. U ziet daarmee evenveel van de woestijn dan tijdens de tocht per kameel, en u overnacht alsnog in het kamp onder de sterren. Het excursie naar Petra schuift daardoor een dag op naar 10 oktober; het hotel in Wadi Musa heeft dit al bevestigd.\n\nUw reisgenoten, de heer en mevrouw Bakker, hebben wij ook ingelicht. Voor hun geldt dezelfde wijziging.\n\nMocht u liever niet meegaan met de jeepsafari, dan storten wij het bedrag van 120 euro per persoon terug. Laat het ons weten; wij zijn ten alle tijden bereikbaar via dit e-mailadres of telefonisch.\n\nMet vriendelijke groet,\nNadia El Amrani\nReisbureau Zonnewende",
+    "tekst_correct": "Beste familie Van der Sluis,\n\nHelaas moeten wij u melden dat de kamelentrektocht in de Wadi Rum op 8 oktober door de lokale organisatie is gecanceld vanwege een storm die voor die dag is voorspeld. Wij vinden dat erg vervelend, zeker omdat u deze dag al zo lang in gedachten had.\n\nAls alternatief bieden wij een jeepsafari door hetzelfde gebied op 9 oktober, met dezelfde lokale gids. U ziet daarmee evenveel van de woestijn als tijdens de tocht per kameel, en u overnacht alsnog in het kamp onder de sterren. De excursie naar Petra schuift daardoor een dag op naar 10 oktober; het hotel in Wadi Musa heeft dit al bevestigd.\n\nUw reisgenoten, de heer en mevrouw Bakker, hebben wij ook ingelicht. Voor hen geldt dezelfde wijziging.\n\nMocht u liever niet meegaan met de jeepsafari, dan storten wij het bedrag van 120 euro per persoon terug. Laat het ons weten; wij zijn te allen tijde bereikbaar via dit e-mailadres of telefonisch.\n\nMet vriendelijke groet,\nNadia El Amrani\nReisbureau Zonnewende",
+    "fouten": [
+      {
+        "fout": "is gecancelled vanwege",
+        "correctie": "is gecanceld vanwege",
+        "categorie": "spelling",
+        "toelichting": "Volgens de Woordenlijst: cancelen – cancelde – gecanceld, met één l en zonder Engelse uitgang -ed."
+      },
+      {
+        "fout": "de woestijn dan tijdens",
+        "correctie": "de woestijn als tijdens",
+        "categorie": "als/dan",
+        "toelichting": "Na 'evenveel' (gelijkheid) volgt 'als', niet 'dan'."
+      },
+      {
+        "fout": "Het excursie naar Petra",
+        "correctie": "De excursie naar Petra",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Excursie' is een de-woord."
+      },
+      {
+        "fout": "Voor hun geldt",
+        "correctie": "Voor hen geldt",
+        "categorie": "hun/hen/zij",
+        "toelichting": "Na een voorzetsel ('voor') is altijd 'hen' juist."
+      },
+      {
+        "fout": "ten alle tijden bereikbaar",
+        "correctie": "te allen tijde bereikbaar",
+        "categorie": "uitdrukking",
+        "toelichting": "De versteende uitdrukking luidt 'te allen tijde' (oude naamvalsvorm); 'ten alle tijden' is fout."
+      }
+    ]
+  },
+  {
+    "id": "F18",
+    "soort": "nieuwsbriefstukje",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Even voorstellen: Daan\n\nSinds 1 september versterkt Daan Verhoef ons team van reisspecialisten. Daan heeft vijf jaar in Zuidoost-Azië gewoond en gewerkt, eerst als duikinstructeur op Koh Tao en later als reisleider in Laos en Cambodja. Hij kent de regio dus niet alleen van papier, maar ook van de scooter, de nachttrein en de rivierboot.\n\nWat hem opvalt aan de vragen die hij nu van u krijgt? Dat veel reizigers te veel willen. 'Mensen plannen vier landen in drie weken en vragen zich dan af waarom ze moe thuiskomen', zegt hij. 'Ik probeer ze te overtuigen om er een of twee te schrappen. Minder reizen, meer zien.'\n\nDaan werkt op maandag, dinsdag, donderdag en vrijdag en is bereikbaar via het algemene nummer. Wie een reis naar Thailand, Laos, Cambodja of Vietnam overweegt, raden we aan hem rechtstreeks te bellen; hij vertelt u graag wat hij zelf zou doen, en wat niet.\n\nTen slotte nog dit: Daan is ook onze nieuwe fotograaf. De beelden bij dit stukje zijn van hem.",
+    "tekst_correct": "Even voorstellen: Daan\n\nSinds 1 september versterkt Daan Verhoef ons team van reisspecialisten. Daan heeft vijf jaar in Zuidoost-Azië gewoond en gewerkt, eerst als duikinstructeur op Koh Tao en later als reisleider in Laos en Cambodja. Hij kent de regio dus niet alleen van papier, maar ook van de scooter, de nachttrein en de rivierboot.\n\nWat hem opvalt aan de vragen die hij nu van u krijgt? Dat veel reizigers te veel willen. 'Mensen plannen vier landen in drie weken en vragen zich dan af waarom ze moe thuiskomen', zegt hij. 'Ik probeer ze te overtuigen om er een of twee te schrappen. Minder reizen, meer zien.'\n\nDaan werkt op maandag, dinsdag, donderdag en vrijdag en is bereikbaar via het algemene nummer. Wie een reis naar Thailand, Laos, Cambodja of Vietnam overweegt, raden we aan hem rechtstreeks te bellen; hij vertelt u graag wat hij zelf zou doen, en wat niet.\n\nTen slotte nog dit: Daan is ook onze nieuwe fotograaf. De beelden bij dit stukje zijn van hem.",
+    "fouten": []
+  },
+  {
+    "id": "F19",
+    "soort": "bericht aan reizigers",
+    "niveau": "middel",
+    "tekst_met_fouten": "Beste reizigers van de groep Vietnam 7 maart,\n\nNog vier dagen en dan vertrekt u. Hierbij de laatste praktische punten.\n\nVlucht: u ontvangd morgen de definitieve e-tickets. De vlucht van Amsterdam naar Hanoi vertrekt om 10.55 uur; wees uiterlijk om 08.00 uur bij de incheckbalie van Vietnam Airlines in vertrekhal 3.\n\nBagage: u mag 23 kilo inchecken en 10 kilo handbagage meenemen. Een extra koffer kost 60 euro per enkele reis.\n\nVisum: het e-visum dat wij voor u hebben aangevraagd, is goedgekeurd. Print het uit en neem het mee; deze service komt op geen extra kosten.\n\nGeld: in Vietnam betaalt u met dong. Pinnen kan vrijwel overal; wissel niet te veel vooraf.\n\nEten: op de dag van de bootreis in Halong Bay krijgt u een lunch pakket, omdat er aan boord geen restaurant is.\n\nDe weer in het noorden is begin maart wisselvallig, met temperaturen rond de 20 graden. Neem een regenjas mee.\n\nWij nemen contact op naar u als er nog iets verandert. Goede reis!\n\nTeam Zonnewende Reizen",
+    "tekst_correct": "Beste reizigers van de groep Vietnam 7 maart,\n\nNog vier dagen en dan vertrekt u. Hierbij de laatste praktische punten.\n\nVlucht: u ontvangt morgen de definitieve e-tickets. De vlucht van Amsterdam naar Hanoi vertrekt om 10.55 uur; wees uiterlijk om 08.00 uur bij de incheckbalie van Vietnam Airlines in vertrekhal 3.\n\nBagage: u mag 23 kilo inchecken en 10 kilo handbagage meenemen. Een extra koffer kost 60 euro per enkele reis.\n\nVisum: het e-visum dat wij voor u hebben aangevraagd, is goedgekeurd. Print het uit en neem het mee; deze service brengt geen extra kosten met zich mee.\n\nGeld: in Vietnam betaalt u met dong. Pinnen kan vrijwel overal; wissel niet te veel vooraf.\n\nEten: op de dag van de bootreis in Halong Bay krijgt u een lunchpakket, omdat er aan boord geen restaurant is.\n\nHet weer in het noorden is begin maart wisselvallig, met temperaturen rond de 20 graden. Neem een regenjas mee.\n\nWij nemen contact op met u als er nog iets verandert. Goede reis!\n\nTeam Zonnewende Reizen",
+    "fouten": [
+      {
+        "fout": "u ontvangd morgen",
+        "correctie": "u ontvangt morgen",
+        "categorie": "dt",
+        "toelichting": "Tegenwoordige tijd met onderwerp 'u': stam 'ontvang' + t."
+      },
+      {
+        "fout": "service komt op geen extra kosten",
+        "correctie": "service brengt geen extra kosten met zich mee",
+        "categorie": "anglicisme",
+        "toelichting": "'Komt op geen extra kosten' is een letterlijke vertaling van 'comes at no extra cost' en geen Nederlands."
+      },
+      {
+        "fout": "een lunch pakket, omdat",
+        "correctie": "een lunchpakket, omdat",
+        "categorie": "aaneen/los",
+        "toelichting": "Samenstelling: 'lunchpakket' is één woord."
+      },
+      {
+        "fout": "De weer in het noorden",
+        "correctie": "Het weer in het noorden",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Weer' is een het-woord."
+      },
+      {
+        "fout": "contact op naar u",
+        "correctie": "contact op met u",
+        "categorie": "voorzetsel",
+        "toelichting": "De vaste verbinding is 'contact opnemen met'."
+      }
+    ]
+  },
+  {
+    "id": "F20",
+    "soort": "interne notitie",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Interne notitie – evaluatie nieuwe route Albanië\n\nVorige week heb ik de proefreis door Albanië afgerond. Samenvattend: het land is klaar voor onze klanten, maar de route moet op een paar punten worden aangepast.\n\nDe kwaliteit van de wegen laten te wensen over, vooral tussen Gjirokastër en de kust. Ik ga er vanuit dat we deze etappe met een lokale chauffeur rijden en niet met een huurauto; het scheelt stress en we kunnen er een stop bij de Blue Eye-bron aan koppelen.\n\nPatrick merkte in zijn mail op dat de hotels in Berat te veel op elkaar lijken. Daarmee slaat hij de spijker op zijn hoofd: we hebben nu drie keer hetzelfde type pension. Ik stel voor om er één te vervangen door het kleine hotel in de burcht; het is duurder, maar ons aanbod ziet er daardoor anders uit als dat van de concurrent.\n\nIn de reisbeschrijving refereren we nu naar 'ongerepte stranden'. Dat klopt niet meer voor Ksamil, waar het in augustus overvol is. Ik pas de tekst aan en noem de stranden bij Dhërmi.\n\nReacties graag vóór donderdag; dan werk ik het programma uit.\n\nSander",
+    "tekst_correct": "Interne notitie – evaluatie nieuwe route Albanië\n\nVorige week heb ik de proefreis door Albanië afgerond. Samenvattend: het land is klaar voor onze klanten, maar de route moet op een paar punten worden aangepast.\n\nDe kwaliteit van de wegen laat te wensen over, vooral tussen Gjirokastër en de kust. Ik ga ervan uit dat we deze etappe met een lokale chauffeur rijden en niet met een huurauto; het scheelt stress en we kunnen er een stop bij de Blue Eye-bron aan koppelen.\n\nPatrick merkte in zijn mail op dat de hotels in Berat te veel op elkaar lijken. Daarmee slaat hij de spijker op zijn kop: we hebben nu drie keer hetzelfde type pension. Ik stel voor om er één te vervangen door het kleine hotel in de burcht; het is duurder, maar ons aanbod ziet er daardoor anders uit dan dat van de concurrent.\n\nIn de reisbeschrijving refereren we nu aan 'ongerepte stranden'. Dat klopt niet meer voor Ksamil, waar het in augustus overvol is. Ik pas de tekst aan en noem de stranden bij Dhërmi.\n\nReacties graag vóór donderdag; dan werk ik het programma uit.\n\nSander",
+    "fouten": [
+      {
+        "fout": "wegen laten te wensen over",
+        "correctie": "wegen laat te wensen over",
+        "categorie": "congruentie",
+        "toelichting": "Het onderwerp is 'de kwaliteit' (enkelvoud); 'van de wegen' is een bepaling, dus 'laat'."
+      },
+      {
+        "fout": "Ik ga er vanuit dat",
+        "correctie": "Ik ga ervan uit dat",
+        "categorie": "aaneen/los",
+        "toelichting": "Het werkwoord is 'ervan uitgaan' (uitgaan van iets): 'ervan' aaneen, 'uit' los van 'van'."
+      },
+      {
+        "fout": "spijker op zijn hoofd",
+        "correctie": "spijker op zijn kop",
+        "categorie": "uitdrukking",
+        "toelichting": "De uitdrukking is 'de spijker op zijn kop slaan'; 'hoofd' is een vertaling van het Engelse 'head'."
+      },
+      {
+        "fout": "anders uit als dat van",
+        "correctie": "anders uit dan dat van",
+        "categorie": "als/dan",
+        "toelichting": "Na 'anders' volgt 'dan', niet 'als'."
+      },
+      {
+        "fout": "refereren we nu naar",
+        "correctie": "refereren we nu aan",
+        "categorie": "voorzetsel",
+        "toelichting": "Het vaste voorzetsel is 'refereren aan'; 'refereren naar' is een contaminatie met 'verwijzen naar'."
+      }
+    ]
+  },
+  {
+    "id": "F21",
+    "soort": "klantmail",
+    "niveau": "makkelijk",
+    "tekst_met_fouten": "Beste mevrouw Van Leeuwen,\n\nHartelijk dank voor uw boeking van de rondreis door Vietnam. Hierbij bevestigen wij de vertrekdatum van 14 maart en de terugkomst op 2 april. Het totaalbedrag van 4.850 euro word in twee termijnen in rekening gebracht: de aanbetaling van 1.200 euro binnen zeven dagen en het restant uiterlijk zes weken voor vertrek.\n\nUw reis documenten ontvangt u ongeveer twee weken voor vertrek per e-mail. Daarin vindt u de vluchtgegevens, de hotelvouchers en het dagprogramma. De groep is iets groter als vorig jaar: er reizen veertien personen mee. Onze lokale gids Linh begeleidt de groep vanaf de aankomst in Hanoi en hun zorgt ook voor de transfers tussen de hotels.\n\nMocht u nog vragen hebben over de visumaanvraag of de verzekering, dan helpen wij u graag verder. U kunt ons bereiken op werkdagen tussen 9.00 en 17.30 uur.\n\nMet vriendelijke groet,\nSanne de Wit\nReisbureau Zuidwind",
+    "tekst_correct": "Beste mevrouw Van Leeuwen,\n\nHartelijk dank voor uw boeking van de rondreis door Vietnam. Hierbij bevestigen wij de vertrekdatum van 14 maart en de terugkomst op 2 april. Het totaalbedrag van 4.850 euro wordt in twee termijnen in rekening gebracht: de aanbetaling van 1.200 euro binnen zeven dagen en het restant uiterlijk zes weken voor vertrek.\n\nUw reisdocumenten ontvangt u ongeveer twee weken voor vertrek per e-mail. Daarin vindt u de vluchtgegevens, de hotelvouchers en het dagprogramma. De groep is iets groter dan vorig jaar: er reizen veertien personen mee. Onze lokale gids Linh begeleidt de groep vanaf de aankomst in Hanoi en zij zorgt ook voor de transfers tussen de hotels.\n\nMocht u nog vragen hebben over de visumaanvraag of de verzekering, dan helpen wij u graag verder. U kunt ons bereiken op werkdagen tussen 9.00 en 17.30 uur.\n\nMet vriendelijke groet,\nSanne de Wit\nReisbureau Zuidwind",
+    "fouten": [
+      {
+        "fout": "4.850 euro word in",
+        "correctie": "4.850 euro wordt in",
+        "categorie": "dt",
+        "toelichting": "Derde persoon enkelvoud tegenwoordige tijd van 'worden' krijgt -t: het totaalbedrag wordt."
+      },
+      {
+        "fout": "Uw reis documenten ontvangt",
+        "correctie": "Uw reisdocumenten ontvangt",
+        "categorie": "aaneen/los",
+        "toelichting": "Samenstelling wordt in het Nederlands aaneengeschreven; los schrijven is de 'Engelse ziekte'."
+      },
+      {
+        "fout": "iets groter als vorig",
+        "correctie": "iets groter dan vorig",
+        "categorie": "als/dan",
+        "toelichting": "Na een vergrotende trap (groter) volgt 'dan', niet 'als'."
+      },
+      {
+        "fout": "en hun zorgt ook",
+        "correctie": "en zij zorgt ook",
+        "categorie": "hun/hen/zij",
+        "toelichting": "'Hun' kan nooit onderwerp van een zin zijn; het onderwerp is 'zij'."
+      }
+    ]
+  },
+  {
+    "id": "F22",
+    "soort": "reisbeschrijving",
+    "niveau": "middel",
+    "tekst_met_fouten": "Deze twaalfdaagse reis door Bali combineert cultuur, natuur en strand. U begint in Ubud, het artistieke hart van het eiland, waar u drie nachten verblijft in een kleinschalig hotel tussen de rijst velden. Vanuit Ubud maakt u uitstapjes naar de watertempel Tirta Empul en de koffieplantages rond Kintamani. Een vroege wandeling naar de top van de Batur beloont u met een zonsopgang boven het kratermeer; de lokale gids vertrekt om vier uur 's ochtends, dus een vroege nachtrust maakt zin.\n\nDaarna reist u naar het oosten, naar Amed. Dit rustige vissersdorp staat bekend voor zijn zwarte stranden en het heldere water, waar u kunt snorkelen bij het scheepswrak van Tulamben. De hotel ligt direct aan zee en heeft een klein restaurant met uitzicht op de Agung.\n\nDe laatste dagen brengt u door in Sanur, waar het brede strand en de rustige boulevard zich uitstekend lenen voor een ontspannen afsluiting. De reis is beschikbaar van april tot en met oktober en kost 2.395 euro per persoon op basis van twee personen.",
+    "tekst_correct": "Deze twaalfdaagse reis door Bali combineert cultuur, natuur en strand. U begint in Ubud, het artistieke hart van het eiland, waar u drie nachten verblijft in een kleinschalig hotel tussen de rijstvelden. Vanuit Ubud maakt u uitstapjes naar de watertempel Tirta Empul en de koffieplantages rond Kintamani. Een vroege wandeling naar de top van de Batur beloont u met een zonsopgang boven het kratermeer; de lokale gids vertrekt om vier uur 's ochtends, dus een vroege nachtrust is verstandig.\n\nDaarna reist u naar het oosten, naar Amed. Dit rustige vissersdorp staat bekend om zijn zwarte stranden en het heldere water, waar u kunt snorkelen bij het scheepswrak van Tulamben. Het hotel ligt direct aan zee en heeft een klein restaurant met uitzicht op de Agung.\n\nDe laatste dagen brengt u door in Sanur, waar het brede strand en de rustige boulevard zich uitstekend lenen voor een ontspannen afsluiting. De reis is beschikbaar van april tot en met oktober en kost 2.395 euro per persoon op basis van twee personen.",
+    "fouten": [
+      {
+        "fout": "tussen de rijst velden",
+        "correctie": "tussen de rijstvelden",
+        "categorie": "aaneen/los",
+        "toelichting": "'Rijstvelden' is één samenstelling en wordt aaneengeschreven."
+      },
+      {
+        "fout": "nachtrust maakt zin",
+        "correctie": "nachtrust is verstandig",
+        "categorie": "anglicisme",
+        "toelichting": "'Zin maken' is letterlijk vertaald uit 'makes sense'; in het Nederlands is iets zinvol of verstandig."
+      },
+      {
+        "fout": "bekend voor zijn zwarte",
+        "correctie": "bekend om zijn zwarte",
+        "categorie": "voorzetsel",
+        "toelichting": "De vaste verbinding is 'bekendstaan om'; 'bekend voor' is een vertaling van 'known for'."
+      },
+      {
+        "fout": "De hotel ligt direct",
+        "correctie": "Het hotel ligt direct",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Hotel' is een het-woord."
+      }
+    ]
+  },
+  {
+    "id": "F23",
+    "soort": "dagprogramma",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Dag 5 – Cusco en de Heilige Vallei\n\nNa het ontbijt vertrekt de groep om acht uur vanaf het hotel richting de Heilige Vallei. De eerste stop is de markt van Pisac, waar u ruim een uur de tijd krijgt om rond te lopen. Wie wil, kan hier alvast wat souvenirs kopen; let wel op dat u niet teveel geld uitgeeft aan grote stukken, want de bagagelimiet voor de binnenlandse vlucht is twintig kilo.\n\nRond het middaguur lunchen we bij een boerderij in Urubamba, waar de eigenaresse vertelt over de teelt van maïs en quinoa. Daarna rijden we door naar de terrassen van Moray en de zoutpannen van Maras. De gids houdt een oogje in de zeilen bij de steile paden; stevige schoenen zijn aan te raden.\n\nAan het eind van de middag komt u aan in Ollantaytambo, waar u overnacht. De optionele avondwandeling door het oude Inca-dorp begint om zeven uur. Het aantal plaatsen zijn beperkt tot twaalf, dus geef dit tijdig door aan de gids. Neem vanavond de tijd om u voor te bereiden voor de vroege treinreis van morgen: de trein naar Aguas Calientes vertrekt om 6.10 uur.",
+    "tekst_correct": "Dag 5 – Cusco en de Heilige Vallei\n\nNa het ontbijt vertrekt de groep om acht uur vanaf het hotel richting de Heilige Vallei. De eerste stop is de markt van Pisac, waar u ruim een uur de tijd krijgt om rond te lopen. Wie wil, kan hier alvast wat souvenirs kopen; let wel op dat u niet te veel geld uitgeeft aan grote stukken, want de bagagelimiet voor de binnenlandse vlucht is twintig kilo.\n\nRond het middaguur lunchen we bij een boerderij in Urubamba, waar de eigenaresse vertelt over de teelt van maïs en quinoa. Daarna rijden we door naar de terrassen van Moray en de zoutpannen van Maras. De gids houdt een oogje in het zeil bij de steile paden; stevige schoenen zijn aan te raden.\n\nAan het eind van de middag komt u aan in Ollantaytambo, waar u overnacht. De optionele avondwandeling door het oude Inca-dorp begint om zeven uur. Het aantal plaatsen is beperkt tot twaalf, dus geef dit tijdig door aan de gids. Neem vanavond de tijd om u voor te bereiden op de vroege treinreis van morgen: de trein naar Aguas Calientes vertrekt om 6.10 uur.",
+    "fouten": [
+      {
+        "fout": "niet teveel geld",
+        "correctie": "niet te veel geld",
+        "categorie": "aaneen/los",
+        "toelichting": "'Te veel' in de betekenis 'meer dan goed is' wordt los geschreven; 'teveel' is alleen een zelfstandig naamwoord (het teveel)."
+      },
+      {
+        "fout": "oogje in de zeilen",
+        "correctie": "oogje in het zeil",
+        "categorie": "uitdrukking",
+        "toelichting": "De uitdrukking luidt 'een oogje in het zeil houden', enkelvoud."
+      },
+      {
+        "fout": "plaatsen zijn beperkt",
+        "correctie": "plaatsen is beperkt",
+        "categorie": "congruentie",
+        "toelichting": "Het onderwerp is 'het aantal' (enkelvoud); de persoonsvorm richt zich daarnaar, niet naar 'plaatsen'."
+      },
+      {
+        "fout": "voor te bereiden voor de",
+        "correctie": "voor te bereiden op de",
+        "categorie": "voorzetsel",
+        "toelichting": "'Zich voorbereiden' gaat met 'op', niet met 'voor'."
+      }
+    ]
+  },
+  {
+    "id": "F24",
+    "soort": "interne notitie",
+    "niveau": "middel",
+    "tekst_met_fouten": "Notitie voor het salesteam – maandag 9 november\n\nEven een update over de groepsreis Zuid-Afrika in februari. De touroperator in Kaapstad heeft laten weten dat de lodge in het Krugerpark de eerste twee nachten niet beschikbaar is wegens een verbouwing. Ik heb vanmorgen met hun gebeld en ze bieden een vergelijkbare lodge aan op tien minuten rijden, zonder meerprijs. Het dagprogramma is daarop aangepast en geupdate in het systeem; kijk het even na voordat je klanten belt.\n\nVerder: de excursie naar Robbeneiland van 14 februari is gecancelled door de rederij vanwege onderhoud aan de boot. Joris vind dat we de klanten hierover zelf moeten bellen in plaats van alleen een mail te sturen, en daar ben ik het mee eens. Verdeel de lijst onderling en noteer in het dossier wie je gesproken hebt.\n\nTot slot: de nieuwe brochure komt donderdag binnen. Laat de dozen in de hal staan tot Marieke terug is; zij regelt de verzending naar de klanten die erom gevraagd hebben.",
+    "tekst_correct": "Notitie voor het salesteam – maandag 9 november\n\nEven een update over de groepsreis Zuid-Afrika in februari. De touroperator in Kaapstad heeft laten weten dat de lodge in het Krugerpark de eerste twee nachten niet beschikbaar is wegens een verbouwing. Ik heb vanmorgen met hen gebeld en ze bieden een vergelijkbare lodge aan op tien minuten rijden, zonder meerprijs. Het dagprogramma is daarop aangepast en geüpdatet in het systeem; kijk het even na voordat je klanten belt.\n\nVerder: de excursie naar Robbeneiland van 14 februari is gecanceld door de rederij vanwege onderhoud aan de boot. Joris vindt dat we de klanten hierover zelf moeten bellen in plaats van alleen een mail te sturen, en daar ben ik het mee eens. Verdeel de lijst onderling en noteer in het dossier wie je gesproken hebt.\n\nTot slot: de nieuwe brochure komt donderdag binnen. Laat de dozen in de hal staan tot Marieke terug is; zij regelt de verzending naar de klanten die erom gevraagd hebben.",
+    "fouten": [
+      {
+        "fout": "met hun gebeld",
+        "correctie": "met hen gebeld",
+        "categorie": "hun/hen/zij",
+        "toelichting": "Na een voorzetsel is altijd 'hen' juist."
+      },
+      {
+        "fout": "aangepast en geupdate in",
+        "correctie": "aangepast en geüpdatet in",
+        "categorie": "spelling",
+        "toelichting": "Volgens de Woordenlijst: updaten – updatete – geüpdatet, met trema en Nederlandse werkwoordsuitgang."
+      },
+      {
+        "fout": "is gecancelled door",
+        "correctie": "is gecanceld door",
+        "categorie": "spelling",
+        "toelichting": "Engelse werkwoorden volgen de Nederlandse vervoeging: cancelen – gecanceld."
+      },
+      {
+        "fout": "Joris vind dat",
+        "correctie": "Joris vindt dat",
+        "categorie": "dt",
+        "toelichting": "Derde persoon enkelvoud: stam + t."
+      }
+    ]
+  },
+  {
+    "id": "F25",
+    "soort": "nieuwsbriefstukje",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Nieuw in ons aanbod: fly-drive door Nova Scotia\n\nDeze zomer nemen we u mee naar de oostkust van Canada. Onze nieuwe veertiendaagse fly-drive door Nova Scotia begint in Halifax, waar u na aankomst uw huurauto ophaalt en de eerste nacht doorbrengt in een hotel aan de haven. Van daaruit rijdt u langs de kust naar het zuiden, met stops in Lunenburg en Peggy's Cove, en vervolgens naar het noorden naar Cape Breton Island.\n\nHet hoogtepunt van de reis is de Cabot Trail, een route van bijna driehonderd kilometer die langs steile kliffen en door uitgestrekte bossen voert. Wie geluk heeft, ziet onderweg elanden of walvissen voor de kust. De hotels zijn klein en persoonlijk; een aantal ervan is gevestigd in historische panden.\n\nDe reis is boekbaar voor vertrek tussen juni en september en kost 3.150 euro per persoon, inclusief vluchten, huurauto en veertien overnachtingen met ontbijt. Wilt u meer weten? Onze specialist Tom Verhoef vertelt u er graag over.",
+    "tekst_correct": "Nieuw in ons aanbod: fly-drive door Nova Scotia\n\nDeze zomer nemen we u mee naar de oostkust van Canada. Onze nieuwe veertiendaagse fly-drive door Nova Scotia begint in Halifax, waar u na aankomst uw huurauto ophaalt en de eerste nacht doorbrengt in een hotel aan de haven. Van daaruit rijdt u langs de kust naar het zuiden, met stops in Lunenburg en Peggy's Cove, en vervolgens naar het noorden naar Cape Breton Island.\n\nHet hoogtepunt van de reis is de Cabot Trail, een route van bijna driehonderd kilometer die langs steile kliffen en door uitgestrekte bossen voert. Wie geluk heeft, ziet onderweg elanden of walvissen voor de kust. De hotels zijn klein en persoonlijk; een aantal ervan is gevestigd in historische panden.\n\nDe reis is boekbaar voor vertrek tussen juni en september en kost 3.150 euro per persoon, inclusief vluchten, huurauto en veertien overnachtingen met ontbijt. Wilt u meer weten? Onze specialist Tom Verhoef vertelt u er graag over.",
+    "fouten": []
+  },
+  {
+    "id": "F26",
+    "soort": "bericht aan reizigers",
+    "niveau": "makkelijk",
+    "tekst_met_fouten": "Beste reizigers,\n\nMorgen vertrekken we naar Chiang Mai. Het bus staat om 7.15 uur klaar voor het hotel, dus zet uw koffers uiterlijk om 7.00 uur in de lobby. De rit naar de lucht haven duurt ongeveer veertig minuten; de vlucht vertrekt om 10.05 uur en we zijn rond het middaguur in Chiang Mai.\n\nU word verzocht uw paspoort bij de hand te houden, want bij de incheckbalie wordt het ook voor de binnenlandse vlucht gecontroleerd. Vloeistoffen groter dan honderd milliliter moeten in de ruimbagage. Het ontbijt begint morgen een halfuur eerder als normaal, om 6.00 uur, zodat iedereen rustig kan eten.\n\nIn Chiang Mai worden we opgehaald door onze gids Nok. Zij brengt ons eerst naar het hotel, waar we de kamers rond twee uur kunnen betrekken. Daarna is de middag vrij; wie wil, kan met Nok mee naar de nachtmarkt. Tot morgen!\n\nSanne",
+    "tekst_correct": "Beste reizigers,\n\nMorgen vertrekken we naar Chiang Mai. De bus staat om 7.15 uur klaar voor het hotel, dus zet uw koffers uiterlijk om 7.00 uur in de lobby. De rit naar de luchthaven duurt ongeveer veertig minuten; de vlucht vertrekt om 10.05 uur en we zijn rond het middaguur in Chiang Mai.\n\nU wordt verzocht uw paspoort bij de hand te houden, want bij de incheckbalie wordt het ook voor de binnenlandse vlucht gecontroleerd. Vloeistoffen groter dan honderd milliliter moeten in de ruimbagage. Het ontbijt begint morgen een halfuur eerder dan normaal, om 6.00 uur, zodat iedereen rustig kan eten.\n\nIn Chiang Mai worden we opgehaald door onze gids Nok. Zij brengt ons eerst naar het hotel, waar we de kamers rond twee uur kunnen betrekken. Daarna is de middag vrij; wie wil, kan met Nok mee naar de nachtmarkt. Tot morgen!\n\nSanne",
+    "fouten": [
+      {
+        "fout": "Het bus staat",
+        "correctie": "De bus staat",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Bus' is een de-woord."
+      },
+      {
+        "fout": "de lucht haven duurt",
+        "correctie": "de luchthaven duurt",
+        "categorie": "aaneen/los",
+        "toelichting": "'Luchthaven' is een samenstelling en wordt aaneengeschreven."
+      },
+      {
+        "fout": "U word verzocht",
+        "correctie": "U wordt verzocht",
+        "categorie": "dt",
+        "toelichting": "Bij 'u' als onderwerp krijgt de persoonsvorm -t: u wordt."
+      },
+      {
+        "fout": "eerder als normaal",
+        "correctie": "eerder dan normaal",
+        "categorie": "als/dan",
+        "toelichting": "Na een vergrotende trap (eerder) hoort 'dan'."
+      }
+    ]
+  },
+  {
+    "id": "F27",
+    "soort": "klantmail",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Beste meneer en mevrouw Dekker,\n\nDank voor uw bericht van gisteren. Ik begrijp dat de wijziging van de vluchttijden onzeker voelt, zeker zo kort voor vertrek, en ik hoop u met deze mail een hart onder de riem te geven.\n\nDe nieuwe vertrektijd vanaf Schiphol is 11.40 uur in plaats van 9.15 uur. Dat betekent dat u pas 's avonds in Nairobi aankomt. Onze partner ter plaatse heeft de transfer verzet en ik heb aan hun doorgegeven dat u een lichte maaltijd wilt bij aankomst in de lodge. De eerste ochtend begint daardoor iets later, zodat u rustig kunt wennen en zich kunt aanpassen op het klimaat.\n\nDe data van de safaridagen in de Masai Mara is ongewijzigd: u rijdt op 12 maart met gids Daniel het reservaat in en keert op 15 maart terug naar Nairobi. Als kleine verassing voor het ongemak hebben wij een zonsopgangrit voor u toegevoegd, zonder extra kosten.\n\nMocht u nog vragen hebben, dan hoor ik het graag.\n\nMet vriendelijke groet,\nJoris Bakker\nReisbureau Zuidwind",
+    "tekst_correct": "Beste meneer en mevrouw Dekker,\n\nDank voor uw bericht van gisteren. Ik begrijp dat de wijziging van de vluchttijden onzeker voelt, zeker zo kort voor vertrek, en ik hoop u met deze mail een hart onder de riem te steken.\n\nDe nieuwe vertrektijd vanaf Schiphol is 11.40 uur in plaats van 9.15 uur. Dat betekent dat u pas 's avonds in Nairobi aankomt. Onze partner ter plaatse heeft de transfer verzet en ik heb aan hen doorgegeven dat u een lichte maaltijd wilt bij aankomst in de lodge. De eerste ochtend begint daardoor iets later, zodat u rustig kunt wennen en zich kunt aanpassen aan het klimaat.\n\nDe data van de safaridagen in de Masai Mara zijn ongewijzigd: u rijdt op 12 maart met gids Daniel het reservaat in en keert op 15 maart terug naar Nairobi. Als kleine verrassing voor het ongemak hebben wij een zonsopgangrit voor u toegevoegd, zonder extra kosten.\n\nMocht u nog vragen hebben, dan hoor ik het graag.\n\nMet vriendelijke groet,\nJoris Bakker\nReisbureau Zuidwind",
+    "fouten": [
+      {
+        "fout": "onder de riem te geven",
+        "correctie": "onder de riem te steken",
+        "categorie": "uitdrukking",
+        "toelichting": "De uitdrukking is 'iemand een hart onder de riem steken'; 'geven' is een contaminatie."
+      },
+      {
+        "fout": "aan hun doorgegeven",
+        "correctie": "aan hen doorgegeven",
+        "categorie": "hun/hen/zij",
+        "toelichting": "Na een voorzetsel is 'hen' de enige juiste vorm."
+      },
+      {
+        "fout": "aanpassen op het klimaat",
+        "correctie": "aanpassen aan het klimaat",
+        "categorie": "voorzetsel",
+        "toelichting": "'Zich aanpassen' gaat met 'aan'."
+      },
+      {
+        "fout": "Masai Mara is ongewijzigd",
+        "correctie": "Masai Mara zijn ongewijzigd",
+        "categorie": "congruentie",
+        "toelichting": "'Data' is het meervoud van 'datum'; de persoonsvorm moet meervoud zijn."
+      },
+      {
+        "fout": "kleine verassing voor",
+        "correctie": "kleine verrassing voor",
+        "categorie": "spelling",
+        "toelichting": "'Verrassing' (van verrassen) heeft dubbele r; 'verassing' betekent cremeren."
+      }
+    ]
+  },
+  {
+    "id": "F28",
+    "soort": "dagprogramma",
+    "niveau": "middel",
+    "tekst_met_fouten": "Dag 3 – Van Luang Prabang naar Nong Khiaw\n\nVandaag verruilt u de stad voor de rivier. Om halfnegen vertrekt de boot tocht over de Nam Ou, een rustige zijrivier van de Mekong. De eerste uren vaart u tussen kalkstenen rotsen en kleine dorpen, waar vissers hun netten uitgooien. Rond elf uur legt de boot aan bij een weverijdorp; de bewoners laten zien hoe zij zijde verven met planten uit de omgeving, en hun verkopen ook sjaals voor een eerlijke prijs.\n\nNa een lunch aan boord vaart u verder naar het noorden. Het gebeurd regelmatig dat de boot even stilligt om wachtende dorpelingen mee te nemen; dat hoort bij het reizen hier. Na drie korte stops komt u eventueel aan in Nong Khiaw, een dorp aan de voet van hoge kliffen.\n\nUw pension ligt aan het water en heeft eenvoudige, schone kamers met ventilator. De programma voor de avond is vrij. Wie nog energie heeft, klimt in drie kwartier naar het uitkijkpunt boven het dorp; het uitzicht bij zonsondergang is de moeite waard.",
+    "tekst_correct": "Dag 3 – Van Luang Prabang naar Nong Khiaw\n\nVandaag verruilt u de stad voor de rivier. Om halfnegen vertrekt de boottocht over de Nam Ou, een rustige zijrivier van de Mekong. De eerste uren vaart u tussen kalkstenen rotsen en kleine dorpen, waar vissers hun netten uitgooien. Rond elf uur legt de boot aan bij een weverijdorp; de bewoners laten zien hoe zij zijde verven met planten uit de omgeving, en zij verkopen ook sjaals voor een eerlijke prijs.\n\nNa een lunch aan boord vaart u verder naar het noorden. Het gebeurt regelmatig dat de boot even stilligt om wachtende dorpelingen mee te nemen; dat hoort bij het reizen hier. Na drie korte stops komt u uiteindelijk aan in Nong Khiaw, een dorp aan de voet van hoge kliffen.\n\nUw pension ligt aan het water en heeft eenvoudige, schone kamers met ventilator. Het programma voor de avond is vrij. Wie nog energie heeft, klimt in drie kwartier naar het uitkijkpunt boven het dorp; het uitzicht bij zonsondergang is de moeite waard.",
+    "fouten": [
+      {
+        "fout": "de boot tocht over",
+        "correctie": "de boottocht over",
+        "categorie": "aaneen/los",
+        "toelichting": "'Boottocht' is een samenstelling en wordt aaneengeschreven."
+      },
+      {
+        "fout": "en hun verkopen ook",
+        "correctie": "en zij verkopen ook",
+        "categorie": "hun/hen/zij",
+        "toelichting": "'Hun' kan geen onderwerp zijn; als onderwerp is 'zij' (of 'ze') juist."
+      },
+      {
+        "fout": "Het gebeurd regelmatig",
+        "correctie": "Het gebeurt regelmatig",
+        "categorie": "dt",
+        "toelichting": "Persoonsvorm tegenwoordige tijd, derde persoon enkelvoud: gebeurt; 'gebeurd' is het voltooid deelwoord."
+      },
+      {
+        "fout": "komt u eventueel aan",
+        "correctie": "komt u uiteindelijk aan",
+        "categorie": "anglicisme",
+        "toelichting": "'Eventueel' betekent 'mogelijk', niet 'uiteindelijk'; dit is een verwarring met het Engelse 'eventually'."
+      },
+      {
+        "fout": "De programma voor",
+        "correctie": "Het programma voor",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Programma' is een het-woord."
+      }
+    ]
+  },
+  {
+    "id": "F29",
+    "soort": "interne notitie",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Notitie – evaluatie zomerseizoen (concept)\n\nNu de laatste groepen terug zijn, wil ik een paar punten vastleggen voor het overleg van vrijdag. Allereerst de klachten: we hebben er negen ontvangen op 212 boekingen, wat lager is dan vorig jaar. Een van de klanten hebben expliciet laten weten dat de informatie over de visumaanvraag te laat kwam; dat moeten we structureel eerder versturen. Verder ergeren meerdere reizigers zich over de lange wachttijd bij de transfers in Lima, vooral bij avondaankomsten.\n\nWat de kosten betreft: de binnenlandse vluchten in Peru waren dit jaar bijna twee keer zo duur dan begroot, en we kunnen er niet vanuit gaan dat dat volgend jaar beter wordt. Ik stel voor om de nachttrein als alternatief op te nemen voor het traject Cusco–Puno.\n\nTen slotte de brochure. Patrick heeft tien varianten aangeleverd en inmiddels zien we door het bos de bomen niet meer; laten we vrijdag drie versies kiezen en de rest schrappen. Graag jullie reactie voor donderdag.",
+    "tekst_correct": "Notitie – evaluatie zomerseizoen (concept)\n\nNu de laatste groepen terug zijn, wil ik een paar punten vastleggen voor het overleg van vrijdag. Allereerst de klachten: we hebben er negen ontvangen op 212 boekingen, wat lager is dan vorig jaar. Een van de klanten heeft expliciet laten weten dat de informatie over de visumaanvraag te laat kwam; dat moeten we structureel eerder versturen. Verder ergeren meerdere reizigers zich aan de lange wachttijd bij de transfers in Lima, vooral bij avondaankomsten.\n\nWat de kosten betreft: de binnenlandse vluchten in Peru waren dit jaar bijna twee keer zo duur als begroot, en we kunnen er niet van uitgaan dat dat volgend jaar beter wordt. Ik stel voor om de nachttrein als alternatief op te nemen voor het traject Cusco–Puno.\n\nTen slotte de brochure. Patrick heeft tien varianten aangeleverd en inmiddels zien we door de bomen het bos niet meer; laten we vrijdag drie versies kiezen en de rest schrappen. Graag jullie reactie voor donderdag.",
+    "fouten": [
+      {
+        "fout": "Een van de klanten hebben",
+        "correctie": "Een van de klanten heeft",
+        "categorie": "congruentie",
+        "toelichting": "Het onderwerp is 'een' (enkelvoud); 'klanten' is een bijvoeglijke bepaling en bepaalt de persoonsvorm niet."
+      },
+      {
+        "fout": "zich over de lange",
+        "correctie": "zich aan de lange",
+        "categorie": "voorzetsel",
+        "toelichting": "'Zich ergeren' gaat met 'aan', niet met 'over'."
+      },
+      {
+        "fout": "zo duur dan begroot",
+        "correctie": "zo duur als begroot",
+        "categorie": "als/dan",
+        "toelichting": "Bij een gelijkheidsvergelijking (twee keer zo ... ) hoort 'als'."
+      },
+      {
+        "fout": "er niet vanuit gaan",
+        "correctie": "er niet van uitgaan",
+        "categorie": "aaneen/los",
+        "toelichting": "Het werkwoord is 'uitgaan' met het voornaamwoordelijk bijwoord 'ervan'; gescheiden wordt het 'er ... van uitgaan', niet 'vanuit gaan'."
+      },
+      {
+        "fout": "door het bos de bomen",
+        "correctie": "door de bomen het bos",
+        "categorie": "uitdrukking",
+        "toelichting": "De uitdrukking is 'door de bomen het bos niet meer zien'; de omgekeerde volgorde is fout."
+      }
+    ]
+  },
+  {
+    "id": "F30",
+    "soort": "reisbeschrijving",
+    "niveau": "middel",
+    "tekst_met_fouten": "Rondreis Portugal: van Porto naar de Algarve\n\nDeze achtdaagse autoreis brengt u van het noorden naar het zuiden van Portugal. U start in Porto, waar uw eerste accomodatie is gelokaliseerd in de wijk Ribeira, op loopafstand van de wijnhuizen aan de overkant van de Douro. Na twee nachten rijdt u via Coimbra, de oude universiteitsstad, naar Lissabon. Daar verblijft u drie nachten in een klein hotel in Alfama, de wijk met de smalle straatjes waar 's avonds fado klinkt.\n\nVanuit Lissabon maakt u een dagtocht naar Sintra; wie van tuinen en paleizen houd, is daar gemakkelijk een hele dag zoet. De laatste etappe voert u naar de Algarve, waar u de laatste twee nachten doorbrengt. Het strand die wij hiervoor hebben uitgekozen, Praia da Marinha, is beschut door hoge rotsen en bij laagwater kunt u er een paar grotten in lopen.\n\nDe reis is inclusief huurauto, zeven overnachtingen met ontbijt en een uitgebreide routebeschrijving. Prijs: vanaf 1.275 euro per persoon.",
+    "tekst_correct": "Rondreis Portugal: van Porto naar de Algarve\n\nDeze achtdaagse autoreis brengt u van het noorden naar het zuiden van Portugal. U start in Porto, waar uw eerste accommodatie is gelegen in de wijk Ribeira, op loopafstand van de wijnhuizen aan de overkant van de Douro. Na twee nachten rijdt u via Coimbra, de oude universiteitsstad, naar Lissabon. Daar verblijft u drie nachten in een klein hotel in Alfama, de wijk met de smalle straatjes waar 's avonds fado klinkt.\n\nVanuit Lissabon maakt u een dagtocht naar Sintra; wie van tuinen en paleizen houdt, is daar gemakkelijk een hele dag zoet. De laatste etappe voert u naar de Algarve, waar u de laatste twee nachten doorbrengt. Het strand dat wij hiervoor hebben uitgekozen, Praia da Marinha, is beschut door hoge rotsen en bij laagwater kunt u er een paar grotten in lopen.\n\nDe reis is inclusief huurauto, zeven overnachtingen met ontbijt en een uitgebreide routebeschrijving. Prijs: vanaf 1.275 euro per persoon.",
+    "fouten": [
+      {
+        "fout": "eerste accomodatie",
+        "correctie": "eerste accommodatie",
+        "categorie": "spelling",
+        "toelichting": "'Accommodatie' wordt met dubbele c én dubbele m geschreven."
+      },
+      {
+        "fout": "gelokaliseerd in de wijk",
+        "correctie": "gelegen in de wijk",
+        "categorie": "anglicisme",
+        "toelichting": "'Lokaliseren' betekent 'de plaats van iets bepalen/opsporen'; voor 'located' is 'gelegen' of 'ligt' het Nederlandse woord."
+      },
+      {
+        "fout": "paleizen houd, is",
+        "correctie": "paleizen houdt, is",
+        "categorie": "dt",
+        "toelichting": "'Wie' is derde persoon enkelvoud: houdt."
+      },
+      {
+        "fout": "Het strand die wij",
+        "correctie": "Het strand dat wij",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Strand' is een het-woord; het betrekkelijk voornaamwoord is dan 'dat'."
+      }
+    ]
+  },
+  {
+    "id": "F31",
+    "soort": "bericht aan reizigers",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Beste reizigers,\n\nEen korte update over morgen. De weersverwachting voor de Inca Trail is goed: droog, met in de ochtend wat mist in de vallei. Trek toch laag over laag aan, want het verschil tussen de koude start om zes uur en de middagzon is groot.\n\nDe dragers nemen uw plunjezak mee; die mag maximaal zes kilo wegen, inclusief slaapzak. Weeg hem vanavond op de weegschaal in de lobby, dan voorkomt u vertraging bij het controlepunt. Neem in uw dagrugzak in elk geval water, een regenjas, zonnebrandcrème en uw paspoort, want dat wordt bij de ingang van het park gecontroleerd.\n\nHet ontbijt staat om kwart over vijf klaar. De bus naar kilometer 82 vertrekt stipt om zes uur, dus wacht niet tot het laatste moment. Mocht u zich 's nachts niet lekker voelen, bel dan gerust naar mijn kamer, 214; liever een keer te veel dan te weinig.\n\nTot morgenvroeg,\nCarlos",
+    "tekst_correct": "Beste reizigers,\n\nEen korte update over morgen. De weersverwachting voor de Inca Trail is goed: droog, met in de ochtend wat mist in de vallei. Trek toch laag over laag aan, want het verschil tussen de koude start om zes uur en de middagzon is groot.\n\nDe dragers nemen uw plunjezak mee; die mag maximaal zes kilo wegen, inclusief slaapzak. Weeg hem vanavond op de weegschaal in de lobby, dan voorkomt u vertraging bij het controlepunt. Neem in uw dagrugzak in elk geval water, een regenjas, zonnebrandcrème en uw paspoort, want dat wordt bij de ingang van het park gecontroleerd.\n\nHet ontbijt staat om kwart over vijf klaar. De bus naar kilometer 82 vertrekt stipt om zes uur, dus wacht niet tot het laatste moment. Mocht u zich 's nachts niet lekker voelen, bel dan gerust naar mijn kamer, 214; liever een keer te veel dan te weinig.\n\nTot morgenvroeg,\nCarlos",
+    "fouten": []
+  },
+  {
+    "id": "F32",
+    "soort": "nieuwsbriefstukje",
+    "niveau": "makkelijk",
+    "tekst_met_fouten": "Vroegboekkorting op onze winterreizen\n\nVind u het ook zo fijn om in de donkere maanden naar de zon te kunnen? Tot en met 30 november ontvangt u 150 euro korting per persoon op alle winterreizen met vertrek tussen december en maart. Dat geldt voor rondreizen én voor een strand vakantie op bijvoorbeeld Sri Lanka of Zanzibar.\n\nOnze collega's Mirjam en Daan zijn in oktober zelf op Zanzibar geweest. Hun hebben de hotels aan de noordkust bezocht en kwamen terug met een duidelijke favoriet: het kleinschalige Kiwengwa Lodge, met twaalf bungalows direct aan het strand. Omdat we er nu een vaste overeenkomst mee hebben, is een week in deze lodge bij ons ruim honderd euro goedkoper als vorig jaar.\n\nWilt u een reisvoorstel ontvangen? Vul het formulier op onze website in of bel ons op werkdagen tussen 9.00 en 17.30 uur. Wij maken dan binnen twee werkdagen een voorstel op maat.",
+    "tekst_correct": "Vroegboekkorting op onze winterreizen\n\nVindt u het ook zo fijn om in de donkere maanden naar de zon te kunnen? Tot en met 30 november ontvangt u 150 euro korting per persoon op alle winterreizen met vertrek tussen december en maart. Dat geldt voor rondreizen én voor een strandvakantie op bijvoorbeeld Sri Lanka of Zanzibar.\n\nOnze collega's Mirjam en Daan zijn in oktober zelf op Zanzibar geweest. Zij hebben de hotels aan de noordkust bezocht en kwamen terug met een duidelijke favoriet: het kleinschalige Kiwengwa Lodge, met twaalf bungalows direct aan het strand. Omdat we er nu een vaste overeenkomst mee hebben, is een week in deze lodge bij ons ruim honderd euro goedkoper dan vorig jaar.\n\nWilt u een reisvoorstel ontvangen? Vul het formulier op onze website in of bel ons op werkdagen tussen 9.00 en 17.30 uur. Wij maken dan binnen twee werkdagen een voorstel op maat.",
+    "fouten": [
+      {
+        "fout": "Vind u het",
+        "correctie": "Vindt u het",
+        "categorie": "dt",
+        "toelichting": "Bij 'u' blijft de -t ook bij inversie staan: vindt u."
+      },
+      {
+        "fout": "een strand vakantie op",
+        "correctie": "een strandvakantie op",
+        "categorie": "aaneen/los",
+        "toelichting": "'Strandvakantie' is een samenstelling en wordt aaneengeschreven."
+      },
+      {
+        "fout": "Hun hebben de hotels",
+        "correctie": "Zij hebben de hotels",
+        "categorie": "hun/hen/zij",
+        "toelichting": "'Hun' kan geen onderwerp zijn; het onderwerp is 'zij'."
+      },
+      {
+        "fout": "goedkoper als vorig",
+        "correctie": "goedkoper dan vorig",
+        "categorie": "als/dan",
+        "toelichting": "Na een vergrotende trap (goedkoper) hoort 'dan'."
+      }
+    ]
+  },
+  {
+    "id": "F33",
+    "soort": "klantmail",
+    "niveau": "middel",
+    "tekst_met_fouten": "Beste meneer Haverkamp,\n\nHartelijk dank voor uw boeking van de rondreis door Japan in april. Hierbij ontvangt u de bevestiging en een overzicht van wat u van ons kunt verwachten.\n\nU heeft de aanbetaling van 900 euro vandaag betaalt; het restant van 3.580 euro verwachten wij uiterlijk 1 maart. Zodra de betaling binnen is, sturen wij u onmiddelijk de vouchers voor de hotels en de Japan Rail Pass. Het hotel die wij in Kyoto voor u hebben gereserveerd, ligt in de wijk Gion, op loopafstand van het station.\n\nOnze reisspecialist Daan is ten alle tijde bereikbaar voor vragen, ook tijdens de reis via het noodnummer in uw reisdocumenten. Mocht u bijzondere wensen hebben voor het eten, zoals een vegetarisch menu tijdens de overnachting in de ryokan in Hakone, geef dat dan uiterlijk twee weken voor vertrek aan ons door.\n\nWij wensen u alvast een mooie voorbereiding toe.\n\nMet vriendelijke groet,\nLotte Jansen\nReisbureau Zuidwind",
+    "tekst_correct": "Beste meneer Haverkamp,\n\nHartelijk dank voor uw boeking van de rondreis door Japan in april. Hierbij ontvangt u de bevestiging en een overzicht van wat u van ons kunt verwachten.\n\nU heeft de aanbetaling van 900 euro vandaag betaald; het restant van 3.580 euro verwachten wij uiterlijk 1 maart. Zodra de betaling binnen is, sturen wij u onmiddellijk de vouchers voor de hotels en de Japan Rail Pass. Het hotel dat wij in Kyoto voor u hebben gereserveerd, ligt in de wijk Gion, op loopafstand van het station.\n\nOnze reisspecialist Daan is te allen tijde bereikbaar voor vragen, ook tijdens de reis via het noodnummer in uw reisdocumenten. Mocht u bijzondere wensen hebben voor het eten, zoals een vegetarisch menu tijdens de overnachting in de ryokan in Hakone, geef dat dan uiterlijk twee weken voor vertrek aan ons door.\n\nWij wensen u alvast een mooie voorbereiding toe.\n\nMet vriendelijke groet,\nLotte Jansen\nReisbureau Zuidwind",
+    "fouten": [
+      {
+        "fout": "vandaag betaalt; het",
+        "correctie": "vandaag betaald; het",
+        "categorie": "dt",
+        "toelichting": "Na 'heeft' volgt het voltooid deelwoord 'betaald' (stam + d, volgens 't kofschip)."
+      },
+      {
+        "fout": "u onmiddelijk de",
+        "correctie": "u onmiddellijk de",
+        "categorie": "spelling",
+        "toelichting": "'Onmiddellijk' heeft dubbele l (middel + -lijk)."
+      },
+      {
+        "fout": "Het hotel die wij",
+        "correctie": "Het hotel dat wij",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Hotel' is een het-woord; het betrekkelijk voornaamwoord is 'dat'."
+      },
+      {
+        "fout": "ten alle tijde bereikbaar",
+        "correctie": "te allen tijde bereikbaar",
+        "categorie": "uitdrukking",
+        "toelichting": "De versteende uitdrukking luidt 'te allen tijde' (oude naamvalsvorm); 'ten alle tijde' is een verbastering."
+      }
+    ]
+  },
+  {
+    "id": "F34",
+    "soort": "dagprogramma",
+    "niveau": "middel",
+    "tekst_met_fouten": "Dag 6 – Wandeling naar de Perito Moreno-gletsjer\n\nVanochtend vertrekt u om acht uur vanuit El Calafate naar het nationaal park Los Glaciares. De rit duurt ruim een uur en voert langs het Argentino-meer. Bij aankomst loopt u eerst over de vlonderpaden naar de uitkijkpunten tegenover de gletsjerwand. De gids verteld onderweg hoe het ijs zich beweegt en waarom er regelmatig grote stukken afbreken.\n\nRond het middaguur stapt u aan boord van de boot die u naar de zuidkant van de gletsjer brengt. Daar krijgt u stijgijzers en begint de wandeling van ongeveer anderhalf uur over het ijs. Stevige wandel schoenen zijn verplicht; sandalen of gympen worden door de parkwachters geweigerd. Voor wie liever niet het ijs op gaat, is er een korte boswandeling langs het meer. De begeleiders blijven bij de aanlegsteiger en houden een tafel voor hun vrij in het restaurant aan het meer.\n\nSinds het weer in Patagonië snel kan omslaan, is een winddichte jas ook op zonnige dagen aan te raden. Om vijf uur bent u terug in het hotel.",
+    "tekst_correct": "Dag 6 – Wandeling naar de Perito Moreno-gletsjer\n\nVanochtend vertrekt u om acht uur vanuit El Calafate naar het nationaal park Los Glaciares. De rit duurt ruim een uur en voert langs het Argentino-meer. Bij aankomst loopt u eerst over de vlonderpaden naar de uitkijkpunten tegenover de gletsjerwand. De gids vertelt onderweg hoe het ijs zich beweegt en waarom er regelmatig grote stukken afbreken.\n\nRond het middaguur stapt u aan boord van de boot die u naar de zuidkant van de gletsjer brengt. Daar krijgt u stijgijzers en begint de wandeling van ongeveer anderhalf uur over het ijs. Stevige wandelschoenen zijn verplicht; sandalen of gympen worden door de parkwachters geweigerd. Voor wie liever niet het ijs op gaat, is er een korte boswandeling langs het meer. De begeleiders blijven bij de aanlegsteiger en houden een tafel voor hen vrij in het restaurant aan het meer.\n\nOmdat het weer in Patagonië snel kan omslaan, is een winddichte jas ook op zonnige dagen aan te raden. Om vijf uur bent u terug in het hotel.",
+    "fouten": [
+      {
+        "fout": "De gids verteld onderweg",
+        "correctie": "De gids vertelt onderweg",
+        "categorie": "dt",
+        "toelichting": "Persoonsvorm tegenwoordige tijd: vertelt; 'verteld' is het voltooid deelwoord."
+      },
+      {
+        "fout": "Stevige wandel schoenen zijn",
+        "correctie": "Stevige wandelschoenen zijn",
+        "categorie": "aaneen/los",
+        "toelichting": "'Wandelschoenen' is een samenstelling en wordt aaneengeschreven."
+      },
+      {
+        "fout": "tafel voor hun vrij",
+        "correctie": "tafel voor hen vrij",
+        "categorie": "hun/hen/zij",
+        "toelichting": "Na een voorzetsel is 'hen' de juiste vorm."
+      },
+      {
+        "fout": "Sinds het weer in",
+        "correctie": "Omdat het weer in",
+        "categorie": "anglicisme",
+        "toelichting": "'Sinds' duidt in het Nederlands alleen een tijdstip aan; als redengevend voegwoord ('since' = omdat) is het een anglicisme."
+      }
+    ]
+  },
+  {
+    "id": "F35",
+    "soort": "interne notitie",
+    "niveau": "makkelijk",
+    "tekst_met_fouten": "Korte notitie voor Marieke\n\nIk wordt morgen en overmorgen vervangen door Daan omdat ik naar de beurs in Utrecht ga. Hieronder wat je moet weten over de lopende dossiers.\n\nFamilie Vermeer (Costa Rica, vertrek 3 februari): het offerte is verstuurd, zij reageren waarschijnlijk deze week. De kosten voor de extra nacht in Tortuguero bedraagt 210 euro en zijn al meegenomen in de prijs. Als ze toch liever een andere lodge willen, overleg dan even met Daan; hij kent dat gebied goed.\n\nGroep Van Dam (Namibië, mei): anders als vorig jaar reizen ze dit keer met een eigen chauffeur in plaats van zelf te rijden. De huurauto's zijn daarom geannuleerd; de bevestiging daarvan zit in het dossier. De lokale partner stuurt deze week nog het aangepaste programma.\n\nVerder niets dringends. Bel me gerust als er iets is wat niet kan wachten.\n\nGroet,\nSanne",
+    "tekst_correct": "Korte notitie voor Marieke\n\nIk word morgen en overmorgen vervangen door Daan omdat ik naar de beurs in Utrecht ga. Hieronder wat je moet weten over de lopende dossiers.\n\nFamilie Vermeer (Costa Rica, vertrek 3 februari): de offerte is verstuurd, zij reageren waarschijnlijk deze week. De kosten voor de extra nacht in Tortuguero bedragen 210 euro en zijn al meegenomen in de prijs. Als ze toch liever een andere lodge willen, overleg dan even met Daan; hij kent dat gebied goed.\n\nGroep Van Dam (Namibië, mei): anders dan vorig jaar reizen ze dit keer met een eigen chauffeur in plaats van zelf te rijden. De huurauto's zijn daarom geannuleerd; de bevestiging daarvan zit in het dossier. De lokale partner stuurt deze week nog het aangepaste programma.\n\nVerder niets dringends. Bel me gerust als er iets is wat niet kan wachten.\n\nGroet,\nSanne",
+    "fouten": [
+      {
+        "fout": "Ik wordt morgen",
+        "correctie": "Ik word morgen",
+        "categorie": "dt",
+        "toelichting": "Eerste persoon enkelvoud krijgt alleen de stam: ik word."
+      },
+      {
+        "fout": "het offerte is",
+        "correctie": "de offerte is",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Offerte' is een de-woord."
+      },
+      {
+        "fout": "Tortuguero bedraagt 210",
+        "correctie": "Tortuguero bedragen 210",
+        "categorie": "congruentie",
+        "toelichting": "Het onderwerp 'de kosten' is meervoud; de persoonsvorm moet dan ook meervoud zijn."
+      },
+      {
+        "fout": "anders als vorig",
+        "correctie": "anders dan vorig",
+        "categorie": "als/dan",
+        "toelichting": "Na 'anders' volgt 'dan'."
+      }
+    ]
+  },
+  {
+    "id": "F36",
+    "soort": "nieuwsbriefstukje",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Namibië-special: nieuwe route langs de Skeleton Coast\n\nWij zijn trots over onze nieuwste rondreis door Namibië, die wij deze maand voor het eerst aanbieden. In zestien dagen reist u van Windhoek via de rode duinen van Sossusvlei naar de verlaten kust bij Swakopmund en verder naar het noorden, waar de Skeleton Coast begint. De vluchten naar Windhoek, die wij samen met onze partner in Kaapstad hebben vastgelegd, vertrekt op zaterdag vanaf Schiphol via Johannesburg.\n\nOmdat de wegen in het noorden na regen onbegaanbaar kunnen zijn, houden wij voor het laatste deel van de route een slag onder de arm: bij slecht weer rijdt u via Etosha terug in plaats van langs de kust. Uw chauffeur-gids beslist dat ter plaatse.\n\nHeeft u in de afgelopen twee jaar met ons gereisd? Dan heeft u nog een korting van 100 euro te goed op deze reis. Vermeld uw oude boekingsnummer bij uw aanvraag, dan verrekenen wij die automatisch.",
+    "tekst_correct": "Namibië-special: nieuwe route langs de Skeleton Coast\n\nWij zijn trots op onze nieuwste rondreis door Namibië, die wij deze maand voor het eerst aanbieden. In zestien dagen reist u van Windhoek via de rode duinen van Sossusvlei naar de verlaten kust bij Swakopmund en verder naar het noorden, waar de Skeleton Coast begint. De vluchten naar Windhoek, die wij samen met onze partner in Kaapstad hebben vastgelegd, vertrekken op zaterdag vanaf Schiphol via Johannesburg.\n\nOmdat de wegen in het noorden na regen onbegaanbaar kunnen zijn, houden wij voor het laatste deel van de route een slag om de arm: bij slecht weer rijdt u via Etosha terug in plaats van langs de kust. Uw chauffeur-gids beslist dat ter plaatse.\n\nHeeft u in de afgelopen twee jaar met ons gereisd? Dan heeft u nog een korting van 100 euro tegoed op deze reis. Vermeld uw oude boekingsnummer bij uw aanvraag, dan verrekenen wij die automatisch.",
+    "fouten": [
+      {
+        "fout": "trots over onze",
+        "correctie": "trots op onze",
+        "categorie": "voorzetsel",
+        "toelichting": "'Trots' gaat met 'op', niet met 'over'."
+      },
+      {
+        "fout": "vastgelegd, vertrekt op",
+        "correctie": "vastgelegd, vertrekken op",
+        "categorie": "congruentie",
+        "toelichting": "Het onderwerp 'de vluchten' is meervoud; de tussenzin verandert daar niets aan."
+      },
+      {
+        "fout": "slag onder de arm",
+        "correctie": "slag om de arm",
+        "categorie": "uitdrukking",
+        "toelichting": "De uitdrukking is 'een slag om de arm houden'."
+      },
+      {
+        "fout": "100 euro te goed op",
+        "correctie": "100 euro tegoed op",
+        "categorie": "aaneen/los",
+        "toelichting": "'Iets tegoed hebben' wordt aaneengeschreven; 'te goed' betekent 'te braaf/te veel goed'."
+      }
+    ]
+  },
+  {
+    "id": "F37",
+    "soort": "reisbeschrijving",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Winterse rondreis door Noord-Noorwegen\n\nTussen november en maart reist u met deze zevendaagse reis naar de Lofoten en Tromsø, op zoek naar het noorderlicht. U landt in Tromsø, waar u de eerste twee nachten verblijft in een hotel in het centrum. Vanuit de stad maakt u 's avonds een excursie met een lokale gids, die het weerbericht en de activiteit van de zon in de gaten houdt en u naar de plek met de beste kans op helder zicht brengt.\n\nDaarna vliegt u naar Leknes, op de Lofoten. U verblijft drie nachten in een rorbu, een traditionele vissershut aan het water, in het dorp Reine. Overdag wandelt u langs de fjorden of bezoekt u het vissersmuseum in Å; 's avonds is het strand bij Haukland een goede plek om naar de lucht te kijken.\n\nDe laatste nacht brengt u weer in Tromsø door. De reis is inclusief vluchten, zes overnachtingen met ontbijt, de noorderlichtexcursie en een huurauto op de Lofoten. Prijs vanaf 1.890 euro per persoon.",
+    "tekst_correct": "Winterse rondreis door Noord-Noorwegen\n\nTussen november en maart reist u met deze zevendaagse reis naar de Lofoten en Tromsø, op zoek naar het noorderlicht. U landt in Tromsø, waar u de eerste twee nachten verblijft in een hotel in het centrum. Vanuit de stad maakt u 's avonds een excursie met een lokale gids, die het weerbericht en de activiteit van de zon in de gaten houdt en u naar de plek met de beste kans op helder zicht brengt.\n\nDaarna vliegt u naar Leknes, op de Lofoten. U verblijft drie nachten in een rorbu, een traditionele vissershut aan het water, in het dorp Reine. Overdag wandelt u langs de fjorden of bezoekt u het vissersmuseum in Å; 's avonds is het strand bij Haukland een goede plek om naar de lucht te kijken.\n\nDe laatste nacht brengt u weer in Tromsø door. De reis is inclusief vluchten, zes overnachtingen met ontbijt, de noorderlichtexcursie en een huurauto op de Lofoten. Prijs vanaf 1.890 euro per persoon.",
+    "fouten": []
+  },
+  {
+    "id": "F38",
+    "soort": "bericht aan reizigers",
+    "niveau": "middel",
+    "tekst_met_fouten": "Beste reizigers,\n\nVanavond sluiten we de dag af met een barbeque op het strand bij het hotel. Vanaf halfzeven staan de tafels klaar; het restaurant die de maaltijd verzorgt, houdt rekening met de dieetwensen die u bij de boeking heeft doorgegeven. Neem gerust een trui mee, want zodra de zon weg is, koelt het snel af.\n\nEven terugkomend op vanochtend: de kapitein verwachte rustig water, maar de golven waren toch hoger dan voorspeld. Ik begrijp dat een paar mensen daar last van hebben gehad. Voor de boottocht van overmorgen hebben we een grotere boot geregeld, en de schipper houdt het weerbericht in de gaten.\n\nMorgen is een vrije dag. Wie wil, kan met gids Pedro en zijn collega mee naar de markt in de stad; zij gaan om negen uur en u kunt met hun meerijden in de bus van het hotel. Laat het me vanavond weten, dan weet ik hoeveel plaatsen we nodig hebben.\n\nTot straks,\nCarla",
+    "tekst_correct": "Beste reizigers,\n\nVanavond sluiten we de dag af met een barbecue op het strand bij het hotel. Vanaf halfzeven staan de tafels klaar; het restaurant dat de maaltijd verzorgt, houdt rekening met de dieetwensen die u bij de boeking heeft doorgegeven. Neem gerust een trui mee, want zodra de zon weg is, koelt het snel af.\n\nEven terugkomend op vanochtend: de kapitein verwachtte rustig water, maar de golven waren toch hoger dan voorspeld. Ik begrijp dat een paar mensen daar last van hebben gehad. Voor de boottocht van overmorgen hebben we een grotere boot geregeld, en de schipper houdt het weerbericht in de gaten.\n\nMorgen is een vrije dag. Wie wil, kan met gids Pedro en zijn collega mee naar de markt in de stad; zij gaan om negen uur en u kunt met hen meerijden in de bus van het hotel. Laat het me vanavond weten, dan weet ik hoeveel plaatsen we nodig hebben.\n\nTot straks,\nCarla",
+    "fouten": [
+      {
+        "fout": "een barbeque op",
+        "correctie": "een barbecue op",
+        "categorie": "spelling",
+        "toelichting": "De Woordenlijst kent alleen 'barbecue'; 'barbeque' is een verkeerde spelling."
+      },
+      {
+        "fout": "het restaurant die de",
+        "correctie": "het restaurant dat de",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Restaurant' is een het-woord; het betrekkelijk voornaamwoord is 'dat'."
+      },
+      {
+        "fout": "kapitein verwachte rustig",
+        "correctie": "kapitein verwachtte rustig",
+        "categorie": "spelling",
+        "toelichting": "Verleden tijd van 'verwachten' is 'verwachtte' (stam verwacht + te); 'verwachte' is alleen het bijvoeglijk gebruikte deelwoord."
+      },
+      {
+        "fout": "met hun meerijden",
+        "correctie": "met hen meerijden",
+        "categorie": "hun/hen/zij",
+        "toelichting": "Na een voorzetsel is 'hen' de juiste vorm."
+      }
+    ]
+  },
+  {
+    "id": "F39",
+    "soort": "klantmail",
+    "niveau": "moeilijk",
+    "tekst_met_fouten": "Beste mevrouw De Groot,\n\nDank voor uw mail. Ik begrijp dat de wisseling van gids in Ecuador u onaangenaam verraste, en ik wil daar open over zijn: de communicatie daarover vanuit ons kantoor had beter gemoeten. Wij steken de hand in eigen borst en hebben de procedure inmiddels aangepast, zodat reizigers zo'n wijziging voortaan direct van ons horen.\n\nVoor het vervolg van uw reis is het volgende geregeld. De reeks excursies die u voor de Galápagoseilanden heeft gekozen, zijn ongewijzigd; u vaart op 18 mei met de Santa Lucía en keert op 22 mei terug naar Quito. Uw nieuwe gids, Mateo, spreekt vloeiend Engels en kent de eilanden even goed dan zijn voorganger. Hij neemt op 17 mei contact met u op in het hotel.\n\nAls blijk van waardering voor uw geduld mag u kosteloos deelnemen in de kookworkshop in Quito op 23 mei. Laat mij weten of u daar gebruik van wilt maken.\n\nMet vriendelijke groet,\nJoris Bakker\nReisbureau Zuidwind",
+    "tekst_correct": "Beste mevrouw De Groot,\n\nDank voor uw mail. Ik begrijp dat de wisseling van gids in Ecuador u onaangenaam verraste, en ik wil daar open over zijn: de communicatie daarover vanuit ons kantoor had beter gemoeten. Wij steken de hand in eigen boezem en hebben de procedure inmiddels aangepast, zodat reizigers zo'n wijziging voortaan direct van ons horen.\n\nVoor het vervolg van uw reis is het volgende geregeld. De reeks excursies die u voor de Galápagoseilanden heeft gekozen, is ongewijzigd; u vaart op 18 mei met de Santa Lucía en keert op 22 mei terug naar Quito. Uw nieuwe gids, Mateo, spreekt vloeiend Engels en kent de eilanden even goed als zijn voorganger. Hij neemt op 17 mei contact met u op in het hotel.\n\nAls blijk van waardering voor uw geduld mag u kosteloos deelnemen aan de kookworkshop in Quito op 23 mei. Laat mij weten of u daar gebruik van wilt maken.\n\nMet vriendelijke groet,\nJoris Bakker\nReisbureau Zuidwind",
+    "fouten": [
+      {
+        "fout": "in eigen borst",
+        "correctie": "in eigen boezem",
+        "categorie": "uitdrukking",
+        "toelichting": "De uitdrukking luidt 'de hand in eigen boezem steken'."
+      },
+      {
+        "fout": "gekozen, zijn ongewijzigd",
+        "correctie": "gekozen, is ongewijzigd",
+        "categorie": "congruentie",
+        "toelichting": "Het onderwerp is 'de reeks' (enkelvoud); 'excursies' is een nabepaling en bepaalt de persoonsvorm niet."
+      },
+      {
+        "fout": "even goed dan zijn",
+        "correctie": "even goed als zijn",
+        "categorie": "als/dan",
+        "toelichting": "Bij een gelijkheidsvergelijking ('even ... als') hoort 'als'."
+      },
+      {
+        "fout": "deelnemen in de kookworkshop",
+        "correctie": "deelnemen aan de kookworkshop",
+        "categorie": "voorzetsel",
+        "toelichting": "'Deelnemen' gaat met 'aan'."
+      }
+    ]
+  },
+  {
+    "id": "F40",
+    "soort": "dagprogramma",
+    "niveau": "middel",
+    "tekst_met_fouten": "Dag 9 – Door het Atlasgebergte naar Marrakech\n\nNa een vroeg ontbijt in de kasba van Skoura rijd de chauffeur u via de Tizi n'Tichka-pas naar Marrakech. De weg slingert door de gebergte en biedt bij elke bocht een ander uitzicht; onderweg stopt u enkele keren om foto's te maken. Rond het middaguur lunchen we in het dorp Telouet, waar u de vervallen kasba van de familie Glaoui bezoekt. De tegels en het houtsnijwerk laten zien dat het bouwen ervan destijds duur gekost heeft.\n\nAan het begin van de middag komt u aan in Marrakech. In de medina wachten de twee lokale gidsen op u bij de Koutoubia-moskee; u herkent hun aan de blauwe polo met het logo van ons bureau. Zij nemen u mee door de souks en eindigen op het Djemaa el Fna-plein, waar u de zons ondergang meemaakt vanaf een dakterras.\n\nHet diner is vanavond vrij. Uw riad ligt op vijf minuten lopen van het plein; de gids brengt u er na afloop naartoe.",
+    "tekst_correct": "Dag 9 – Door het Atlasgebergte naar Marrakech\n\nNa een vroeg ontbijt in de kasba van Skoura rijdt de chauffeur u via de Tizi n'Tichka-pas naar Marrakech. De weg slingert door het gebergte en biedt bij elke bocht een ander uitzicht; onderweg stopt u enkele keren om foto's te maken. Rond het middaguur lunchen we in het dorp Telouet, waar u de vervallen kasba van de familie Glaoui bezoekt. De tegels en het houtsnijwerk laten zien dat het bouwen ervan destijds veel gekost heeft.\n\nAan het begin van de middag komt u aan in Marrakech. In de medina wachten de twee lokale gidsen op u bij de Koutoubia-moskee; u herkent hen aan de blauwe polo met het logo van ons bureau. Zij nemen u mee door de souks en eindigen op het Djemaa el Fna-plein, waar u de zonsondergang meemaakt vanaf een dakterras.\n\nHet diner is vanavond vrij. Uw riad ligt op vijf minuten lopen van het plein; de gids brengt u er na afloop naartoe.",
+    "fouten": [
+      {
+        "fout": "Skoura rijd de chauffeur",
+        "correctie": "Skoura rijdt de chauffeur",
+        "categorie": "dt",
+        "toelichting": "Derde persoon enkelvoud: rijdt."
+      },
+      {
+        "fout": "door de gebergte en",
+        "correctie": "door het gebergte en",
+        "categorie": "de/het-die/dat",
+        "toelichting": "'Gebergte' is een het-woord."
+      },
+      {
+        "fout": "destijds duur gekost",
+        "correctie": "destijds veel gekost",
+        "categorie": "uitdrukking",
+        "toelichting": "'Duur kosten' is een contaminatie van 'veel kosten' en 'duur zijn'."
+      },
+      {
+        "fout": "u herkent hun aan",
+        "correctie": "u herkent hen aan",
+        "categorie": "hun/hen/zij",
+        "toelichting": "Als lijdend voorwerp is alleen 'hen' juist; 'hun' is meewerkend voorwerp of bezittelijk."
+      },
+      {
+        "fout": "de zons ondergang meemaakt",
+        "correctie": "de zonsondergang meemaakt",
+        "categorie": "aaneen/los",
+        "toelichting": "'Zonsondergang' is één samenstelling en wordt aaneengeschreven."
+      }
+    ]
+  }
+]

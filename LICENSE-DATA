@@ -1,0 +1,16 @@
+The task sets in config/ and the results in results/ are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 The NL-LLM-test contributors
+
+You may share and adapt them for any purpose, including commercially, as long as you give
+appropriate credit ("NL-LLM-test", with a link to
+https://github.com/Tmirage/nl-llm-test), provide a link to the license, and indicate
+if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The answers in results/ were written by the language models named in each file; they are
+included as research data.
+
+The code (everything else) is under the MIT License in LICENSE.
