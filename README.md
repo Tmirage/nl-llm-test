@@ -50,6 +50,7 @@ What the results mean, per error category and per model, is on
 | [Gemma 4 31B QAT](results/v1/r16-google-gemma-4-31b-qat.json) | local | 18.9 GB | Q4_0 | 29.3 | 78.2% | 16.7% (16.7% / 0.0%) | 97.0% | 0.28 | 0.0 | 60/60 |
 | [Nemotron 3.5 Super VL](results/v1/r10-nvidia-nemotron-3-5-super-vl.json) | local | 71.8 GB | Q4_K_M | 66.4 | 77.5% | 66.7% (50.0% / 16.7%) | 98.5% | 0.11 | 0.0 | 60/60 |
 | [Mistral Small (2603)](results/v1/r29-mistral-small-2603.json) | Mistral API | – | – | – | 76.1% | 61.1% (11.1% / 50.0%) | 89.6% | 0.51 | 0.7 | 180/180 |
+| [Claude Haiku 4.5](results/v1/r35-claude-haiku-4-5-20251001.json) | Anthropic API | – | – | – | 75.4% | 66.7% (50.0% / 16.7%) | 90.7% | 1.3 | 1.1 | 60/60 |
 | [Gemma 3 27B](results/v1/r07-google-gemma-3-27b.json) | local | 16.9 GB | 4bit | 36.8 | 74.6% | 100.0% (83.3% / 16.7%) | 94.4% | 0.92 | 1.65 | 60/60 |
 | [Qwen3.8 27B](results/v1/r12-qwen-qwen3-8-27b.json) | local | 29.5 GB | 8bit | 21.6 | 72.5% | 66.7% (66.7% / 0.0%) | 97.4% | 0.54 | 0.0 | 60/60 |
 | [Beek I1](results/v1/r30-beek-i1.json) | local | 22.4 GB | Q6_K | 52.7 | 70.4% | 83.3% (83.3% / 0.0%) | 98.1% | 0.76 | 0.0 | 60/60 |

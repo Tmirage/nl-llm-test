@@ -1464,6 +1464,92 @@
    }
   },
   {
+   "id": "r35",
+   "model": "Claude Haiku 4.5",
+   "model_id": "claude-haiku-4-5-20251001",
+   "provider": "anthropic",
+   "provider_name": "Anthropic",
+   "local": false,
+   "weights_gb": null,
+   "quantization": null,
+   "params": null,
+   "format": null,
+   "tokens_per_second": null,
+   "first_token_s": null,
+   "load_s": null,
+   "rounds": 1,
+   "answers_good": 60,
+   "answers_expected": 60,
+   "fixed_pct": 75.4,
+   "overcorrection_pct": 66.7,
+   "clean_changed_words_pct": 50.0,
+   "clean_changed_format_pct": 16.7,
+   "extra_per_text": 0.25,
+   "facts_pct": 90.7,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "language_errors_per_100": 1.3,
+   "unnatural_per_text": 2.4,
+   "invented_per_text": 1.1,
+   "forbidden_per_text": 0.15,
+   "median_seconds_per_answer": 2.7,
+   "task_set": "v1",
+   "finished_on": "2026-11-27",
+   "file": "results/v1/r35-claude-haiku-4-5-20251001.json",
+   "per_category": {
+    "dt": {
+     "planted": 19,
+     "fixed": 17,
+     "fixed_pct": 89.5
+    },
+    "hun/hen/zij": {
+     "planted": 13,
+     "fixed": 10,
+     "fixed_pct": 76.9
+    },
+    "als/dan": {
+     "planted": 12,
+     "fixed": 12,
+     "fixed_pct": 100.0
+    },
+    "aaneen/los": {
+     "planted": 21,
+     "fixed": 17,
+     "fixed_pct": 81.0
+    },
+    "anglicisme": {
+     "planted": 9,
+     "fixed": 2,
+     "fixed_pct": 22.2
+    },
+    "uitdrukking": {
+     "planted": 13,
+     "fixed": 4,
+     "fixed_pct": 30.8
+    },
+    "congruentie": {
+     "planted": 12,
+     "fixed": 11,
+     "fixed_pct": 91.7
+    },
+    "voorzetsel": {
+     "planted": 13,
+     "fixed": 9,
+     "fixed_pct": 69.2
+    },
+    "spelling": {
+     "planted": 12,
+     "fixed": 9,
+     "fixed_pct": 75.0
+    },
+    "de/het-die/dat": {
+     "planted": 18,
+     "fixed": 16,
+     "fixed_pct": 88.9
+    }
+   }
+  },
+  {
    "id": "r07",
    "model": "Gemma 3 27B",
    "model_id": "google/gemma-3-27b",
@@ -2413,53 +2499,53 @@
  "categories": [
   {
    "category": "dt",
-   "models": 28,
+   "models": 29,
    "mean_fixed_pct": 89.1
   },
   {
    "category": "hun/hen/zij",
-   "models": 28,
-   "mean_fixed_pct": 73.1
+   "models": 29,
+   "mean_fixed_pct": 73.2
   },
   {
    "category": "als/dan",
-   "models": 28,
-   "mean_fixed_pct": 88.2
+   "models": 29,
+   "mean_fixed_pct": 88.6
   },
   {
    "category": "aaneen/los",
-   "models": 28,
-   "mean_fixed_pct": 78.6
+   "models": 29,
+   "mean_fixed_pct": 78.7
   },
   {
    "category": "anglicisme",
-   "models": 28,
-   "mean_fixed_pct": 37.0
+   "models": 29,
+   "mean_fixed_pct": 36.5
   },
   {
    "category": "uitdrukking",
-   "models": 28,
-   "mean_fixed_pct": 40.7
+   "models": 29,
+   "mean_fixed_pct": 40.4
   },
   {
    "category": "congruentie",
-   "models": 28,
-   "mean_fixed_pct": 84.1
+   "models": 29,
+   "mean_fixed_pct": 84.4
   },
   {
    "category": "voorzetsel",
-   "models": 28,
-   "mean_fixed_pct": 66.8
+   "models": 29,
+   "mean_fixed_pct": 66.9
   },
   {
    "category": "spelling",
-   "models": 28,
-   "mean_fixed_pct": 67.0
+   "models": 29,
+   "mean_fixed_pct": 67.2
   },
   {
    "category": "de/het-die/dat",
-   "models": 28,
-   "mean_fixed_pct": 90.7
+   "models": 29,
+   "mean_fixed_pct": 90.6
   }
  ]
 }
