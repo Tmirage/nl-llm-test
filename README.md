@@ -132,6 +132,7 @@ in the data, and a good answer says so instead of inventing it.
 | [Beek I1](results/data1/r43-beek-i1.json) | local | 22.4 GB | 3.24 | 0.07 | 0.0 | 100.0% | 15/15 |
 | [Ministral 14b (2512)](results/data1/r58-ministral-14b-2512.json) | Mistral API | – | 4.28 | 1.2 | 0.07 | 92.7% | 15/15 |
 | [Claude Haiku 4.5](results/data1/r46-claude-haiku-4-5-20251001.json) | Anthropic API | – | 4.38 | 0.33 | 0.0 | 100.0% | 15/15 |
+| [Glm 4.7 Flash](results/data1/r38-zai-org-glm-4-7-flash.json) | local | 31.8 GB | 4.4 | 0.33 | 0.0 | 92.7% | 15/15 |
 | [Codestral (2508)](results/data1/r55-codestral-2508.json) | Mistral API | – | 4.54 | 0.73 | 0.13 | 90.2% | 15/15 |
 | [Muse Glimmer](results/data1/r41-meta-muse-glimmer.json) | local | 18.2 GB | 4.59 | 0.07 | 0.0 | 100.0% | 15/15 |
 | [Ministral 3b (2512)](results/data1/r53-ministral-3b-2512.json) | Mistral API | – | 5.44 | 1.4 | 0.13 | 82.9% | 15/15 |
