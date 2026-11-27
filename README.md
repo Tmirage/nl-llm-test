@@ -4,6 +4,12 @@
 > the test itself is Dutch: the tasks, the prompts the models receive and the judge's instructions
 > are in Dutch, because that is what is being measured.
 
+**Nederlands:** welk AI-model schrijft het beste Nederlands? NL-LLM-test is een open benchmark
+die meet hoe goed taalmodellen (LLM's) Nederlandse teksten verbeteren en zelf schrijven: van
+ChatGPT en Claude tot de gekwantiseerde modellen die je lokaal draait in LM Studio of Ollama. Alle
+taken, de code en elk antwoord staan hier, en iedereen kan de uitslag narekenen. Uitleg en de
+interactieve uitslag staan op [allsubjectsmatter.nl/nl/taaltoets](https://www.allsubjectsmatter.nl/nl/taaltoets/).
+
 How well do language models correct and write Dutch, in the version you can run yourself?
 Existing leaderboards measure the full model in English, or Dutch knowledge and reading
 comprehension. This test measures what you notice when you let a model produce Dutch text: does it
