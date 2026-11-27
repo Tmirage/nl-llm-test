@@ -13,7 +13,16 @@ Everything is here: the tasks with their answer key, the exact prompts, the code
 every answer of every model with what was marked in it. Every number in the table can be traced
 back to a sentence in an answer, and anyone can recompute it (`python taaltoets.py verify`).
 
+**Read the results, explained and interactive, on the blog:**
+[allsubjectsmatter.nl/taaltoets](https://www.allsubjectsmatter.nl/taaltoets/) (in Dutch:
+[allsubjectsmatter.nl/nl/taaltoets](https://www.allsubjectsmatter.nl/nl/taaltoets/)). There you can
+sort, filter by memory size and compare models side by side. This repository is the data and the
+code behind that page.
+
 ## Results
+
+What the results mean, per error category and per model, is on
+[the blog](https://www.allsubjectsmatter.nl/taaltoets/).
 
 <!-- RESULTS:BEGIN -->
 | Model | Runs on | Weights | Quantisation | Tokens/s | Errors fixed | Clean text changed (words / format only) | Facts included | Language errors per 100 words | Invented per text | Answers |
