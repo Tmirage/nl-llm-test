@@ -8,7 +8,7 @@
 die meet hoe goed taalmodellen (LLM's) Nederlandse teksten verbeteren en zelf schrijven: van
 ChatGPT en Claude tot de gekwantiseerde modellen die je lokaal draait in LM Studio of Ollama. Alle
 taken, de code en elk antwoord staan hier, en iedereen kan de uitslag narekenen. Uitleg en de
-interactieve uitslag staan op [allsubjectsmatter.nl/nl/taaltoets](https://www.allsubjectsmatter.nl/nl/taaltoets/).
+interactieve uitslag staan op [allsubjectsmatter.nl/nl/welk-ai-model-schrijft-het-beste-nederlands](https://www.allsubjectsmatter.nl/nl/welk-ai-model-schrijft-het-beste-nederlands/).
 
 How well do language models correct and write Dutch, in the version you can run yourself?
 Existing leaderboards measure the full model in English, or Dutch knowledge and reading
@@ -20,15 +20,15 @@ every answer of every model with what was marked in it. Every number in the tabl
 back to a sentence in an answer, and anyone can recompute it (`python taaltoets.py verify`).
 
 **Read the results, explained and interactive, on the blog:**
-[allsubjectsmatter.nl/taaltoets](https://www.allsubjectsmatter.nl/taaltoets/) (in Dutch:
-[allsubjectsmatter.nl/nl/taaltoets](https://www.allsubjectsmatter.nl/nl/taaltoets/)). There you can
+[allsubjectsmatter.nl/which-ai-model-writes-the-best-dutch](https://www.allsubjectsmatter.nl/which-ai-model-writes-the-best-dutch/) (in Dutch:
+[allsubjectsmatter.nl/nl/welk-ai-model-schrijft-het-beste-nederlands](https://www.allsubjectsmatter.nl/nl/welk-ai-model-schrijft-het-beste-nederlands/)). There you can
 sort, filter by memory size and compare models side by side. This repository is the data and the
 code behind that page.
 
 ## Results
 
 What the results mean, per error category and per model, is on
-[the blog](https://www.allsubjectsmatter.nl/taaltoets/).
+[the blog](https://www.allsubjectsmatter.nl/which-ai-model-writes-the-best-dutch/).
 
 <!-- RESULTS:BEGIN -->
 | Model | Runs on | Weights | Quantisation | Tokens/s | Errors fixed | Clean text changed (words / format only) | Facts included | Language errors per 100 words | Invented per text | Answers |
