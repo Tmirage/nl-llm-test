@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "models": [
   {
    "id": "r34",
@@ -2003,6 +2003,93 @@
    }
   },
   {
+   "id": "r64",
+   "model": "Gemma 4 12B QAT",
+   "model_id": "google/gemma-4-12b-qat",
+   "provider": null,
+   "provider_name": null,
+   "local": true,
+   "weights_gb": 7.2,
+   "quantization": "Q4_0",
+   "params": "12B",
+   "format": "gguf",
+   "tokens_per_second": 58.1,
+   "first_token_s": 0.8,
+   "load_s": 3,
+   "rounds": 1,
+   "answers_good": 50,
+   "answers_expected": 60,
+   "fixed_pct": 62.5,
+   "overcorrection_pct": 20.0,
+   "clean_changed_words_pct": 20.0,
+   "clean_changed_format_pct": 0.0,
+   "extra_per_text": 0.23,
+   "facts_pct": 97.8,
+   "too_long_pct": 0.0,
+   "form_errors": 0,
+   "writing_errors_per_100": 2.54,
+   "language_errors_per_100": 0.58,
+   "unnatural_per_text": 1.7,
+   "invented_per_text": 0.1,
+   "forbidden_per_text": 0.0,
+   "median_seconds_per_answer": 23.1,
+   "task_set": "v1",
+   "finished_on": "2026-11-28",
+   "file": "results/v1/r64-google-gemma-4-12b-qat.json",
+   "per_category": {
+    "dt": {
+     "planted": 14,
+     "fixed": 14,
+     "fixed_pct": 100.0
+    },
+    "hun/hen/zij": {
+     "planted": 8,
+     "fixed": 6,
+     "fixed_pct": 75.0
+    },
+    "als/dan": {
+     "planted": 8,
+     "fixed": 5,
+     "fixed_pct": 62.5
+    },
+    "aaneen/los": {
+     "planted": 16,
+     "fixed": 8,
+     "fixed_pct": 50.0
+    },
+    "anglicisme": {
+     "planted": 5,
+     "fixed": 0,
+     "fixed_pct": 0.0
+    },
+    "uitdrukking": {
+     "planted": 9,
+     "fixed": 0,
+     "fixed_pct": 0.0
+    },
+    "congruentie": {
+     "planted": 9,
+     "fixed": 9,
+     "fixed_pct": 100.0
+    },
+    "voorzetsel": {
+     "planted": 10,
+     "fixed": 3,
+     "fixed_pct": 30.0
+    },
+    "spelling": {
+     "planted": 11,
+     "fixed": 6,
+     "fixed_pct": 54.5
+    },
+    "de/het-die/dat": {
+     "planted": 14,
+     "fixed": 14,
+     "fixed_pct": 100.0
+    }
+   }
+  },
+  {
    "id": "r02",
    "model": "Ministral 3b (2512)",
    "model_id": "ministral-3b-2512",
@@ -2528,53 +2615,53 @@
  "categories": [
   {
    "category": "dt",
-   "models": 29,
-   "mean_fixed_pct": 89.1
+   "models": 30,
+   "mean_fixed_pct": 89.5
   },
   {
    "category": "hun/hen/zij",
-   "models": 29,
-   "mean_fixed_pct": 73.2
+   "models": 30,
+   "mean_fixed_pct": 73.3
   },
   {
    "category": "als/dan",
-   "models": 29,
-   "mean_fixed_pct": 88.6
+   "models": 30,
+   "mean_fixed_pct": 87.7
   },
   {
    "category": "aaneen/los",
-   "models": 29,
-   "mean_fixed_pct": 78.7
+   "models": 30,
+   "mean_fixed_pct": 77.7
   },
   {
    "category": "anglicisme",
-   "models": 29,
-   "mean_fixed_pct": 36.5
+   "models": 30,
+   "mean_fixed_pct": 35.3
   },
   {
    "category": "uitdrukking",
-   "models": 29,
-   "mean_fixed_pct": 40.4
+   "models": 30,
+   "mean_fixed_pct": 39.1
   },
   {
    "category": "congruentie",
-   "models": 29,
-   "mean_fixed_pct": 84.4
+   "models": 30,
+   "mean_fixed_pct": 84.9
   },
   {
    "category": "voorzetsel",
-   "models": 29,
-   "mean_fixed_pct": 66.9
+   "models": 30,
+   "mean_fixed_pct": 65.7
   },
   {
    "category": "spelling",
-   "models": 29,
-   "mean_fixed_pct": 67.2
+   "models": 30,
+   "mean_fixed_pct": 66.8
   },
   {
    "category": "de/het-die/dat",
-   "models": 29,
-   "mean_fixed_pct": 90.6
+   "models": 30,
+   "mean_fixed_pct": 90.9
   }
  ],
  "extra_sets": {

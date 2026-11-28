@@ -22,6 +22,7 @@ r12,Qwen3.8 27B,qwen/qwen3.8-27b,,,True,29.5,8bit,27B,mlx,21.6,0.7,10,1,60,60,72
 r30,Beek I1,beek-i1,,,True,22.4,Q6_K,27B,gguf,52.7,0.5,5,1,60,60,70.4,83.3,83.3,0.0,1.4,98.1,0.0,0,3.22,0.76,2.1,0.0,0.0,154.8,v1,2026-11-27,results/v1/r30-beek-i1.json
 r05,GPT-OSS 120B,openai/gpt-oss-120b,,,True,63.4,MXFP4,120B,gguf,79.6,0.4,,3,180,180,67.6,83.3,77.8,5.6,1.18,89.9,0.0,12,3.6,1.04,2.47,0.7,0.08,4.2,v1,2026-10-29,results/v1/r05-openai-gpt-oss-120b.json
 r14,Gemma 4 12B,google/gemma-4-12b,,,True,,,,,,,,1,60,60,64.8,16.7,16.7,0.0,0.33,97.0,0.0,0,2.79,0.55,2.05,0.0,0.0,30.8,v1,2026-11-02,results/v1/r14-google-gemma-4-12b.json
+r64,Gemma 4 12B QAT,google/gemma-4-12b-qat,,,True,7.2,Q4_0,12B,gguf,58.1,0.8,3,1,50,60,62.5,20.0,20.0,0.0,0.23,97.8,0.0,0,2.54,0.58,1.7,0.1,0.0,23.1,v1,2026-11-28,results/v1/r64-google-gemma-4-12b-qat.json
 r02,Ministral 3b (2512),ministral-3b-2512,mistral,Mistral,False,,,,,,,,3,180,180,58.7,100.0,83.3,16.7,2.49,81.4,3.3,47,6.32,2.63,2.98,1.35,0.18,1.4,v1,2026-10-29,results/v1/r02-ministral-3b-2512.json
 r13,Flint,recursivesi/flint,,,True,24.2,Q4_K_M,40B,gguf,,,,1,60,60,57.0,100.0,100.0,0.0,4.97,96.3,0.0,0,5.56,1.58,3.65,0.15,0.0,141.6,v1,2026-11-02,results/v1/r13-recursivesi-flint.json
 r25,Ministral 14b (2512),ministral-14b-2512,mistral,Mistral,False,,,,,,,,3,180,180,56.1,77.8,22.2,55.6,1.22,89.4,0.0,1,4.04,1.03,2.73,1.25,0.2,7.0,v1,2026-10-30,results/v1/r25-ministral-14b-2512.json

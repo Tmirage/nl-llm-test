@@ -56,6 +56,7 @@ What the results mean, per error category and per model, is on
 | [Beek I1](results/v1/r30-beek-i1.json) | local | 22.4 GB | Q6_K | 52.7 | 70.4% | 83.3% (83.3% / 0.0%) | 98.1% | 3.22 | 0.0 | 60/60 |
 | [GPT-OSS 120B](results/v1/r05-openai-gpt-oss-120b.json) | local | 63.4 GB | MXFP4 | 79.6 | 67.6% | 83.3% (77.8% / 5.6%) | 89.9% | 3.6 | 0.7 | 180/180 |
 | [Gemma 4 12B](results/v1/r14-google-gemma-4-12b.json) | local | – | – | – | 64.8% | 16.7% (16.7% / 0.0%) | 97.0% | 2.79 | 0.0 | 60/60 |
+| [Gemma 4 12B QAT](results/v1/r64-google-gemma-4-12b-qat.json) | local | 7.2 GB | Q4_0 | 58.1 | 62.5% | 20.0% (20.0% / 0.0%) | 97.8% | 2.54 | 0.1 | 50/60 |
 | [Ministral 3b (2512)](results/v1/r02-ministral-3b-2512.json) | Mistral API | – | – | – | 58.7% | 100.0% (83.3% / 16.7%) | 81.4% | 6.32 | 1.35 | 180/180 |
 | [Flint](results/v1/r13-recursivesi-flint.json) | local | 24.2 GB | Q4_K_M | – | 57.0% | 100.0% (100.0% / 0.0%) | 96.3% | 5.56 | 0.15 | 60/60 |
 | [Ministral 14b (2512)](results/v1/r25-ministral-14b-2512.json) | Mistral API | – | – | – | 56.1% | 77.8% (22.2% / 55.6%) | 89.4% | 4.04 | 1.25 | 180/180 |
