@@ -28,7 +28,7 @@ Anthropic and OpenAI). Every task has a fixed yardstick, made with Claude.
 Dependencies: chat.service, core.db, core.llm, core.wake, taaltoets.tasks.
 
     docker compose exec -T app python -m aigent.taaltoets.runs start <model> [provider]
-        [--rounds N] [--name NAME] [--set SET]
+        [--rounds N] [--name NAME] [--set SET] [--temperature T] [--extra JSON]
     docker compose exec -T app python -m aigent.taaltoets.runs stop <run>
     docker compose exec -T app python -m aigent.taaltoets.runs list
     docker compose exec -T app python -m aigent.taaltoets.runs resume <run>
@@ -38,6 +38,7 @@ Dependencies: chat.service, core.db, core.llm, core.wake, taaltoets.tasks.
 import argparse
 import asyncio
 import contextlib
+import json
 import logging
 import sys
 import time
@@ -416,6 +417,8 @@ async def start(
     rounds: int | None = None,
     name: str | None = None,
     task_set: str | None = None,
+    temperature: float | None = None,
+    extra: dict[str, Any] | None = None,
 ) -> int:
     """Queues a run for a model that /chat offers, or one of a provider that only serves the
     Taaltoets (OpenAI, Anthropic: `only: taaltoets` in models.yaml); returns the run number.
@@ -435,8 +438,11 @@ async def start(
     set_ = tasks.load(task_set or tasks.VERSION)
     if not set_.usable or not (set_.error_texts or set_.writing_tasks):
         raise ValueError("taakset niet bruikbaar:\n" + tasks.report(set_))
-    temperature: float | None
-    temperature, extra = service.settings_for(model, provider)
+    # own sampling settings (the ones the maker ships with the model) replace those of /chat
+    default_temperature, default_extra = service.settings_for(model, provider)
+    extra = extra or default_extra
+    if temperature is None:
+        temperature = default_temperature
     if provider and llm.provider_spec(provider).get("temperature", True) is False:
         temperature = None  # never sent, so not stored either
     rounds = rounds or (ROUNDS if provider else ROUNDS_LOCAL)
@@ -534,8 +540,12 @@ async def _cli(args: list[str]) -> None:
             p.add_argument("--rounds", type=int)
             p.add_argument("--name")
             p.add_argument("--set", dest="task_set")
+            p.add_argument("--temperature", type=float)
+            p.add_argument("--extra", type=json.loads, help="JSON object sent with each request")
             a = p.parse_args(args[1:])
-            rid = await start(a.model, a.provider, a.rounds, a.name, a.task_set)
+            rid = await start(
+                a.model, a.provider, a.rounds, a.name, a.task_set, a.temperature, a.extra
+            )
             print(f"Run {rid} queued; the worker will pick it up.")
         elif args[:1] == ["stop"] and len(args) == 2:
             await request_stop(int(args[1]))

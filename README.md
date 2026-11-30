@@ -45,9 +45,10 @@ What the results mean, per error category and per model, is on
 | [GLM 5.2](results/v1/r21-glm-5-2.json) | Mistral API | – | – | – | 82.9% | 27.8% (16.7% / 11.1%) | 99.4% | 2.69 | 0.18 | 180/180 |
 | [Mistral Large (2512)](results/v1/r26-mistral-large-2512.json) | Mistral API | – | – | – | 81.7% | 100.0% (83.3% / 16.7%) | 91.1% | 1.8 | 0.5 | 180/180 |
 | [Claude Haiku 5.5](results/v1/r31-claude-haiku-5-5.json) | Anthropic API | – | – | – | 80.3% | 16.7% (16.7% / 0.0%) | 96.3% | 1.5 | 0.15 | 60/60 |
+| [Gemma 4 26B A4B QAT](results/v1/r70-google-gemma-4-26b-a4b-qat.json) | local | 15.6 GB | 4bit | 105.8 | 80.3% | 33.3% (33.3% / 0.0%) | 97.0% | 3.06 | 0.0 | 60/60 |
+| [Gemma 4 31B QAT](results/v1/r72-google-gemma-4-31b-qat.json) | local | 18.9 GB | Q4_0 | 29.3 | 79.6% | 33.3% (33.3% / 0.0%) | 96.7% | 2.17 | 0.0 | 60/60 |
 | [Mistral Medium](results/v1/r28-mistral-medium-latest.json) | Mistral API | – | – | – | 79.3% | 72.2% (50.0% / 22.2%) | 91.5% | 2.08 | 0.25 | 180/180 |
 | [Mistral Large 4](results/v1/r27-mistral-large-4.json) | Mistral API | – | – | – | 78.6% | 88.9% (61.1% / 27.8%) | 98.6% | 1.97 | 0.08 | 180/180 |
-| [Gemma 4 31B QAT](results/v1/r16-google-gemma-4-31b-qat.json) | local | 18.9 GB | Q4_0 | 29.3 | 78.2% | 16.7% (16.7% / 0.0%) | 97.0% | 2.03 | 0.0 | 60/60 |
 | [Nemotron 3.5 Super VL](results/v1/r10-nvidia-nemotron-3-5-super-vl.json) | local | 71.8 GB | Q4_K_M | 66.4 | 77.5% | 66.7% (50.0% / 16.7%) | 98.5% | 1.76 | 0.0 | 60/60 |
 | [Mistral Small (2603)](results/v1/r29-mistral-small-2603.json) | Mistral API | – | – | – | 76.1% | 61.1% (11.1% / 50.0%) | 89.6% | 3.11 | 0.7 | 180/180 |
 | [Claude Haiku 4.5](results/v1/r35-claude-haiku-4-5-20251001.json) | Anthropic API | – | – | – | 75.4% | 66.7% (50.0% / 16.7%) | 90.7% | 3.71 | 1.1 | 60/60 |
@@ -56,7 +57,7 @@ What the results mean, per error category and per model, is on
 | [Beek I1](results/v1/r30-beek-i1.json) | local | 22.4 GB | Q6_K | 52.7 | 70.4% | 83.3% (83.3% / 0.0%) | 98.1% | 3.22 | 0.0 | 60/60 |
 | [GPT-OSS 120B](results/v1/r05-openai-gpt-oss-120b.json) | local | 63.4 GB | MXFP4 | 79.6 | 67.6% | 83.3% (77.8% / 5.6%) | 89.9% | 3.6 | 0.7 | 180/180 |
 | [Gemma 4 12B](results/v1/r14-google-gemma-4-12b.json) | local | – | – | – | 64.8% | 16.7% (16.7% / 0.0%) | 97.0% | 2.79 | 0.0 | 60/60 |
-| [Gemma 4 12B QAT](results/v1/r64-google-gemma-4-12b-qat.json) | local | 7.2 GB | Q4_0 | 58.1 | 62.5% | 20.0% (20.0% / 0.0%) | 97.8% | 2.54 | 0.1 | 50/60 |
+| [Gemma 4 12B QAT](results/v1/r68-google-gemma-4-12b-qat.json) | local | 7.2 GB | Q4_0 | 58.1 | 64.1% | 50.0% (50.0% / 0.0%) | 97.4% | 2.91 | 0.15 | 60/60 |
 | [Ministral 3b (2512)](results/v1/r02-ministral-3b-2512.json) | Mistral API | – | – | – | 58.7% | 100.0% (83.3% / 16.7%) | 81.4% | 6.32 | 1.35 | 180/180 |
 | [Flint](results/v1/r13-recursivesi-flint.json) | local | 24.2 GB | Q4_K_M | – | 57.0% | 100.0% (100.0% / 0.0%) | 96.3% | 5.56 | 0.15 | 60/60 |
 | [Ministral 14b (2512)](results/v1/r25-ministral-14b-2512.json) | Mistral API | – | – | – | 56.1% | 77.8% (22.2% / 55.6%) | 89.4% | 4.04 | 1.25 | 180/180 |
@@ -113,11 +114,13 @@ in the data, and a good answer says so instead of inventing it.
 | [GPT-6.2 Astra](results/data1/r62-gpt-6-2-astra.json) | OpenAI API | – | 0.17 | 0.0 | 0.0 | 97.6% | 15/15 |
 | [GLM 5.3 Flash UD](results/data1/r63-glm-5-3-flash.json) | local | 241.4 GB | 0.85 | 0.13 | 0.0 | 100.0% | 15/15 |
 | [Claude Sonnet 5.5](results/data1/r47-claude-sonnet-5-5.json) | Anthropic API | – | 0.98 | 0.27 | 0.0 | 100.0% | 15/15 |
-| [Gemma 4 31B QAT](results/data1/r40-google-gemma-4-31b-qat.json) | local | 18.9 GB | 1.18 | 0.07 | 0.0 | 97.6% | 15/15 |
+| [Gemma 4 31B QAT](results/data1/r73-google-gemma-4-31b-qat.json) | local | 18.9 GB | 1.26 | 0.07 | 0.0 | 97.6% | 15/15 |
+| [Gemma 4 26B A4B QAT](results/data1/r71-google-gemma-4-26b-a4b-qat.json) | local | 15.6 GB | 1.37 | 0.07 | 0.0 | 95.1% | 15/15 |
 | [GLM 5.3 Flash](results/data1/r59-zai-glm-5-3-flash.json) | Mistral API | – | 1.67 | 0.33 | 0.0 | 100.0% | 15/15 |
 | [Claude Haiku 5.5](results/data1/r48-claude-haiku-5-5.json) | Anthropic API | – | 1.81 | 0.2 | 0.0 | 100.0% | 15/15 |
 | [Deepseek V4.1 Flash (1017)](results/data1/r50-deepseek-v4-1-flash-1017.json) | Mistral API | – | 1.93 | 0.13 | 0.0 | 100.0% | 15/15 |
 | [GLM 5.3](results/data1/r49-zai-glm-5-3.json) | Mistral API | – | 2.13 | 0.27 | 0.0 | 100.0% | 15/15 |
+| [Gemma 4 12B QAT](results/data1/r69-google-gemma-4-12b-qat.json) | local | 7.2 GB | 2.43 | 0.13 | 0.0 | 100.0% | 15/15 |
 | [Mistral Large 4](results/data1/r60-mistral-large-4.json) | Mistral API | – | 2.45 | 0.13 | 0.0 | 100.0% | 15/15 |
 | [Mistral Medium](results/data1/r54-mistral-medium-latest.json) | Mistral API | – | 2.47 | 0.4 | 0.0 | 100.0% | 15/15 |
 | [Mistral Small (2603)](results/data1/r52-mistral-small-2603.json) | Mistral API | – | 2.47 | 0.67 | 0.0 | 100.0% | 15/15 |
