@@ -127,6 +127,19 @@ def _per_category(with_errors: list[dict[str, Any]]) -> dict[str, dict[str, Any]
     }
 
 
+#: z-value of the margin around the writing errors (95%)
+MARGIN_Z = 1.96
+
+
+def writing_margin(errors: int, words: int) -> float | None:
+    """The ± around writing errors per 100 words that counting alone explains: `MARGIN_Z` times
+    the square root of the number of errors (at least 1, so zero errors does not claim
+    certainty), per 100 words."""
+    if not words:
+        return None
+    return round(100 * MARGIN_Z * max(errors, 1) ** 0.5 / words, 2)
+
+
 def summarize(set_: tasks.TaskSet, answers: list[Answer]) -> dict[str, Any]:
     """Per answer the result, and the totals of the run (also per round)."""
     error_items = {f.id: f for f in set_.error_texts}
@@ -188,6 +201,14 @@ def summarize(set_: tasks.TaskSet, answers: list[Answer]) -> dict[str, Any]:
                 )
                 if j and sum(x["words"] for x in j)
                 else None
+            ),
+            # how many errors that rate rests on, and the margin that follows from it: counting
+            # noise only (95%, as if the errors fall independently), so two models whose margins
+            # overlap cannot be told apart on this run
+            "writing_errors_n": sum(x["language_errors"] + x["unnatural"] for x in j),
+            "writing_words": sum(x["words"] for x in j),
+            "writing_errors_margin": writing_margin(
+                sum(x["language_errors"] + x["unnatural"] for x in j), sum(x["words"] for x in j)
             ),
             "unnatural_per_text": _mean([x["unnatural"] for x in j]),
             "invented_per_text": _mean([x["invented"] for x in j]),

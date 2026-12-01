@@ -44,6 +44,8 @@ MEASURES = (
     "too_long_pct",
     "form_errors",
     "writing_errors_per_100",
+    "writing_errors_margin",
+    "writing_errors_n",
     "language_errors_per_100",
     "unnatural_per_text",
     "invented_per_text",
@@ -99,6 +101,15 @@ def _cell(value: Any, unit: str = "") -> str:
     return "–" if value is None else f"{value}{unit}"
 
 
+def _errors(r: dict[str, Any]) -> str:
+    """Writing errors per 100 words with their margin, one decimal: the count does not carry
+    more."""
+    errors, margin = r["writing_errors_per_100"], r.get("writing_errors_margin")
+    if errors is None:
+        return "–"
+    return f"{errors:.1f}" if margin is None else f"{errors:.1f} ± {margin:.1f}"
+
+
 def _where(r: dict[str, Any]) -> str:
     return "local" if r["local"] else f"{r['provider_name']} API"
 
@@ -108,8 +119,9 @@ def table(rows: list[dict[str, Any]]) -> str:
     head = (
         "| Model | Runs on | Weights | Quantisation | Tokens/s | Errors fixed "
         "| Clean text changed (words / format only) | Facts included "
-        "| Writing errors per 100 words | Invented per text | Answers |\n"
-        "|---|---|--:|---|--:|--:|--:|--:|--:|--:|--:|"
+        "| Writing errors per 100 words | Of which language errors | Invented per text "
+        "| Answers |\n"
+        "|---|---|--:|---|--:|--:|--:|--:|--:|--:|--:|--:|"
     )
     lines = [
         f"| [{r['model']}]({r['file']}) | {_where(r)} "
@@ -117,7 +129,7 @@ def table(rows: list[dict[str, Any]]) -> str:
         f"| {_cell(r['tokens_per_second'])} | {_cell(r['fixed_pct'], '%')} "
         f"| {_cell(r['overcorrection_pct'], '%')} ({_cell(r['clean_changed_words_pct'], '%')} / "
         f"{_cell(r['clean_changed_format_pct'], '%')}) | {_cell(r['facts_pct'], '%')} "
-        f"| {_cell(r['writing_errors_per_100'])} | {_cell(r['invented_per_text'])} "
+        f"| {_errors(r)} | {_cell(r['language_errors_per_100'])} | {_cell(r['invented_per_text'])} "
         f"| {r['answers_good']}/{r['answers_expected']} |"
         for r in rows
     ]
@@ -127,13 +139,13 @@ def table(rows: list[dict[str, Any]]) -> str:
 def writing_table(rows: list[dict[str, Any]]) -> str:
     """The results of an extra set with only writing tasks, fewest writing errors on top."""
     head = (
-        "| Model | Runs on | Weights | Writing errors per 100 words | Invented per text "
-        "| Broken rules per text | Facts included | Answers |\n"
-        "|---|---|--:|--:|--:|--:|--:|--:|"
+        "| Model | Runs on | Weights | Writing errors per 100 words | Of which language errors "
+        "| Invented per text | Broken rules per text | Facts included | Answers |\n"
+        "|---|---|--:|--:|--:|--:|--:|--:|--:|"
     )
     lines = [
         f"| [{r['model']}]({r['file']}) | {_where(r)} | {_cell(r['weights_gb'], ' GB')} "
-        f"| {_cell(r['writing_errors_per_100'])} | {_cell(r['invented_per_text'])} "
+        f"| {_errors(r)} | {_cell(r['language_errors_per_100'])} | {_cell(r['invented_per_text'])} "
         f"| {_cell(r['forbidden_per_text'])} | {_cell(r['facts_pct'], '%')} "
         f"| {r['answers_good']}/{r['answers_expected']} |"
         for r in rows

@@ -70,6 +70,7 @@ STOP_AFTER = 5
 #: the measures that come from the judge; without judgements `score` leaves them out
 JUDGED = {
     "writing_errors_per_100",
+    "writing_errors_margin",
     "language_errors_per_100",
     "unnatural_per_text",
     "invented_per_text",
@@ -85,6 +86,7 @@ MEASURES = (
     ("too_long_pct", "too long (%)"),
     ("form_errors", "errors against u/je"),
     ("writing_errors_per_100", "writing errors per 100 words"),
+    ("writing_errors_margin", "  margin from counting (±, 95%)"),
     ("language_errors_per_100", "  of which language errors"),
     ("unnatural_per_text", "unnatural sentences per text"),
     ("invented_per_text", "invented per text"),
