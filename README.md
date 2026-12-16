@@ -1,34 +1,20 @@
 # NL-LLM-test — a Dutch writing benchmark for LLMs
 
-> Also known by its Dutch name, *Taaltoets Nederlands*. This repository is written in English, but
-> the test itself is Dutch: the tasks, the prompts the models receive and the judge's instructions
-> are in Dutch, because that is what is being measured.
+How well do language models write and understand Dutch, also in the version you can run yourself?
+A company that works in Dutch needs a model that answers in good Dutch about its own data.
+Existing leaderboards measure English, or what a model knows about Dutch. This test measures what
+a model produces: does it correct errors without adding new ones, does it write a clean text from
+given facts, and does it answer a question about given data without inventing anything?
 
-**Nederlands:** welk AI-model schrijft het beste Nederlands? NL-LLM-test is een open benchmark
-die meet hoe goed taalmodellen (LLM's) Nederlandse teksten verbeteren en zelf schrijven: van
-ChatGPT en Claude tot de gekwantiseerde modellen die je lokaal draait in LM Studio of Ollama. Alle
-taken, de code en elk antwoord staan hier, en iedereen kan de uitslag narekenen. Uitleg en de
-interactieve uitslag staan op [allsubjectsmatter.nl/nl/welk-ai-model-schrijft-het-beste-nederlands](https://www.allsubjectsmatter.nl/nl/welk-ai-model-schrijft-het-beste-nederlands/).
+The test itself is Dutch (the tasks, the prompts and the judge's instructions; *taaltoets* is
+Dutch for language test); this repository is in English. Everything is here: the tasks with their
+answer key, the exact prompts, the scoring code and every answer of every model. Anyone can
+recompute every number with `python taaltoets.py verify`.
 
-How well do language models correct and write Dutch, in the version you can run yourself?
-Existing leaderboards measure the full model in English, or Dutch knowledge and reading
-comprehension. This test measures what you notice when you let a model produce Dutch text: does it
-remove the errors without adding new ones, and does it write a clean text that sticks to the brief?
-
-Everything is here: the tasks with their answer key, the exact prompts, the code that scores, and
-every answer of every model with what was marked in it. Every number in the table can be traced
-back to a sentence in an answer, and anyone can recompute it (`python taaltoets.py verify`).
-
-**Read the results, explained and interactive, on the blog:**
-[allsubjectsmatter.nl/which-ai-model-writes-the-best-dutch](https://www.allsubjectsmatter.nl/which-ai-model-writes-the-best-dutch/) (in Dutch:
-[allsubjectsmatter.nl/nl/welk-ai-model-schrijft-het-beste-nederlands](https://www.allsubjectsmatter.nl/nl/welk-ai-model-schrijft-het-beste-nederlands/)). There you can
-sort, filter by memory size and compare models side by side. This repository is the data and the
-code behind that page.
+The results explained, with sorting and side-by-side comparison, are on the blog:
+[English](https://www.allsubjectsmatter.nl/which-ai-model-writes-the-best-dutch/) · [Nederlands](https://www.allsubjectsmatter.nl/nl/welk-ai-model-schrijft-het-beste-nederlands/).
 
 ## Results
-
-What the results mean, per error category and per model, is on
-[the blog](https://www.allsubjectsmatter.nl/which-ai-model-writes-the-best-dutch/).
 
 <!-- RESULTS:BEGIN -->
 | Model | Runs on | Weights | Quantisation | Tokens/s | Errors fixed | Clean text changed (words / format only) | Facts included | Writing errors per 100 words | Of which language errors | Invented per text | Answers |
@@ -92,14 +78,11 @@ How to read the columns:
 - **Facts included**: share of the required facts that appear in the written text.
 - **Answers**: answers received out of answers expected. Missing answers do not count in the
   score (see Limitations).
-- **Writing errors per 100 words**: language errors plus unnatural sentences in the texts a model
-  wrote itself, per 100 words. An unnatural sentence is correct but not how a good Dutch writer
-  would put it (stiff, translated, roundabout); for a reader it is an error too, so both count.
-  The two are also in the overview separately. Lower is better. The number after ± is the
-  margin that counting alone explains (95%): one round of 20 texts holds about 40 to 60 counted
-  errors, so a rate of 2.9 is really 2.9 ± 0.8. Two models whose margins overlap cannot be told
-  apart on these runs. Most of the counted errors are unnatural sentences, which is the judge's
-  taste; the column *Of which language errors* shows the part that can be checked.
+- **Writing errors per 100 words**: language errors plus unnatural sentences (correct, but not how
+  a good Dutch writer would put it) in the texts a model wrote itself. Lower is better. The ± is
+  the 95% margin that counting alone explains; two models whose margins overlap cannot be told
+  apart on these runs. *Of which language errors* is the part that can be checked; the rest is
+  the judge's taste.
 - **Invented per text**: claims that follow from neither the brief nor the facts. Lower is better.
   Both come from the judged writing tasks; only points with a verbatim quote from the text count.
 
@@ -148,7 +131,7 @@ in the data, and a good answer says so instead of inventing it.
 <!-- RESULTS:data1:END -->
 
 It uses the same prompt, the same code checks and the same judge as the writing tasks of the main
-set, and every model did it once. *Broken rules* counts answers that did what the task forbids,
+set, and every model did it once (the three Gemma 4 QAT models three times). *Broken rules* counts answers that did what the task forbids,
 such as naming a cause the data does not give. The tasks were written by Claude Fable 5.2 on
 27 November 2026 and approved by a human the same day. Run it yourself with `--set data1`.
 
@@ -240,17 +223,17 @@ That is not perfect, and we would rather say so:
 ## How it was run
 
 - Local models run in LM Studio on a Mac Studio with 512 GB of memory, in the quantisation shown
-  in the table, and do the task set once (60 answers). Models through the Mistral API do it three
-  times (180 answers; the result per round is in the run file), those through the Anthropic and
-  OpenAI APIs once, to keep the cost down. Two local runs started before we
-  switched to one round and have three: GPT-OSS 120B (all 180 answers) and Qwen3.8 Flash Next UD
-  (161 of 180: rounds 1 and 2 complete, round 3 stopped because it took too long).
-- No system prompt. Temperature and any extra settings are in each run file. Claude 5.5 and the
-  newest OpenAI models refuse a temperature, so none was sent (`temperature: null` in the file).
+  in the table. The *Answers* column shows the rounds: 60 is one, 180 is three. Models through the
+  Mistral API did three, those through the Anthropic and OpenAI APIs one, to keep the cost down.
+  Most local models did one; GPT-OSS 120B, Qwen3.8 Flash Next UD (round 3 stopped because it took
+  too long) and the three Gemma 4 QAT models did three.
+- No system prompt. Temperature is 0.3 unless the run file says otherwise. The three Gemma 4 QAT
+  models ran with the settings Google ships with them (temperature 1.0, top-k 64, top-p 0.95): at
+  0.3 the 12B kept reasoning without answering on 10 of 60 tasks. The row *Gemma 4 12B* without
+  QAT is an earlier one-round run of another file at 0.3. Claude 5.5 and the newest OpenAI models
+  refuse a temperature, so none was sent (`temperature: null` in the file).
 - An error or empty answer is retried three times. What still fails does not count in the score
   but is in the file; the *Answers* column counts them.
-- The tasks and the answer key were made with Claude Fable 5.2 (high) and reviewed by a human
-  (see [What 100% means](#what-100-means)).
 - Speed was measured per model with the same short prompt while LM Studio handled no other request
   (one other model, used by another application, stayed loaded but idle), the model unloaded again
   afterwards.
@@ -259,13 +242,13 @@ That is not perfect, and we would rather say so:
 
 - One task set of 60 tasks, in one domain (travel). Small differences between models mean little:
   over three rounds, the score of the same model usually differed by 1 to 4 percentage points.
-- *Errors fixed* is strict: a good correction that differs from the key counts as *rewritten*,
-  not as fixed. The key is the Fable 5.2 baseline, not absolute truth.
 - The judge is a language model. Its quotes are verified, its judgement is not.
-- Local models ran one round, so their spread is not visible.
+- Most local models and the Anthropic and OpenAI models ran one round, so their spread is not
+  visible.
 - Missing or failed answers do not count in the score; the *Answers* column shows how many there
   are. A model that fails mostly on hard tasks would look better than it is. For the runs here
-  the gaps are connection errors or an unfinished round, not answers the model refused.
+  the gaps are connection errors, an unfinished round or, for Gemma 4 12B QAT, four answers whose
+  reasoning had not ended after an hour; not answers the model refused.
 - Model sizes of runs before 26 November 2026 were looked up afterwards (`backfilled: true`).
 - Speed depends on the machine; measure your own (`python taaltoets.py speed`).
 
