@@ -42,7 +42,6 @@ The results explained, with sorting and side-by-side comparison, are on the blog
 | [Qwen3.8 27B](results/v1/r12-qwen-qwen3-8-27b.json) | local | 29.5 GB | 8bit | 21.6 | 72.5% | 66.7% (66.7% / 0.0%) | 97.4% | 3.4 ± 0.9 | 0.54 | 0.0 | 60/60 |
 | [Beek I1](results/v1/r30-beek-i1.json) | local | 22.4 GB | Q6_K | 52.7 | 70.4% | 83.3% (83.3% / 0.0%) | 98.1% | 3.2 ± 0.8 | 0.76 | 0.0 | 60/60 |
 | [GPT-OSS 120B](results/v1/r05-openai-gpt-oss-120b.json) | local | 63.4 GB | MXFP4 | 79.6 | 67.6% | 83.3% (77.8% / 5.6%) | 89.9% | 3.6 ± 0.5 | 1.04 | 0.7 | 180/180 |
-| [Gemma 4 12B](results/v1/r14-google-gemma-4-12b.json) | local | – | – | – | 64.8% | 16.7% (16.7% / 0.0%) | 97.0% | 2.8 ± 0.8 | 0.55 | 0.0 | 60/60 |
 | [Gemma 4 12B QAT](results/v1/r68-google-gemma-4-12b-qat.json) | local | 7.2 GB | Q4_0 | 58.1 | 64.5% | 41.2% (35.3% / 5.9%) | 97.9% | 2.8 ± 0.5 | 0.54 | 0.12 | 176/180 |
 | [Ministral 3b (2512)](results/v1/r02-ministral-3b-2512.json) | Mistral API | – | – | – | 58.7% | 100.0% (83.3% / 16.7%) | 81.4% | 6.3 ± 0.7 | 2.63 | 1.35 | 180/180 |
 | [Flint](results/v1/r13-recursivesi-flint.json) | local | 24.2 GB | Q4_K_M | – | 57.0% | 100.0% (100.0% / 0.0%) | 96.3% | 5.6 ± 1.1 | 1.58 | 0.15 | 60/60 |
@@ -229,9 +228,8 @@ That is not perfect, and we would rather say so:
   too long) and the three Gemma 4 QAT models did three.
 - No system prompt. Temperature is 0.3 unless the run file says otherwise. The three Gemma 4 QAT
   models ran with the settings Google ships with them (temperature 1.0, top-k 64, top-p 0.95): at
-  0.3 the 12B kept reasoning without answering on 10 of 60 tasks. The row *Gemma 4 12B* without
-  QAT is an earlier one-round run of another file at 0.3. Claude 5.5 and the newest OpenAI models
-  refuse a temperature, so none was sent (`temperature: null` in the file).
+  0.3 the 12B kept reasoning without answering on 10 of 60 tasks. Claude 5.5 and the newest OpenAI
+  models refuse a temperature, so none was sent (`temperature: null` in the file).
 - An error or empty answer is retried three times. What still fails does not count in the score
   but is in the file; the *Answers* column counts them.
 - Speed was measured per model with the same short prompt while LM Studio handled no other request
